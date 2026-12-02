@@ -1,10 +1,46 @@
 [
   {
-    "title": "Amazon представила набор из трёх офисных приложений, чтобы составить конкуренцию Microsoft и Google",
-    "link": "https://habr.com/ru/articles/1114170/?utm_campaign=1114170&utm_source=habrahabr&utm_medium=rss",
-    "desc": "Amazon добавила в свою платформу на базе искусственного интеллекта для работы AWS Quick три офисных приложения, чтобы составить конкуренцию Microsoft 365 и Google Workspace. Читать далее",
-    "date": "2026-11-30",
+    "title": "[Перевод] Я отдал управление домашней лабораторией ИИ‑агенту — и сам стал его помощником",
+    "link": "https://habr.com/ru/companies/otus/articles/1104714/?utm_campaign=1104714&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Что, если передать ИИ‑агенту управление инфраструктурой — от развёртывания Kubernetes‑кластера до диагностики отказов дисков? В статье разбираем реальный опыт построения AI‑first‑инфраструктуры и выясняем, как делегировать агенту работу системного администратора, сохранив контроль над системой. К...",
+    "date": "2026-12-01",
     "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Статистика Instagram* в Claude Code через официальный API",
+    "link": "https://habr.com/ru/articles/1114722/?utm_campaign=1114722&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Я подключил Claude Code к статистике своего Instagram* через официальный API Meta*. Приложение осталось в режиме разработки, проверку Meta* я не проходил, пароль от аккаунта никому не отдавал. Ушёл один вечер, и заметную его часть я потратил на два пути, которые описаны в разборах, но в интерфейс...",
+    "date": "2026-12-01",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Границы применимости ИИ-агентов в разработке: где делегировать, а где повременить",
+    "link": "https://habr.com/ru/companies/cloud_ru/articles/1114676/?utm_campaign=1114676&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Недавно мы поручили ИИ-агенту унифицировать обработку ошибок в нескольких API. Задача выглядела типовой: изменения однотипные, агент быстро подготовил PR, сборка и тесты прошли. Но на ревью выяснилось, что один внешний клиент ожидал прежний формат ответа. Агент корректно унифицировал ошибки, одна...",
+    "date": "2026-12-01",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Axelix 1.4 получит бесплатную админку для Quartz",
+    "link": "https://habr.com/ru/articles/1114660/?utm_campaign=1114660&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Всем привет! В Axelix 1.4 мы добавляем поддержку Quartz. Вся админка для Quartz войдёт в Open Source версию Axelix и будет доступна бесплатно , включая интеграцию с AI-агентами через MCP. Исходный код Axelix на GitHub . Почему Quartz? Когда в 1.3 мы добавили историю запусков для Spring @Scheduled...",
+    "date": "2026-12-01",
+    "source": "Habr Open Source",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Вышел Pop!_OS 26.04 LTS — улучшенный COSMIC, автообновления и темы Constellations",
+    "link": "https://habr.com/ru/companies/selectel/articles/1114378/?utm_campaign=1114378&utm_source=habrahabr&utm_medium=rss",
+    "desc": "System76 выпустила Pop!_OS 26.04 LTS — новую версию своего Linux-дистрибутива с фирменной средой COSMIC. Релиз получил COSMIC Epoch 1.12, ядро Linux 7.2.15, Mesa 26.2.3, Wayland 1.26 и драйвер Nvidia 595.104.02. Посмотрим, что примечательного в новой системе. Читать далее →",
+    "date": "2026-12-01",
+    "source": "Habr Open Source",
     "cat": "platform",
     "lang": "ru"
   },
@@ -27,6 +63,15 @@
     "lang": "ru"
   },
   {
+    "title": "Amazon представила набор из трёх офисных приложений, чтобы составить конкуренцию Microsoft и Google",
+    "link": "https://habr.com/ru/articles/1114170/?utm_campaign=1114170&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Amazon добавила в свою платформу на базе искусственного интеллекта для работы AWS Quick три офисных приложения, чтобы составить конкуренцию Microsoft 365 и Google Workspace. Читать далее",
+    "date": "2026-11-30",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
     "title": "Плагин Claude Security научился проверять пулл-реквесты в GitHub Actions",
     "link": "https://tproger.ru/news/plagin-claude-security-nauchilsya-proveryat-pull-rekvesty-v-github",
     "desc": "Плагин ищет уязвимости силами нескольких агентов, предлагает патчи и может блокировать мерж. Бета на платных планах, в API и у облачных провайдеров. — Читать дальше « Плагин Claude Security научился проверять пулл-реквесты в GitHub Actions »",
@@ -41,15 +86,6 @@
     "desc": "Владелец игрового ноутбука обнаружил 27 143 ГиБ записи на новом 2-ТБ SSD Micron и связал её с NVContainer. Рассказываем, как проверить свой диск и отключить службы. — Читать дальше « Владелец ноутбука заподозрил службу Nvidia после записи около 29 ТБ на новый SSD »",
     "date": "2026-11-30",
     "source": "Tproger",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "Почему не выходит Windows 12: ответ Microsoft",
-    "link": "https://hi-tech.mail.ru/news/162069-pochemu-ne-vyhodit-windows-12-otvet-microsoft/",
-    "desc": "Когда ждать обновление Windows 11 и что с ИИ? Корпорация Microsoft не спешит выпускать новую версию операционной системы, поскольку намерена устранить недостатки Windows 11. Об этом руководитель подразделения Windows Паван Давулури рассказал в интервью Axios. Отвечая на вопрос о сроках появления ...",
-    "date": "2026-11-30",
-    "source": "Hi-Tech Mail",
     "cat": "platform",
     "lang": "ru"
   },
@@ -289,7 +325,7 @@
   },
   {
     "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-    "link": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
     "desc": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes...",
     "date": "2026-11-17",
     "source": "GitHub Blog",
