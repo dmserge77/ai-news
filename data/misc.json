@@ -2,17 +2,7 @@
   {
     "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
     "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "desc": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 70 # Comments: 4",
-    "date": "2026-12-02",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-    "link": "https://therightsmonster.org/",
-    "desc": "Article URL: https://therightsmonster.org/ Comments URL: https://news.ycombinator.com/item?id=50736019 Points: 14 # Comments: 5",
+    "desc": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 736 # Comments: 159",
     "date": "2026-12-02",
     "source": "Hacker News",
     "cat": "misc",
@@ -22,7 +12,7 @@
   {
     "title": "AI adoption is an org design problem",
     "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-    "desc": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 74 # Comments: 40",
+    "desc": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 153 # Comments: 133",
     "date": "2026-12-02",
     "source": "Hacker News",
     "cat": "misc",
@@ -32,7 +22,7 @@
   {
     "title": "The end of freelance web development",
     "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-    "desc": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 221 # Comments: 205",
+    "desc": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 479 # Comments: 411",
     "date": "2026-12-02",
     "source": "Hacker News",
     "cat": "misc",
@@ -42,6 +32,16 @@
   {
     "title": "Vercel MCP can now run AI Gateway models",
     "link": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+    "desc": "",
+    "date": "2026-12-02",
+    "source": "Vercel",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Flint v1.1 now available on AI Gateway for free",
+    "link": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
     "desc": "",
     "date": "2026-12-02",
     "source": "Vercel",
@@ -70,6 +70,26 @@
     "misc_type": "raznoe"
   },
   {
+    "title": "Сбер открыл код и веса Kandinsky World Model 1.5 под лицензией MIT",
+    "link": "https://tproger.ru/news/sber-otkryl-kod-i-vesa-kandinsky-world-model-1-5-pod-licenziej-m",
+    "desc": "Kandinsky World Model 1.5 генерирует управляемые дорожные сцены для обучения и проверки беспилотников. Код и веса модели на 2 млрд параметров открыты под MIT. — Читать дальше « Сбер открыл код и веса Kandinsky World Model 1.5 под лицензией MIT »",
+    "date": "2026-12-02",
+    "source": "Tproger",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+    "link": "https://therightsmonster.org/",
+    "desc": "Article URL: https://therightsmonster.org/ Comments URL: https://news.ycombinator.com/item?id=50736019 Points: 14 # Comments: 5",
+    "date": "2026-12-02",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Code-driven AI illustrations are more useful than images from image models",
     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "desc": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 20 # Comments: 4",
@@ -78,6 +98,46 @@
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
+  },
+  {
+    "title": "У нас так не пишут: как мы учили ИИ‑агентов писать код в проекте, где легаси копилось 12 лет",
+    "link": "https://habr.com/ru/companies/yandex/articles/1114438/?utm_campaign=1114438&utm_source=habrahabr&utm_medium=rss",
+    "desc": "ИИ‑агенты могут реализовать отображение статуса в UI десятками разных способов. Например, найти в проекте LiveData и использовать вместо Flow или подписаться на EventBus вместо того, чтобы получать данные из репозитория. Они вполне могут вызвать старую команду там, где мы ждём UseCase на корутина...",
+    "date": "2026-12-02",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Google разрешила добавлять сайты из поиска в «Избранное»",
+    "link": "https://hi-tech.mail.ru/news/162318-google-dobavila-v-poisk-izbrannoe-sajty-i-avtory-budut-chashe-popadatsya/",
+    "desc": "Google запустила функцию «Избранное», которая объединяет «Предпочтительные источники» в поиске и подписки в ленте Discover. Публикации выбранных сайтов и авторов станут чаще появляться в выдаче и ИИ-функциях. Google представила функцию «Избранное» — она поможет пользователям чаще видеть материалы...",
+    "date": "2026-12-02",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Fujifilm представила X-T6: 40 Мп, датчик RGBW и видоискатель 3000 нит",
+    "link": "https://hi-tech.mail.ru/news/162309-fujifilm-x-t6/",
+    "desc": "Fujifilm представила беззеркальную камеру X-T6. Новинка получила 40,2-мегапиксельный сенсор с белыми субпикселями, электронный видоискатель яркостью 3000 нит и съемку видео в 8K. Компания Fujifilm представила беззеркальную камеру X-T6 — новое поколение флагмана линейки X Series. Она сохранила рет...",
+    "date": "2026-12-02",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Теперь точно не потянет. Для Crysis выйдет мод с трассировкой пути",
+    "link": "https://hi-tech.mail.ru/news/162305-dlya-crysis-gotovyat-mod-s-trassirovkoi-putei/",
+    "desc": "Автор мода уже показал первые скриншоты культового шутера 2007 года с обновленной графикой. Для оригинальной Crysis 2007 года готовят модификацию с трассировкой путей (Path Tracing), которая должна заметно изменить освещение и отражения в игре. Как сообщает DSOGaming , моддер под ником xoxor4d уж...",
+    "date": "2026-12-02",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
   },
   {
     "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
@@ -265,6 +325,16 @@
     "desc": "Ищем опытного специалиста, консультанта-аналитика или команду специалистов по 1С:Управление торговлей 11.5 для проведения цикла обучающих и консультационных мероприятий с последующим возможным участием во внедрении полноценной системы учёта. О компании Компания занимается импортом товаров из Кита...",
     "date": "2026-12-01",
     "source": "FL.ru",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "У поиска Google появится новая настройка: пользователи смогут выбирать любимые СМИ и авторов, чтобы чаще видеть их публикации",
+    "link": "https://3dnews.ru/1152035",
+    "desc": "Google продолжает развивать концепцию «Предпочтительных источников» (Preferred Sources), внедряя новую функцию «Избранное» (Favorites). Когда пользователь добавляет издателя или автора в «Избранное», этот выбор учитывается в блоке «Главные новости» (Top Stories) в результатах поиска, функциях на ...",
+    "date": "2026-12-01",
+    "source": "3DNews",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -2445,6 +2515,16 @@
     "desc": "В конце прошлого месяца директор по персоналу Microsoft Эми Коулман направила 60 тыс. сотрудникам (27% персонала) предложение добровольно уволиться за денежную компенсацию. Теперь генеральный директор IT‑гиганта Сатья Наделла объяснил это предложение стремлением Microsoft перестроиться в компанию...",
     "date": "2026-11-19",
     "source": "Habr ML",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Цена ошибки: паддинг, чекпоинты на сетевом диске и сторож, который гасил здоровое обучение",
+    "link": "https://habr.com/ru/articles/1110050/?utm_campaign=1110050&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Ошибки бывают в любой настоящей работе. Обычно о них пишут одной строкой где-то между графиками с результатами, а я решил сделать наоборот: собрать наши промахи в одну статью и разобрать их по-инженерному, то есть что именно сломалось, сколько это стоило и что мы после этого поменяли. Во второй с...",
+    "date": "2026-11-19",
+    "source": "Habr NLP",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
