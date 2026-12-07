@@ -18,9 +18,18 @@
     "lang": "ru"
   },
   {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "link": "https://twitter.com/game00dev/status/2129709935953076495",
+    "desc": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 70 # Comments: 17",
+    "date": "2026-12-06",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
     "title": "Learnings from running an LLM honeypot network",
     "link": "https://vectoral.com/blog/llm-honeypot-network",
-    "desc": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 30 # Comments: 6",
+    "desc": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 60 # Comments: 11",
     "date": "2026-12-06",
     "source": "Hacker News",
     "cat": "ai",
@@ -29,16 +38,7 @@
   {
     "title": "Mid-conversation system instructions in the Gemini API",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "desc": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 70 # Comments: 24",
-    "date": "2026-12-06",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "LLM UI Smells and How to Avoid Them",
-    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "desc": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 533 # Comments: 242",
+    "desc": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 83 # Comments: 26",
     "date": "2026-12-06",
     "source": "Hacker News",
     "cat": "ai",
@@ -63,16 +63,16 @@
     "lang": "ru"
   },
   {
-    "title": "Магия prompt-инга | Заклинание #1 «МЕТА-ИНФОРМАЦИЯ»",
+    "title": "Магия prompt‑инга | Заклинание #1 «МЕТА‑ИНФОРМАЦИЯ»",
     "link": "https://habr.com/ru/articles/1116402/?utm_campaign=1116402&utm_source=habrahabr&utm_medium=rss",
-    "desc": "В этой статье я расскажу о всего одном слове для промптинга - МЕТА-ИНФОРМАЦИЯ Сам я считаю. что это одно из самых фундаментальных понятий во взаимодействии с LLM. И я постараюсь объяснить в статье, почему я так считаю. С чем это слово, которое можно назвать \"супер-слово\", может помочь вам справит...",
+    "desc": "В этой статье я расскажу о всего одном слове для промптинга — МЕТА‑ИНФОРМАЦИЯ Сам я считаю. что это одно из самых фундаментальных понятий во взаимодействии с LLM. И я постараюсь объяснить в статье, почему я так считаю. С чем это слово, которое можно назвать «супер‑слово», может помочь вам справит...",
     "date": "2026-12-06",
     "source": "Habr AI",
     "cat": "ai",
     "lang": "ru"
   },
   {
-    "title": "Кодинг-бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next",
+    "title": "Кодинг‑бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next",
     "link": "https://habr.com/ru/articles/1116628/?utm_campaign=1116628&utm_source=habrahabr&utm_medium=rss",
     "desc": "За последние несколько недель вышло немало open-weight LLM. Но больше всего меня заинтересовали те, которые можно запускать на моём ноутбуке Inkling 2 Mini (20 ноября 2026) и Qwen 4 35B A3B (4 декабря). Я, как и многие, ожидал появление Qwen 4 27B , но особо на него не рассчитывал: dense-модель в...",
     "date": "2026-12-06",
@@ -117,7 +117,7 @@
     "lang": "ru"
   },
   {
-    "title": "Ролевая трансформация IT-команд под влиянием ИИ",
+    "title": "Ролевая трансформация IT‑команд под влиянием ИИ",
     "link": "https://habr.com/ru/articles/1116500/?utm_campaign=1116500&utm_source=habrahabr&utm_medium=rss",
     "desc": "Привет снова, Хабр! Меня зовут Сергей Гончарук, в команде Yandex Cloud я занимаюсь внедрением on-prem продуктов искусственного интеллекта Yandex. Эта статья — мнение на основе моего управленческого опыта, исследований и материалов из списка в конце статьи и на тему трансформации традиционных роле...",
     "date": "2026-12-06",
@@ -207,6 +207,15 @@
     "lang": "ru"
   },
   {
+    "title": "Ловушки для LLM-серверов собрали 426 832 запроса с 11 312 IP за 4 недели",
+    "link": "https://tproger.ru/news/lovuwki-dlya-llm-serverov-sobrali-426-832-zaprosa-s-11-312-ip-za",
+    "desc": "Приманки под LiteLLM, vLLM и Ollama получили первый вредоносный запрос в течение 5 часов: 76,5% запросов пришлось на разведку, ловушки зафиксировали попытки найти MCP-серверы и подменить модель. — Читать дальше « Ловушки для LLM-серверов собрали 426 832 запроса с 11 312 IP за 4 недели »",
+    "date": "2026-12-06",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Microsoft выпустила MAI Transcribe 2.5: 65 языков и $0,10 за час аудио",
     "link": "https://tproger.ru/news/microsoft-vypustila-mai-transcribe-2-5-65-yazykov-i-0-10-za-chas",
     "desc": "Подразделение Microsoft AI 3 декабря представило MAI Transcribe 2.5 — новую версию модели распознавания речи. По заявлению компании, она обрабатывает час аудио меньше чем за 6 секунд, понимает 65 языков, поддерживает до 10 000 ключевых слов и стоит $0,10 за час записи. — Читать дальше « Microsoft...",
@@ -284,6 +293,15 @@
     "desc": "A hundred years after Claude Monet's death, walk on water through his paintings into the room of Water Lilies.",
     "date": "2026-12-06",
     "source": "Awwwards",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "LLM UI Smells and How to Avoid Them",
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "desc": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 533 # Comments: 242",
+    "date": "2026-12-06",
+    "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
   },
