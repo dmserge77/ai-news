@@ -1,5 +1,32 @@
 [
   {
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "link": "https://news.ycombinator.com/item?id=50796504",
+    "desc": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine t...",
+    "date": "2026-12-07",
+    "source": "Hacker News",
+    "cat": "platform",
+    "lang": "en"
+  },
+  {
+    "title": "AI Gateway в эксплуатации: где теряются секунды между чатом и моделью",
+    "link": "https://habr.com/ru/companies/agima/articles/1116118/?utm_campaign=1116118&utm_source=habrahabr&utm_medium=rss",
+    "desc": "В корпоративном Mattermost наш бот запускал отдельный процесс агента командой codex exec на каждое сообщение. Даже когда человек просто уточнял предыдущий вопрос, ему приходилось ждать, пока процесс запустится снова. В чате на сайте у нас с самого начала работал постоянный серверный процесс. Мы р...",
+    "date": "2026-12-07",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "DDD Meets Gen AI",
+    "link": "https://vc.ru/dev/3304814-ddd-i-generativnyj-ii-novye-podkhody-k-razrabotke?from=rss",
+    "desc": "Этим постом я хочу открыть цикл, который будет посвящен моим поискам подходящего решения, которое позволит нам переносить доски event storming в какую-то спецификацию, которую мы потом можем использовать для разработки и для gen.ai.",
+    "date": "2026-12-07",
+    "source": "vc.ru",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
     "title": "Агент системного аналитика в VS Code: Kilo Code и память проекта без сложной инфраструктуры",
     "link": "https://habr.com/ru/articles/1116712/?utm_campaign=1116712&utm_source=habrahabr&utm_medium=rss",
     "desc": "Статья показывает, как собрать минимальный рабочий цикл ИИ-агента для системного аналитика: редактор VS Code, расширение Kilo Code, модель по API и два текстовых файла памяти проекта. Инструменты бесплатны, серверы, базы данных и платные платформы не нужны: память живёт в двух текстовых файлах вн...",
