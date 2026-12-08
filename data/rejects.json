@@ -1,27 +1,28 @@
 {
- "updated": "08.12.2026, 11:00",
- "runs": 433,
- "total_rejected": 1273731,
+ "updated": "08.12.2026, 23:55",
+ "runs": 434,
+ "total_rejected": 1275688,
  "last_run": {
-  "total": 1799,
+  "total": 1957,
   "by_reason": {
-   "нет признака ИИ": 1478,
-   "стоп-слово (бытовая техника)": 141,
-   "повтор": 95,
-   "не ИИ-профессия": 57,
-   "нет признака ИИ или ML": 22,
-   "курсы или обучение, а не вакансия": 6
+   "нет признака ИИ": 1475,
+   "стоп-слово (бытовая техника)": 158,
+   "не удалённая работа": 146,
+   "повтор": 92,
+   "не ИИ-профессия": 50,
+   "нет признака ИИ или ML": 29,
+   "курсы или обучение, а не вакансия": 7
   }
  },
  "by_reason": {
-  "нет признака ИИ": 1078409,
-  "стоп-слово (бытовая техника)": 65874,
-  "не удалённая работа": 58082,
-  "повтор": 23736,
-  "не ИИ-профессия": 19864,
+  "нет признака ИИ": 1079884,
+  "стоп-слово (бытовая техника)": 66032,
+  "не удалённая работа": 58228,
+  "повтор": 23828,
+  "не ИИ-профессия": 19914,
   "нет признака ИИ или сайта": 12726,
-  "нет признака ИИ или ML": 8325,
-  "курсы или обучение, а не вакансия": 4477,
+  "нет признака ИИ или ML": 8354,
+  "курсы или обучение, а не вакансия": 4484,
   "реклама или SEO, а не разработка": 1390,
   "реклама в ИИ-теге": 790,
   "не ИИ-профессия (слово в описании)": 38,
@@ -30,13 +31,67 @@
  },
  "items": [
   {
+   "title": "Менеджер по работе с клиентами",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1027700132195/e1ae0be8-a2bb-11f1-b956-512fe6f6cdc2",
+   "first": "2026-09-18",
+   "last": "2026-12-08",
+   "count": 4762
+  },
+  {
    "title": "Менеджер вводного урока (работа с тёплой базой)",
    "source": "hh.ru",
    "reason": "не ИИ-профессия",
    "link": "https://hh.ru/vacancy/134704649",
    "first": "2026-09-18",
    "last": "2026-12-08",
-   "count": 3804
+   "count": 3820
+  },
+  {
+   "title": "Машинист железнодорожно-строительной машины (с обучением)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1027700404797/18a21a04-900c-11f1-a7ea-794e68891a9a",
+   "first": "2026-09-18",
+   "last": "2026-12-08",
+   "count": 3312
+  },
+  {
+   "title": "Оператор БПЛА (беспилотного летательного аппарата)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1261500002730/89959017-cd89-11f1-8a66-cf4c2450ca83",
+   "first": "2026-10-23",
+   "last": "2026-12-08",
+   "count": 2998
+  },
+  {
+   "title": "Оператор систем автоматизированного контроля объектов",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1261500002730/f26e3375-8b7c-11f1-98e3-139627178c3a",
+   "first": "2026-10-30",
+   "last": "2026-12-08",
+   "count": 1743
+  },
+  {
+   "title": "мастер производственного обучения",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1024402038902/ee3a4918-8a50-11f1-bb45-4b2af1e5c9cb",
+   "first": "2026-09-18",
+   "last": "2026-12-08",
+   "count": 1080
+  },
+  {
+   "title": "Инженер-программист",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1025700514300/ecd65218-b0f9-11f1-b99e-4972ddb33ebb",
+   "first": "2026-09-18",
+   "last": "2026-12-08",
+   "count": 946
   },
   {
    "title": "Ошибки ценою в миллионы: как не попасть под штраф за некорректную работу с персональными данными",
@@ -45,7 +100,52 @@
    "link": "https://habr.com/ru/articles/1076288/?utm_campaign=1076288&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-09-18",
    "last": "2026-12-08",
-   "count": 899
+   "count": 900
+  },
+  {
+   "title": "Инженер - системный программист",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1256600026451/2e60448f-34b2-11f1-a643-f344d815f06b",
+   "first": "2026-09-18",
+   "last": "2026-12-08",
+   "count": 829
+  },
+  {
+   "title": "Швея",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1155543016419/e22ea19b-06ff-11f1-854c-672d91331a28",
+   "first": "2026-09-18",
+   "last": "2026-12-08",
+   "count": 812
+  },
+  {
+   "title": "Машинист экскаватора",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/2ef9e550-94b3-11ee-9009-cb26dff57dd7/994a8448-5415-11f1-a9ee-9db463ad26ad",
+   "first": "2026-09-18",
+   "last": "2026-12-08",
+   "count": 712
+  },
+  {
+   "title": "Слесарь",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1113256016500/4a9653a0-115a-11f0-a7cf-e7d0d2cf29b1",
+   "first": "2026-09-18",
+   "last": "2026-12-08",
+   "count": 679
+  },
+  {
+   "title": "Старший менеджер по работе с клиентами",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/bf7b31b8-8763-11f1-9699-4f4591bc4f3e",
+   "first": "2026-10-23",
+   "last": "2026-12-08",
+   "count": 674
   },
   {
    "title": "Новая отечественная Figma — Linia",
@@ -54,7 +154,7 @@
    "link": "https://habr.com/ru/articles/1088014/?utm_campaign=1088014&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-09-30",
    "last": "2026-12-08",
-   "count": 626
+   "count": 628
   },
   {
    "title": "Менеджер по продажам обучения нейросетям (GPT/AI агенты/ПРОМТы)",
@@ -63,7 +163,7 @@
    "link": "https://hh.ru/vacancy/138652446",
    "first": "2026-10-20",
    "last": "2026-12-08",
-   "count": 587
+   "count": 593
   },
   {
    "title": "Делаем веб-дизайнерские референсы с помощью ИИ",
@@ -72,7 +172,16 @@
    "link": "https://habr.com/ru/companies/studyai/articles/1092428/?utm_campaign=1092428&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-10-11",
    "last": "2026-12-08",
-   "count": 576
+   "count": 578
+  },
+  {
+   "title": "Машинист крана (крановщик)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/a5b849d0-48da-11ea-9c9f-ef76bd2a03c1/05d32d38-5379-11f1-bb82-7f8bb357025f",
+   "first": "2026-09-18",
+   "last": "2026-12-08",
+   "count": 571
   },
   {
    "title": "Умрёт ли профессия дизайнера из‑за ИИ? Реальная ситуация в индустрии",
@@ -81,7 +190,16 @@
    "link": "https://habr.com/ru/articles/1098332/?utm_campaign=1098332&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-10-24",
    "last": "2026-12-08",
-   "count": 425
+   "count": 427
+  },
+  {
+   "title": "Машинист бульдозера",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/f7f9d460-780b-11ea-91f9-736ab11edb0c/2d609768-57fe-11f0-9e37-cb26dff57dd7",
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "count": 417
   },
   {
    "title": "Вайбкодинг против старой школы: что делать дизайнерам в эпоху ИИ?",
@@ -90,7 +208,7 @@
    "link": "",
    "first": "2026-11-01",
    "last": "2026-12-08",
-   "count": 390
+   "count": 392
   },
   {
    "title": "Топ нейросетей для кода и генерации сайтов: тестируем на одном ТЗ",
@@ -99,7 +217,97 @@
    "link": "https://habr.com/ru/companies/bothub/articles/1096360/?utm_campaign=1096360&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-10-20",
    "last": "2026-12-08",
+   "count": 354
+  },
+  {
+   "title": "Научный сотрудник Центра искусственного интеллекта",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1115000005922/63567a77-b4b8-11f1-9e3c-99a7bec525ed",
+   "first": "2026-10-10",
+   "last": "2026-12-08",
    "count": 352
+  },
+  {
+   "title": "Машинист лесозаготовительной машины",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1026200861170/d309c0e0-79fb-11f1-96a1-71ec6ab38b2c",
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "count": 286
+  },
+  {
+   "title": "Аналитик больших данных",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1207700399356/2a3c8049-08bb-11f0-a533-cb26dff57dd7",
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "count": 286
+  },
+  {
+   "title": "Аналитик в области информатики и вычислительной техники",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1037739826926/097c6a38-b802-11f1-adb0-c78f30a32c76",
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "count": 286
+  },
+  {
+   "title": "Инженер отдела компьютерных и информационных технологий",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1229000019599/6de7cedb-bc06-11f1-9f94-65e58aa412cf",
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "count": 286
+  },
+  {
+   "title": "Машинист железнодорожно-строительных машин",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1023404355666/b78fcb68-a053-11f1-be6c-191a6b2a1e33",
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "count": 286
+  },
+  {
+   "title": "Инженер по защите информации",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/307770000157437/dd8a2ec8-bfe6-11f1-a6ab-f7c7dbb1567d",
+   "first": "2026-10-09",
+   "last": "2026-12-08",
+   "count": 281
+  },
+  {
+   "title": "СММ-специалист",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1257200012630/541c5301-6dfa-11f1-a0ef-714ad8f097f6",
+   "first": "2026-10-09",
+   "last": "2026-12-08",
+   "count": 281
+  },
+  {
+   "title": "Заместитель главного технолога",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1146318002797/78f894a8-9189-11f1-9253-c35c7c22d563",
+   "first": "2026-10-09",
+   "last": "2026-12-08",
+   "count": 281
+  },
+  {
+   "title": "Наждачник",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1117449006432/ffb3c265-7200-11ec-b224-57fc951f3846",
+   "first": "2026-10-09",
+   "last": "2026-12-08",
+   "count": 281
   },
   {
    "title": "Showcasing Startups on Replit",
@@ -108,7 +316,7 @@
    "link": "https://replit.com/blog/startup-showcase-2023-12-13",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 276
+   "count": 280
   },
   {
    "title": "Проверяем промышленный интерфейс на прочность: шпаргалка для UX‑дизайнеров",
@@ -117,7 +325,25 @@
    "link": "https://habr.com/ru/articles/1100336/?utm_campaign=1100336&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 275
+   "count": 277
+  },
+  {
+   "title": "Ведущий инженер по машинному обучению",
+   "source": "Работа России",
+   "reason": "курсы или обучение, а не вакансия",
+   "link": "https://trudvsem.ru/vacancy/card/1236300023849/0ed70a47-c724-11f1-aa68-7523fb122f6d",
+   "first": "2026-10-15",
+   "last": "2026-12-08",
+   "count": 250
+  },
+  {
+   "title": "Офис-менеджер",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/5147746474134/80218174-a650-11f1-8804-cdc976d3ec94",
+   "first": "2026-10-16",
+   "last": "2026-12-08",
+   "count": 248
   },
   {
    "title": "22 страницы за один рабочий день: как я сделала редизайн сайта с ИИ, не будучи дизайнером",
@@ -126,7 +352,7 @@
    "link": "https://habr.com/ru/articles/1103800/?utm_campaign=1103800&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 224
+   "count": 226
   },
   {
    "title": "Домашняя страница BTDigg Недавно я себе поменял язык интерфейса на русский на всех устройствах, ибо решил что английский...",
@@ -135,7 +361,7 @@
    "link": "https://habr.com/ru/articles/1100812/?utm_campaign=1100812&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 224
+   "count": 226
   },
   {
    "title": "Новый интерфейс для ВК Видео",
@@ -144,7 +370,7 @@
    "link": "https://habr.com/ru/articles/1099276/?utm_campaign=1099276&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 224
+   "count": 226
   },
   {
    "title": "Представлен ИИ-скилл leanrea размером 8 КБ, который помогает Codex, Claude Code, Cursor, Gemini CLI и OpenCode...",
@@ -153,7 +379,7 @@
    "link": "https://habr.com/ru/articles/1096196/?utm_campaign=1096196&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 224
+   "count": 226
   },
   {
    "title": "Штрафы от Роскомнадзора и ФАС за нарушения, допускаемые на сайте",
@@ -162,7 +388,7 @@
    "link": "https://habr.com/ru/articles/1088012/?utm_campaign=1088012&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 224
+   "count": 226
   },
   {
    "title": "Анимированные 3D-иконки стало возможно создавать одним промптом — для Claude Code вышел открытый скилл 3dicon. ИИ GPT...",
@@ -171,7 +397,7 @@
    "link": "https://habr.com/ru/articles/1086164/?utm_campaign=1086164&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 224
+   "count": 226
   },
   {
    "title": "Grid и Layout + контроль в Figma",
@@ -180,7 +406,7 @@
    "link": "https://habr.com/ru/articles/1109640/?utm_campaign=1109640&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-19",
    "last": "2026-12-08",
-   "count": 219
+   "count": 222
   },
   {
    "title": "Менеджер по продажам обучения нейросетям (AI / GPT / ПРОМТы)",
@@ -189,7 +415,34 @@
    "link": "https://hh.ru/vacancy/138504029",
    "first": "2026-11-04",
    "last": "2026-12-08",
-   "count": 215
+   "count": 217
+  },
+  {
+   "title": "педагог дополнительного образования",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1033600022345/7155f488-493c-11f1-b4d8-b7a0ba5a93f0",
+   "first": "2026-10-31",
+   "last": "2026-12-08",
+   "count": 188
+  },
+  {
+   "title": "Инженер-программист Центра технологий искусственного интеллекта",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1037403866840/5f180fb0-cede-11f1-b31d-2fdda0a89bd0",
+   "first": "2026-10-27",
+   "last": "2026-12-08",
+   "count": 175
+  },
+  {
+   "title": "Мастер",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1195958031653/29201990-be1b-11f1-9dff-97d306130813",
+   "first": "2026-10-27",
+   "last": "2026-12-08",
+   "count": 175
   },
   {
    "title": "Представлен онлайн проект с отображением часов в браузере в разных вариациях. Вот как автор проекта пояснил эту...",
@@ -198,7 +451,7 @@
    "link": "https://habr.com/ru/articles/1097936/?utm_campaign=1097936&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-17",
    "last": "2026-12-08",
-   "count": 164
+   "count": 166
   },
   {
    "title": "Как я предсказал просмотры на Хабре через ML",
@@ -207,7 +460,16 @@
    "link": "https://habr.com/ru/articles/1104972/?utm_campaign=1104972&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-08",
    "last": "2026-12-08",
-   "count": 158
+   "count": 159
+  },
+  {
+   "title": "Менеджер маркетплейсов",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1137017001153/2c30d0a8-d10e-11f1-a8c2-27821a00b960",
+   "first": "2026-11-06",
+   "last": "2026-12-08",
+   "count": 149
   },
   {
    "title": "Хейт к вайбкодерам, или как я без знания кода сделал своё первое приложение для скачивания и нарезки видео",
@@ -216,7 +478,7 @@
    "link": "https://habr.com/ru/articles/1110654/?utm_campaign=1110654&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-22",
    "last": "2026-12-08",
-   "count": 144
+   "count": 146
   },
   {
    "title": "Юридические документы на сайте: что и как размещаем?",
@@ -225,7 +487,7 @@
    "link": "https://habr.com/ru/articles/1096968/?utm_campaign=1096968&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "Представлен открытый проект Doory (бесплатная альтернатива Canva). Это полноценный графический редактор, работающий...",
@@ -234,7 +496,7 @@
    "link": "https://habr.com/ru/articles/1093306/?utm_campaign=1093306&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "CSS Anchor Positioning в картинках",
@@ -243,7 +505,7 @@
    "link": "https://habr.com/ru/articles/1092540/?utm_campaign=1092540&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "Представлен открытый проект Liquid Glass. Это решение добавляет жидкое стекло от Apple в веб‑продукты и...",
@@ -252,7 +514,7 @@
    "link": "https://habr.com/ru/articles/1092406/?utm_campaign=1092406&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "Представлен шрифт C64 Keyboard, воссозданный по фотографиям классических клавиш ретро-ПК Commodore 64 из 1982 года....",
@@ -261,7 +523,7 @@
    "link": "https://habr.com/ru/articles/1091520/?utm_campaign=1091520&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "Дизайн-тренажер: куда ведет кнопка «Назад»",
@@ -270,7 +532,7 @@
    "link": "https://habr.com/ru/articles/1091350/?utm_campaign=1091350&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "BMC на разных экранах: как мы делали адаптив без готовых макетов",
@@ -279,7 +541,7 @@
    "link": "https://habr.com/ru/companies/openyard/articles/1089472/?utm_campaign=1089472&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "Klark, часть 2: новый интерфейс, исправление существующих ошибок и аудит собственных прав",
@@ -288,7 +550,7 @@
    "link": "https://habr.com/ru/articles/1090096/?utm_campaign=1090096&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "Почему хорошего UX недостаточно: дизайнеру нужно уметь объяснять свои решения",
@@ -297,7 +559,7 @@
    "link": "https://habr.com/ru/articles/1089516/?utm_campaign=1089516&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "Как писать стили в 2026: CSS Modules, CSS‑in‑JS, Tailwind и zero‑runtime",
@@ -306,7 +568,7 @@
    "link": "https://habr.com/ru/companies/codesrc_it/articles/1087562/?utm_campaign=1087562&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "Захожу вот на один довольно известный сайт (не буду его сейчас называть - но аналогичной фигней страдают уже довольно...",
@@ -315,7 +577,7 @@
    "link": "https://habr.com/ru/articles/1087050/?utm_campaign=1087050&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 140
+   "count": 142
   },
   {
    "title": "Преподаватель онлайн-курса по искусственному интеллекту",
@@ -324,16 +586,7 @@
    "link": "https://hh.ru/vacancy/139482712",
    "first": "2026-11-13",
    "last": "2026-12-08",
-   "count": 137
-  },
-  {
-   "title": "Почему Idempotency‑Key не спасает от двойного списания и как это исправить",
-   "source": "Habr API",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/otus/articles/1095234/?utm_campaign=1095234&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-11-04",
-   "last": "2026-12-08",
-   "count": 136
+   "count": 140
   },
   {
    "title": "Как перестать жечь токены в Claude Code при работе с Figma MCP — инструкция для дизайнеров",
@@ -342,7 +595,16 @@
    "link": "",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 136
+   "count": 138
+  },
+  {
+   "title": "Почему Idempotency‑Key не спасает от двойного списания и как это исправить",
+   "source": "Habr API",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/otus/articles/1095234/?utm_campaign=1095234&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-11-04",
+   "last": "2026-12-08",
+   "count": 137
   },
   {
    "title": "Инфраструктура завтрашнего дня и K8s для нее: без нод и контейнеров, но с планировщиком электричества",
@@ -351,7 +613,7 @@
    "link": "https://habr.com/ru/companies/aenix/articles/1105586/?utm_campaign=1105586&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 129
+   "count": 130
   },
   {
    "title": "[Перевод] Как ИИ-нагрузки меняют автомасштабирование в Kubernetes",
@@ -360,7 +622,25 @@
    "link": "https://habr.com/ru/companies/vktech/articles/1109358/?utm_campaign=1109358&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-19",
    "last": "2026-12-08",
-   "count": 127
+   "count": 128
+  },
+  {
+   "title": "Специалист по маркетингу",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/313574016400030/7793dd08-79fa-11f1-be4b-5ffb8b1668a9",
+   "first": "2026-11-05",
+   "last": "2026-12-08",
+   "count": 126
+  },
+  {
+   "title": "Научный сотрудник (в области информатики и вычислительной техники)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1037700067327/82220188-e4bb-11f1-8032-372b42d702e0",
+   "first": "2026-11-21",
+   "last": "2026-12-08",
+   "count": 120
   },
   {
    "title": "DevSecOps Engineer",
@@ -369,16 +649,7 @@
    "link": "https://hh.ru/vacancy/139250975",
    "first": "2026-11-09",
    "last": "2026-12-08",
-   "count": 116
-  },
-  {
-   "title": "Product Engineer",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/139526022",
-   "first": "2026-11-16",
-   "last": "2026-12-08",
-   "count": 114
+   "count": 117
   },
   {
    "title": "Как алгоритмы соцсетей ухудшили UX и привели к деградации визуального вкуса пользователя",
@@ -387,7 +658,25 @@
    "link": "https://habr.com/ru/articles/1112450/?utm_campaign=1112450&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-27",
    "last": "2026-12-08",
-   "count": 114
+   "count": 117
+  },
+  {
+   "title": "Product Engineer",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/139526022",
+   "first": "2026-11-16",
+   "last": "2026-12-08",
+   "count": 115
+  },
+  {
+   "title": "Дизайнер",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/319774600590543/1de46268-bb15-11f1-9a11-2f8460579df4",
+   "first": "2026-11-10",
+   "last": "2026-12-08",
+   "count": 115
   },
   {
    "title": "Как я пыталась разобраться в Claude Code, а в итоге сделала плагин для Figma",
@@ -396,7 +685,7 @@
    "link": "",
    "first": "2026-11-09",
    "last": "2026-12-08",
-   "count": 113
+   "count": 114
   },
   {
    "title": "Шрифт — это не просто буквы: как устроен шрифтовой дизайн, что изменят нейросети и за что на самом деле платят",
@@ -405,7 +694,7 @@
    "link": "",
    "first": "2026-11-09",
    "last": "2026-12-08",
-   "count": 113
+   "count": 114
   },
   {
    "title": "Извлечение генома стиля в Chat GPT: от референса до готового скила",
@@ -414,7 +703,7 @@
    "link": "",
    "first": "2026-11-09",
    "last": "2026-12-08",
-   "count": 113
+   "count": 114
   },
   {
    "title": "Можно ли собрать работающий интерфейс на ИИ за час?",
@@ -432,7 +721,7 @@
    "link": "",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 112
+   "count": 113
   },
   {
    "title": "Готов ли российский e-com и финтех к ИИ-агентам? Обзор 424 рыночных продуктов",
@@ -441,7 +730,7 @@
    "link": "https://habr.com/ru/articles/1104816/?utm_campaign=1104816&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 112
+   "count": 113
   },
   {
    "title": "Руководитель AI-видеопродакшна / AI Content Lead",
@@ -450,7 +739,43 @@
    "link": "https://hh.ru/vacancy/139704325",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 106
+   "count": 108
+  },
+  {
+   "title": "Аналитик",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1183668000823/b2109450-da17-11f1-ae60-dd0b0dae9acc",
+   "first": "2026-11-10",
+   "last": "2026-12-08",
+   "count": 104
+  },
+  {
+   "title": "старший менеджер по работе с клиентами (Оренбургская обл)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/2f17ca28-ac52-11f1-9f0e-a574101ccb6b",
+   "first": "2026-11-11",
+   "last": "2026-12-08",
+   "count": 100
+  },
+  {
+   "title": "Старший менеджер по работе с клиентами (Ульяновская область)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/ba8d0ed8-ac25-11f1-86d3-9d322d9153e2",
+   "first": "2026-11-11",
+   "last": "2026-12-08",
+   "count": 100
+  },
+  {
+   "title": "Старший менеджер по работе с клиентами (Саратовская область)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/1e3584a0-ac24-11f1-9f0e-a574101ccb6b",
+   "first": "2026-11-11",
+   "last": "2026-12-08",
+   "count": 100
   },
   {
    "title": "Senior ML Engineer, Content | Старший инженер по машинному обучению, Контент",
@@ -459,7 +784,16 @@
    "link": "https://hh.ru/vacancy/139269422",
    "first": "2026-11-10",
    "last": "2026-12-08",
-   "count": 95
+   "count": 96
+  },
+  {
+   "title": "Клиентский менеджер удаленных продаж (г.Тольятти) ПАО Сбербанк",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/08c106d8-dd0c-11f1-85a3-474eaeed7395",
+   "first": "2026-11-12",
+   "last": "2026-12-08",
+   "count": 96
   },
   {
    "title": "Building the Agent Host Protocol for sessions that continue across devices",
@@ -471,13 +805,49 @@
    "count": 94
   },
   {
+   "title": "учитель информатики",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1021800641125/8cce7a08-dd9a-11f1-8798-75bc1c1c1094",
+   "first": "2026-11-14",
+   "last": "2026-12-08",
+   "count": 87
+  },
+  {
+   "title": "Старший менеджер по работе с клиентами (Пензенская область)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/871d11c8-ac26-11f1-8587-2b3d872122a6",
+   "first": "2026-11-14",
+   "last": "2026-12-08",
+   "count": 87
+  },
+  {
    "title": "Научить AI понимать строительный объект",
    "source": "Habr Big Data",
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/articles/1107928/?utm_campaign=1107928&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-17",
    "last": "2026-12-08",
-   "count": 82
+   "count": 83
+  },
+  {
+   "title": "Специалист по AI, GPT, ML",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/326090000025251/e389fe29-a5f8-11f1-b4b9-312b1e80675a",
+   "first": "2026-11-15",
+   "last": "2026-12-08",
+   "count": 83
+  },
+  {
+   "title": "Менеджер выездного сервиса (Пензенская область)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/4e9f6018-ac43-11f1-8587-2b3d872122a6",
+   "first": "2026-11-15",
+   "last": "2026-12-08",
+   "count": 83
   },
   {
    "title": "Токены жгут быстрее, чем успевают строить дата‑центры",
@@ -486,7 +856,7 @@
    "link": "https://habr.com/ru/companies/bothub/articles/1108774/?utm_campaign=1108774&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-18",
    "last": "2026-12-08",
-   "count": 78
+   "count": 79
   },
   {
    "title": "Как Bybit заблокировал мне единственный счет и карту заграницей",
@@ -495,7 +865,7 @@
    "link": "https://habr.com/ru/articles/1086458/?utm_campaign=1086458&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-18",
    "last": "2026-12-08",
-   "count": 78
+   "count": 79
   },
   {
    "title": "Биржа Инфостарта: новые задачи по 1С за 12-18 августа На Бирже заказов Инфостарта появиись новые задачи для...",
@@ -504,7 +874,7 @@
    "link": "https://habr.com/ru/companies/infostart/articles/1072168/?utm_campaign=1072168&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-18",
    "last": "2026-12-08",
-   "count": 78
+   "count": 79
   },
   {
    "title": "Я фрилансер, и я уйду, как только заказчик захочет меня контролировать",
@@ -513,7 +883,16 @@
    "link": "https://habr.com/ru/companies/projecto/articles/1061712/?utm_campaign=1061712&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-18",
    "last": "2026-12-08",
-   "count": 78
+   "count": 79
+  },
+  {
+   "title": "Клиентский менеджер контактного центра (г.Волгоград) ПАО Сбербанк",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/dc8d0bf8-b041-11f1-9b06-338bb3104f83",
+   "first": "2026-11-16",
+   "last": "2026-12-08",
+   "count": 79
   },
   {
    "title": "Автоматизация в отделе дизайна, часть 3: дизайн без Figma, регистрации и SMS",
@@ -522,7 +901,7 @@
    "link": "https://habr.com/ru/articles/1109472/?utm_campaign=1109472&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-19",
    "last": "2026-12-08",
-   "count": 77
+   "count": 78
   },
   {
    "title": "Hello World",
@@ -531,7 +910,7 @@
    "link": "https://replit.com/blog/helloworld",
    "first": "2026-11-27",
    "last": "2026-12-08",
-   "count": 76
+   "count": 78
   },
   {
    "title": "Vercel completes ISO/IEC 42001:2023 certification",
@@ -540,7 +919,7 @@
    "link": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
    "first": "2026-11-27",
    "last": "2026-12-08",
-   "count": 76
+   "count": 78
   },
   {
    "title": "«Селдон»: как я учила модель предсказывать войны и девальвации и не подглядывать в будущее",
@@ -549,7 +928,7 @@
    "link": "https://habr.com/ru/articles/1109014/?utm_campaign=1109014&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 75
+   "count": 76
   },
   {
    "title": "FinOps для GPU или кто платит за праздник",
@@ -558,7 +937,16 @@
    "link": "https://habr.com/ru/articles/1111644/?utm_campaign=1111644&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-25",
    "last": "2026-12-08",
-   "count": 72
+   "count": 73
+  },
+  {
+   "title": "Главный специалист",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1035008250947/2240574c-9e11-11f0-a18c-bdc82d0d5dcd",
+   "first": "2026-11-19",
+   "last": "2026-12-08",
+   "count": 73
   },
   {
    "title": "Как не стоит делать редизайн или новый редактор статей",
@@ -567,7 +955,7 @@
    "link": "https://habr.com/ru/articles/1109638/?utm_campaign=1109638&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 70
+   "count": 71
   },
   {
    "title": "Создание HTML‑прототипа аутрич‑системы с помощью ИИ за 7 часов",
@@ -576,7 +964,7 @@
    "link": "https://habr.com/ru/articles/1108884/?utm_campaign=1108884&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 70
+   "count": 71
   },
   {
    "title": "Rolls‑Royce выпустила набор для игры в нарды, на разработку которого ушло более года",
@@ -585,7 +973,7 @@
    "link": "https://habr.com/ru/articles/1108740/?utm_campaign=1108740&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 70
+   "count": 71
   },
   {
    "title": "«Скинь ссылку на макет»: как мы перестали искать дизайн по релизным файлам",
@@ -594,7 +982,25 @@
    "link": "https://habr.com/ru/companies/kaspersky/articles/1102826/?utm_campaign=1102826&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 70
+   "count": 71
+  },
+  {
+   "title": "A New Community For In-House UX People",
+   "source": "Smashing Magazine",
+   "reason": "нет признака ИИ",
+   "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
+   "first": "2026-11-20",
+   "last": "2026-12-08",
+   "count": 71
+  },
+  {
+   "title": "Modern CSS Might Make Your Front-End More Complex",
+   "source": "Smashing Magazine",
+   "reason": "нет признака ИИ",
+   "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
+   "first": "2026-11-20",
+   "last": "2026-12-08",
+   "count": 71
   },
   {
    "title": "Первому iPod исполнилось 25 лет",
@@ -606,31 +1012,13 @@
    "count": 70
   },
   {
-   "title": "A New Community For In-House UX People",
-   "source": "Smashing Magazine",
-   "reason": "нет признака ИИ",
-   "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-   "first": "2026-11-20",
-   "last": "2026-12-08",
-   "count": 70
-  },
-  {
-   "title": "Modern CSS Might Make Your Front-End More Complex",
-   "source": "Smashing Magazine",
-   "reason": "нет признака ИИ",
-   "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
-   "first": "2026-11-20",
-   "last": "2026-12-08",
-   "count": 70
-  },
-  {
    "title": "Менеджер по продажам роботизированных поломоечных машин",
    "source": "hh.ru",
    "reason": "не ИИ-профессия",
    "link": "https://hh.ru/vacancy/139373226",
    "first": "2026-11-12",
    "last": "2026-12-08",
-   "count": 69
+   "count": 70
   },
   {
    "title": "Верификация фактов с помощью графа знаний и локальной LLM: GraphRAG на Wikidata, Neo4j и Llama 3.1",
@@ -639,7 +1027,7 @@
    "link": "https://habr.com/ru/articles/1111636/?utm_campaign=1111636&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-24",
    "last": "2026-12-08",
-   "count": 68
+   "count": 69
   },
   {
    "title": "Junior Data Scientist",
@@ -648,7 +1036,16 @@
    "link": "https://hh.ru/vacancy/139692537",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 67
+   "count": 69
+  },
+  {
+   "title": "Автор курса по искусственному интеллекту (ИИ)",
+   "source": "hh.ru",
+   "reason": "курсы или обучение, а не вакансия",
+   "link": "https://hh.ru/vacancy/139587222",
+   "first": "2026-11-17",
+   "last": "2026-12-08",
+   "count": 68
   },
   {
    "title": "Incident Report: March 30th, 2026 — Authenticated user data cached",
@@ -657,7 +1054,7 @@
    "link": "https://blog.railway.com/p/incident-report-march-30-2026-authenticated-user-data-cached",
    "first": "2026-11-28",
    "last": "2026-12-08",
-   "count": 64
+   "count": 66
   },
   {
    "title": "Налог на кириллицу: сколько токенов стоит русский текст в GPT, Claude, Gemini, DeepSeek, Qwen и YandexGPT",
@@ -666,7 +1063,7 @@
    "link": "https://habr.com/ru/articles/1113434/?utm_campaign=1113434&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-28",
    "last": "2026-12-08",
-   "count": 62
+   "count": 63
   },
   {
    "title": "Ассистент менеджера по продажам / Специалист по сопровождению клиентов",
@@ -678,6 +1075,33 @@
    "count": 61
   },
   {
+   "title": "Bitrix24 SDK: Король умер, да здравствует король",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1111340/?utm_campaign=1111340&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-11-24",
+   "last": "2026-12-08",
+   "count": 60
+  },
+  {
+   "title": "Иконки шрифтовые или обычные квадратные?",
+   "source": "Habr Веб-дизайн",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1114720/?utm_campaign=1114720&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-02",
+   "last": "2026-12-08",
+   "count": 60
+  },
+  {
+   "title": "Почему Premium‑интерфейсы часто нарушают правила «хорошего UX»: 7 принципов проектирования дорогих продуктов",
+   "source": "Habr Веб-дизайн",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1114698/?utm_campaign=1114698&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-02",
+   "last": "2026-12-08",
+   "count": 60
+  },
+  {
    "title": "Методист по Искусственному интеллекту",
    "source": "hh.ru",
    "reason": "курсы или обучение, а не вакансия",
@@ -687,40 +1111,13 @@
    "count": 59
   },
   {
-   "title": "Bitrix24 SDK: Король умер, да здравствует король",
-   "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1111340/?utm_campaign=1111340&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-11-24",
-   "last": "2026-12-08",
-   "count": 59
-  },
-  {
-   "title": "Иконки шрифтовые или обычные квадратные?",
-   "source": "Habr Веб-дизайн",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1114720/?utm_campaign=1114720&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-02",
-   "last": "2026-12-08",
-   "count": 57
-  },
-  {
-   "title": "Почему Premium‑интерфейсы часто нарушают правила «хорошего UX»: 7 принципов проектирования дорогих продуктов",
-   "source": "Habr Веб-дизайн",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1114698/?utm_campaign=1114698&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-02",
-   "last": "2026-12-08",
-   "count": 57
-  },
-  {
    "title": "Старший Data Scientist, Команда модерации селлерского контента",
    "source": "hh.ru",
    "reason": "не ИИ-профессия",
    "link": "https://hh.ru/vacancy/138880272",
    "first": "2026-11-26",
    "last": "2026-12-08",
-   "count": 52
+   "count": 53
   },
   {
    "title": "Сценарист reels/коротких вертикальных видео",
@@ -729,7 +1126,7 @@
    "link": "https://hh.ru/vacancy/139766180",
    "first": "2026-11-23",
    "last": "2026-12-08",
-   "count": 51
+   "count": 52
   },
   {
    "title": "Бот отвечает по базе знаний, а суммы и ссылки за ним проверяет код",
@@ -738,7 +1135,7 @@
    "link": "https://habr.com/ru/articles/1115596/?utm_campaign=1115596&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 50
+   "count": 52
   },
   {
    "title": "От табуретки до роевой агентной [операционной?] системы",
@@ -747,25 +1144,7 @@
    "link": "https://habr.com/ru/articles/1105070/?utm_campaign=1105070&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-02",
    "last": "2026-12-08",
-   "count": 50
-  },
-  {
-   "title": "От категорийных весогабаритов к ML: как создаём модели, чтобы точнее предсказывать стоимость доставки на Авито",
-   "source": "Habr ML",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/companies/avito/articles/1110140/?utm_campaign=1110140&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-11-25",
-   "last": "2026-12-08",
-   "count": 49
-  },
-  {
-   "title": "Собрал себе суфлёра для созвонов: русская речь в текст за секунду прямо на ноутбуке",
-   "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1115314/?utm_campaign=1115314&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-03",
-   "last": "2026-12-08",
-   "count": 48
+   "count": 52
   },
   {
    "title": "Цвета, которые HABR ненавидит",
@@ -774,7 +1153,7 @@
    "link": "https://habr.com/ru/articles/1115302/?utm_campaign=1115302&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 48
+   "count": 51
   },
   {
    "title": "Институт цвета Pantone объявил цвет 2027 года — Aqua Splash («Всплеск воды»)",
@@ -783,7 +1162,25 @@
    "link": "https://habr.com/ru/articles/1114814/?utm_campaign=1114814&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 48
+   "count": 51
+  },
+  {
+   "title": "От категорийных весогабаритов к ML: как создаём модели, чтобы точнее предсказывать стоимость доставки на Авито",
+   "source": "Habr ML",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/companies/avito/articles/1110140/?utm_campaign=1110140&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-11-25",
+   "last": "2026-12-08",
+   "count": 50
+  },
+  {
+   "title": "Собрал себе суфлёра для созвонов: русская речь в текст за секунду прямо на ноутбуке",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1115314/?utm_campaign=1115314&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-03",
+   "last": "2026-12-08",
+   "count": 49
   },
   {
    "title": "Дизайнер машинной вышивки",
@@ -792,7 +1189,7 @@
    "link": "https://hh.ru/vacancy/139640643",
    "first": "2026-11-19",
    "last": "2026-12-08",
-   "count": 47
+   "count": 48
   },
   {
    "title": "«Зомби‑UI»: почему крупные бренды начали выпускать интерфейсы, которые стыдно показывать",
@@ -801,7 +1198,16 @@
    "link": "https://habr.com/ru/articles/1112820/?utm_campaign=1112820&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-27",
    "last": "2026-12-08",
-   "count": 46
+   "count": 47
+  },
+  {
+   "title": "Специалист по искусственному интеллекту",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1212400028290/21f95c2a-e3d7-11f1-8032-372b42d702e0",
+   "first": "2026-11-24",
+   "last": "2026-12-08",
+   "count": 47
   },
   {
    "title": "Дизайнер машинной вышивки Wilcom",
@@ -810,7 +1216,7 @@
    "link": "https://hh.ru/vacancy/139687668",
    "first": "2026-11-20",
    "last": "2026-12-08",
-   "count": 44
+   "count": 45
   },
   {
    "title": "Я задал 97 нейросетям 10 вопросов по справке Яндекса и Google. Как я считал баллы и где мог ошибиться",
@@ -818,6 +1224,15 @@
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/articles/1116410/?utm_campaign=1116410&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-06",
+   "last": "2026-12-08",
+   "count": 45
+  },
+  {
+   "title": "Стратегии TradingView: можно ли на них заработать?",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1114636/?utm_campaign=1114636&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-02",
    "last": "2026-12-08",
    "count": 44
   },
@@ -831,22 +1246,13 @@
    "count": 43
   },
   {
-   "title": "Стратегии TradingView: можно ли на них заработать?",
-   "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1114636/?utm_campaign=1114636&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-02",
-   "last": "2026-12-08",
-   "count": 43
-  },
-  {
    "title": "physis: Kubernetes без нод, который сам решает, на какой физике вычислять. Инфраструктура завтрашнего дня, часть 2",
    "source": "Habr Open Source",
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/companies/aenix/articles/1115542/?utm_campaign=1115542&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 41
+   "count": 43
   },
   {
    "title": "Вредные советы: как создать худший на свете MCP-сервер",
@@ -855,7 +1261,7 @@
    "link": "https://habr.com/ru/articles/1116046/?utm_campaign=1116046&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-05",
    "last": "2026-12-08",
-   "count": 39
+   "count": 40
   },
   {
    "title": "Как клиент Ollama принимает неполный ответ за готовый",
@@ -864,7 +1270,7 @@
    "link": "https://habr.com/ru/companies/otus/articles/1101922/?utm_campaign=1101922&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-03",
    "last": "2026-12-08",
-   "count": 39
+   "count": 40
   },
   {
    "title": "Вырастить, а не дообучить: как мы нарастили песенную модель YuE2 с 3,6 до 4,6 млрд параметров на трёх RTX 3090",
@@ -891,7 +1297,7 @@
    "link": "https://habr.com/ru/articles/1113782/?utm_campaign=1113782&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-30",
    "last": "2026-12-08",
-   "count": 37
+   "count": 38
   },
   {
    "title": "GigaAM‑v4 против GigaAM‑v3: замерил в чем разница",
@@ -900,7 +1306,16 @@
    "link": "https://habr.com/ru/articles/1113600/?utm_campaign=1113600&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-30",
    "last": "2026-12-08",
-   "count": 37
+   "count": 38
+  },
+  {
+   "title": "Доцент кафедры информационных систем и вычислительной техники",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1027800507591/baec5398-396b-11f1-9a2a-17c964ea3db7",
+   "first": "2026-11-26",
+   "last": "2026-12-08",
+   "count": 38
   },
   {
    "title": "[Перевод] Как быть амбициознее в работе с ИИ: руководство от команды Claude и зачем к MCP-данным прикладывать инструкции",
@@ -908,6 +1323,15 @@
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/articles/1113666/?utm_campaign=1113666&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-30",
+   "last": "2026-12-08",
+   "count": 36
+  },
+  {
+   "title": "Руководитель направления (Senior Data Scientist)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/139155714",
+   "first": "2026-12-03",
    "last": "2026-12-08",
    "count": 35
   },
@@ -921,19 +1345,19 @@
    "count": 34
   },
   {
-   "title": "Руководитель направления (Senior Data Scientist)",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/139155714",
-   "first": "2026-12-03",
-   "last": "2026-12-08",
-   "count": 33
-  },
-  {
    "title": "Как я трое суток вытаскивал RAID5 на QNAP: виртуальный массив в RAM, правка суперблоков руками и XOR на Python (часть 2)",
    "source": "Habr Python",
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/articles/1115522/?utm_campaign=1115522&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-04",
+   "last": "2026-12-08",
+   "count": 34
+  },
+  {
+   "title": "Водитель автомобиля грузового/специального",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/b189b290-f4b6-11ed-ba4d-6dd05d3608f2/9b856b28-c7bb-11f1-a5f9-092714e38fda",
    "first": "2026-12-04",
    "last": "2026-12-08",
    "count": 32
@@ -945,7 +1369,7 @@
    "link": "https://habr.com/ru/articles/1115208/?utm_campaign=1115208&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-03",
    "last": "2026-12-08",
-   "count": 30
+   "count": 31
   },
   {
    "title": "Delta Lake без привязки к Databricks: Spark, Flink, Trino и delta-rs",
@@ -954,7 +1378,16 @@
    "link": "https://habr.com/ru/companies/piter/articles/1115502/?utm_campaign=1115502&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 30
+   "count": 31
+  },
+  {
+   "title": "Дизайнер инфографики для Wildberries",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/139892414",
+   "first": "2026-11-27",
+   "last": "2026-12-08",
+   "count": 31
   },
   {
    "title": "От хиральной молекулы к графовой нейросети: как 396 типов обонятельных рецепторов кодируют запахи и где пределы ИИ",
@@ -980,6 +1413,24 @@
    "reason": "не ИИ-профессия",
    "link": "https://hh.ru/vacancy/140022094",
    "first": "2026-12-02",
+   "last": "2026-12-08",
+   "count": 30
+  },
+  {
+   "title": "Специалист по защите информации",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1187700010618/4e288598-ac47-11f1-9f0e-a574101ccb6b",
+   "first": "2026-11-28",
+   "last": "2026-12-08",
+   "count": 30
+  },
+  {
+   "title": "Менеджер по продажам обучения по Нейросетям для детей",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/139431118",
+   "first": "2026-12-01",
    "last": "2026-12-08",
    "count": 29
   },
@@ -1008,7 +1459,7 @@
    "link": "https://habr.com/ru/companies/ru_mts/articles/1113328/?utm_campaign=1113328&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-01",
    "last": "2026-12-08",
-   "count": 27
+   "count": 28
   },
   {
    "title": "Лимиты Claude, ChatGPT и Gemini: почему «иксы» подписок считают не то и на что потратить $200",
@@ -1020,22 +1471,13 @@
    "count": 27
   },
   {
-   "title": "Менеджер по продажам обучения по Нейросетям для детей",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/139431118",
-   "first": "2026-12-01",
-   "last": "2026-12-08",
-   "count": 27
-  },
-  {
    "title": "Прожорливые SQL-запросы, Flink с напильником и зоопарк Dockerfile",
    "source": "Habr ML",
    "reason": "нет признака ИИ",
    "link": "https://habr.com/ru/companies/X5Tech/articles/1114038/?utm_campaign=1114038&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-03",
    "last": "2026-12-08",
-   "count": 26
+   "count": 27
   },
   {
    "title": "Продвинутый курс по Kubernetes на damn.academy. Бесплатно и интерактивно прямо в браузере или на вашем компьютере",
@@ -1044,7 +1486,7 @@
    "link": "https://habr.com/ru/companies/aenix/articles/1116134/?utm_campaign=1116134&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-05",
    "last": "2026-12-08",
-   "count": 25
+   "count": 26
   },
   {
    "title": "Кодинг-бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next",
@@ -1065,13 +1507,31 @@
    "count": 24
   },
   {
+   "title": "Ведущий специалист по разметке данных",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/9352b5e0-ef41-11f1-bcef-cb296eea07e8",
+   "first": "2026-12-05",
+   "last": "2026-12-08",
+   "count": 24
+  },
+  {
    "title": "Автор студенческих работ (Технологические машины и оборудование/нефтегазовое дело)",
    "source": "hh.ru",
    "reason": "нет признака ИИ или ML",
    "link": "https://hh.ru/vacancy/140015729",
    "first": "2026-12-02",
    "last": "2026-12-08",
-   "count": 22
+   "count": 23
+  },
+  {
+   "title": "Как мы превратили помойку идей в управляемый бэклог",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/companies/ru_mts/articles/1115056/?utm_campaign=1115056&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-03",
+   "last": "2026-12-08",
+   "count": 23
   },
   {
    "title": "Семантическая связь на -24 дБ: JSCC поверх чирп-модуляции (CSS) для КВ и УКВ-эфира",
@@ -1083,31 +1543,13 @@
    "count": 22
   },
   {
-   "title": "Как мы превратили помойку идей в управляемый бэклог",
-   "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/companies/ru_mts/articles/1115056/?utm_campaign=1115056&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-03",
-   "last": "2026-12-08",
-   "count": 22
-  },
-  {
    "title": "Меня задолбал Obsidian — и за 4 месяца я сделал бесплатную замену Obsidian, Notion, Miro и Xmind с поддержкой ИИ‑агентов",
    "source": "Habr AI",
    "reason": "нет признака ИИ",
    "link": "https://habr.com/ru/articles/1114526/?utm_campaign=1114526&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-02",
    "last": "2026-12-08",
-   "count": 21
-  },
-  {
-   "title": "Canva сократила расходы на ИИ для проверки изображений на 85%",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-04",
-   "last": "2026-12-08",
-   "count": 20
+   "count": 22
   },
   {
    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
@@ -1116,7 +1558,16 @@
    "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
    "first": "2026-12-06",
    "last": "2026-12-08",
-   "count": 20
+   "count": 22
+  },
+  {
+   "title": "Canva сократила расходы на ИИ для проверки изображений на 85%",
+   "source": "Habr AI Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-04",
+   "last": "2026-12-08",
+   "count": 21
   },
   {
    "title": "Кто из экспертов действительно умеет предсказывать будущее? Проверяем десятилетия прогнозов с помощью ИИ",
@@ -1134,7 +1585,7 @@
    "link": "",
    "first": "2026-12-02",
    "last": "2026-12-08",
-   "count": 19
+   "count": 20
   },
   {
    "title": "Art of play in the age of AI",
@@ -1143,7 +1594,7 @@
    "link": "",
    "first": "2026-12-02",
    "last": "2026-12-08",
-   "count": 19
+   "count": 20
   },
   {
    "title": "How to choose the next safe step in application modernization",
@@ -1152,7 +1603,7 @@
    "link": "",
    "first": "2026-12-02",
    "last": "2026-12-08",
-   "count": 19
+   "count": 20
   },
   {
    "title": "Maintainers don’t need more AI bug reports. They need fixes.",
@@ -1161,7 +1612,16 @@
    "link": "",
    "first": "2026-12-02",
    "last": "2026-12-08",
-   "count": 19
+   "count": 20
+  },
+  {
+   "title": "Специалист отдела налогового консультирования",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1097746859715/e089e120-dda9-11f1-89c5-bd417410d521",
+   "first": "2026-12-01",
+   "last": "2026-12-08",
+   "count": 20
   },
   {
    "title": "Личный помощник руководителя",
@@ -1179,7 +1639,7 @@
    "link": "",
    "first": "2026-12-03",
    "last": "2026-12-08",
-   "count": 18
+   "count": 19
   },
   {
    "title": "Логист на платформу VSTAR",
@@ -1188,7 +1648,7 @@
    "link": "https://hh.ru/vacancy/139373129",
    "first": "2026-12-03",
    "last": "2026-12-08",
-   "count": 18
+   "count": 19
   },
   {
    "title": "Бенчмарк-байки: как я ИИ для геймдева выбирал",
@@ -1206,7 +1666,7 @@
    "link": "https://habr.com/ru/companies/selectel/articles/1115142/?utm_campaign=1115142&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 16
+   "count": 17
   },
   {
    "title": "Уплотнение оперативной памяти на Linux-узлах: стендовые замеры и расчёт экономики для ЦОД",
@@ -1215,7 +1675,7 @@
    "link": "https://habr.com/ru/articles/1114460/?utm_campaign=1114460&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 16
+   "count": 17
   },
   {
    "title": "Объект, тест, проверка: универсальный доменный разбор Data Quality",
@@ -1224,7 +1684,7 @@
    "link": "https://habr.com/ru/companies/rostelecom/articles/1114452/?utm_campaign=1114452&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 16
+   "count": 17
   },
   {
    "title": "Стоит ли переписывать критичные узлы сразу на Assembler? Взгляд сквозь призму 400+ бенчмарков",
@@ -1233,7 +1693,25 @@
    "link": "https://habr.com/ru/articles/1113620/?utm_campaign=1113620&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 16
+   "count": 17
+  },
+  {
+   "title": "Kimi K3.1 Pro без цензуры: самая умная модель с открытыми весами",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1116748/?utm_campaign=1116748&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-07",
+   "last": "2026-12-08",
+   "count": 17
+  },
+  {
+   "title": "Дежурный по железнодорожной станции",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1111903001495/6a776bd8-4397-11f1-aa71-659f9ad1813b",
+   "first": "2026-12-03",
+   "last": "2026-12-08",
+   "count": 17
   },
   {
    "title": "SMM-специалист / AI-наставник (нейросети)",
@@ -1242,7 +1720,7 @@
    "link": "https://hh.ru/vacancy/139745617",
    "first": "2026-12-01",
    "last": "2026-12-08",
-   "count": 15
+   "count": 16
   },
   {
    "title": "Агент по продаже автомобилей",
@@ -1251,7 +1729,7 @@
    "link": "https://hh.ru/vacancy/139488736",
    "first": "2026-12-05",
    "last": "2026-12-08",
-   "count": 15
+   "count": 16
   },
   {
    "title": "О самостоятельности программирующих агентов. Часть 4: Исследование и выводы",
@@ -1260,7 +1738,7 @@
    "link": "https://habr.com/ru/articles/1116562/?utm_campaign=1116562&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-07",
    "last": "2026-12-08",
-   "count": 14
+   "count": 15
   },
   {
    "title": "О самостоятельности программирующих агентов. Часть 2: Проверка изменений",
@@ -1269,7 +1747,7 @@
    "link": "https://habr.com/ru/articles/1116556/?utm_campaign=1116556&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-07",
    "last": "2026-12-08",
-   "count": 14
+   "count": 15
   },
   {
    "title": "О самостоятельности программирующих агентов. Часть 1: Права агента и обратная связь",
@@ -1278,7 +1756,7 @@
    "link": "https://habr.com/ru/articles/1116550/?utm_campaign=1116550&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-07",
    "last": "2026-12-08",
-   "count": 14
+   "count": 15
   },
   {
    "title": "10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395",
@@ -1287,7 +1765,25 @@
    "link": "",
    "first": "2026-12-07",
    "last": "2026-12-08",
-   "count": 14
+   "count": 15
+  },
+  {
+   "title": "Руководитель проектов по искусственному интеллекту",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1187746589359/ee799e08-ee53-11f1-b245-9de5e05a91dd",
+   "first": "2026-12-04",
+   "last": "2026-12-08",
+   "count": 15
+  },
+  {
+   "title": "Маркетолог центра технологий искусственного интеллекта - продажи",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1037403866840/b669f988-eef6-11f1-9cdc-43923099fc79",
+   "first": "2026-12-04",
+   "last": "2026-12-08",
+   "count": 15
   },
   {
    "title": "Магия prompt-инга | Заклинание #1 «МЕТА-ИНФОРМАЦИЯ»",
@@ -1308,22 +1804,13 @@
    "count": 14
   },
   {
-   "title": "Kimi K3.1 Pro без цензуры: самая умная модель с открытыми весами",
-   "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1116748/?utm_campaign=1116748&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-07",
-   "last": "2026-12-08",
-   "count": 14
-  },
-  {
    "title": "Руководитель отдела по закупке рекламы / Head of media buying (FB)",
    "source": "hh.ru",
    "reason": "не ИИ-профессия",
    "link": "https://hh.ru/vacancy/139564284",
    "first": "2026-12-03",
    "last": "2026-12-08",
-   "count": 13
+   "count": 14
   },
   {
    "title": "Менеджер по персоналу",
@@ -1332,7 +1819,7 @@
    "link": "https://hh.ru/vacancy/140007313",
    "first": "2026-12-03",
    "last": "2026-12-08",
-   "count": 13
+   "count": 14
   },
   {
    "title": "Старший креативный дизайнер",
@@ -1341,16 +1828,7 @@
    "link": "https://hh.ru/vacancy/139564553",
    "first": "2026-12-03",
    "last": "2026-12-08",
-   "count": 13
-  },
-  {
-   "title": "Почему ИИ-генераторы ломаются на фразе «поверни объект на 45°» и как собрать честные 360° из одной плоской картинки",
-   "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1116122/?utm_campaign=1116122&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-06",
-   "last": "2026-12-08",
-   "count": 12
+   "count": 14
   },
   {
    "title": "These are the gifts developers will actually want",
@@ -1359,7 +1837,7 @@
    "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
    "first": "2026-12-07",
    "last": "2026-12-08",
-   "count": 12
+   "count": 14
   },
   {
    "title": "The best things in open source are built together",
@@ -1368,7 +1846,16 @@
    "link": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
    "first": "2026-12-07",
    "last": "2026-12-08",
-   "count": 12
+   "count": 14
+  },
+  {
+   "title": "Почему ИИ-генераторы ломаются на фразе «поверни объект на 45°» и как собрать честные 360° из одной плоской картинки",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1116122/?utm_campaign=1116122&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-06",
+   "last": "2026-12-08",
+   "count": 13
   },
   {
    "title": "Прогнозирование волатильности",
@@ -1395,7 +1882,7 @@
    "link": "https://hh.ru/vacancy/140164488",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 11
+   "count": 12
   },
   {
    "title": "Преподаватель направления \"Нейросети для юриста\" / Разработчик программ по направлению",
@@ -1413,7 +1900,7 @@
    "link": "https://hh.ru/vacancy/140130864",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 10
+   "count": 11
   },
   {
    "title": "Менеджер по продажам (удаленно)",
@@ -1422,7 +1909,25 @@
    "link": "https://hh.ru/vacancy/140163770",
    "first": "2026-12-04",
    "last": "2026-12-08",
-   "count": 10
+   "count": 11
+  },
+  {
+   "title": "Project Manager / Менеджер проектов в онлайн-школе",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140083788",
+   "first": "2026-12-07",
+   "last": "2026-12-08",
+   "count": 11
+  },
+  {
+   "title": "Операционный директор на маркетплейс Wildberries Ozon (с опытом более 2-х лет)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/139895259",
+   "first": "2026-12-03",
+   "last": "2026-12-08",
+   "count": 11
   },
   {
    "title": "Junior Software Development Engineer in Test (Quality & AI focus)",
@@ -1461,20 +1966,29 @@
    "count": 10
   },
   {
+   "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-07",
+   "last": "2026-12-08",
+   "count": 10
+  },
+  {
+   "title": "Купил по API модель на 400B, а отвечает мелкая в кривом INT4: как криптографически поймать подмену LLM",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-07",
+   "last": "2026-12-08",
+   "count": 10
+  },
+  {
    "title": "Креатор, художник, UGC",
    "source": "hh.ru",
    "reason": "нет признака ИИ или ML",
    "link": "https://hh.ru/vacancy/139266243",
    "first": "2026-12-06",
-   "last": "2026-12-08",
-   "count": 9
-  },
-  {
-   "title": "Project Manager / Менеджер проектов в онлайн-школе",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140083788",
-   "first": "2026-12-07",
    "last": "2026-12-08",
    "count": 9
   },
@@ -1485,10 +1999,19 @@
    "link": "https://hh.ru/vacancy/140077257",
    "first": "2026-12-05",
    "last": "2026-12-08",
-   "count": 8
+   "count": 9
   },
   {
-   "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео",
+   "title": "Data Quality Engineer/инженер по качеству данных",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/139386985",
+   "first": "2026-12-05",
+   "last": "2026-12-08",
+   "count": 9
+  },
+  {
+   "title": "«Готово» — не значит «сделано». Зачем мы построили полигон для Агента Коворк/Код",
    "source": "Habr ML",
    "reason": "повтор",
    "link": "",
@@ -1497,11 +2020,29 @@
    "count": 8
   },
   {
-   "title": "Купил по API модель на 400B, а отвечает мелкая в кривом INT4: как криптографически поймать подмену LLM",
+   "title": "Claude Code банят в России. Что на самом деле написано в правилах Anthropic и как не остаться без ИИ",
    "source": "Habr ML",
    "reason": "повтор",
    "link": "",
    "first": "2026-12-07",
+   "last": "2026-12-08",
+   "count": 8
+  },
+  {
+   "title": "101 задача, 9 моделей, 1 126 ответов — всё открыто: как LLM ошибаются молча",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1117206/?utm_campaign=1117206&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 8
+  },
+  {
+   "title": "Полная Qwen3.8-Flash-Next на 32 ГБ ОЗУ и 16 ГБ VRAM: форк Strata ускорил префилл в 7,6 раза, а декод — в 4-5,5 раза",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1117050/?utm_campaign=1117050&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
    "last": "2026-12-08",
    "count": 8
   },
@@ -1515,17 +2056,26 @@
    "count": 7
   },
   {
-   "title": "«Готово» — не значит «сделано». Зачем мы построили полигон для Агента Коворк/Код",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
+   "title": "[Перевод] В погоне за CVE: опыт сборки контейнера с Red Hat Hardened Images",
+   "source": "Habr DevOps",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1115750/?utm_campaign=1115750&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-07",
    "last": "2026-12-08",
    "count": 7
   },
   {
-   "title": "Claude Code банят в России. Что на самом деле написано в правилах Anthropic и как не остаться без ИИ",
-   "source": "Habr ML",
+   "title": "Cloud.ru запустил Evolution cMCP: инструмент для агентного управления облаком",
+   "source": "Habr DevOps",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/cloud_ru/articles/1115924/?utm_campaign=1115924&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-07",
+   "last": "2026-12-08",
+   "count": 7
+  },
+  {
+   "title": "Bloomberg рассказал, как ИИ собирает и использует вашу конфиденциальную информацию",
+   "source": "vc.ru",
    "reason": "повтор",
    "link": "",
    "first": "2026-12-07",
@@ -1551,40 +2101,13 @@
    "count": 6
   },
   {
-   "title": "[Перевод] В погоне за CVE: опыт сборки контейнера с Red Hat Hardened Images",
-   "source": "Habr DevOps",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1115750/?utm_campaign=1115750&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-07",
-   "last": "2026-12-08",
-   "count": 6
-  },
-  {
-   "title": "Cloud.ru запустил Evolution cMCP: инструмент для агентного управления облаком",
-   "source": "Habr DevOps",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/cloud_ru/articles/1115924/?utm_campaign=1115924&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-07",
-   "last": "2026-12-08",
-   "count": 6
-  },
-  {
-   "title": "Bloomberg рассказал, как ИИ собирает и использует вашу конфиденциальную информацию",
-   "source": "vc.ru",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-07",
-   "last": "2026-12-08",
-   "count": 6
-  },
-  {
    "title": "Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера",
    "source": "Habr ML",
    "reason": "повтор",
    "link": "",
    "first": "2026-12-07",
    "last": "2026-12-08",
-   "count": 5
+   "count": 6
   },
   {
    "title": "Менеджер по продажам (AI / Искусственный интеллект для бизнеса)",
@@ -1593,22 +2116,76 @@
    "link": "https://hh.ru/vacancy/139820645",
    "first": "2026-12-07",
    "last": "2026-12-08",
+   "count": 6
+  },
+  {
+   "title": "[Перевод] Gang scheduling и размещение с учётом топологии в Kubernetes: как проверить Kueue и Coscheduling для обучения ИИ",
+   "source": "Habr ML",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/companies/vktech/articles/1116882/?utm_campaign=1116882&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 6
+  },
+  {
+   "title": "Логист на платформу VSTAR (со своим транспортом или базой перевозчиков)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/139373127",
+   "first": "2026-12-06",
+   "last": "2026-12-08",
    "count": 5
   },
   {
-   "title": "101 задача, 9 моделей, 1 126 ответов — всё открыто: как LLM ошибаются молча",
+   "title": "Начальник отдела по разметке данных",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/7026b790-ef25-11f1-8895-cbc81cc0aa96",
+   "first": "2026-12-07",
+   "last": "2026-12-08",
+   "count": 5
+  },
+  {
+   "title": "Системный аналитик",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1022900531642/6a898520-ee39-11f1-8420-27fff18e700c",
+   "first": "2026-12-07",
+   "last": "2026-12-08",
+   "count": 5
+  },
+  {
+   "title": "Сжимаем Qwen3.8-27B до 0.835 бит/вес: декодирование Хаффмана в регистрах CUDA и почему L40S догнала H100",
    "source": "Habr AI",
    "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1117206/?utm_campaign=1117206&utm_source=habrahabr&utm_medium=rss",
+   "link": "https://habr.com/ru/articles/1117610/?utm_campaign=1117610&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-08",
    "last": "2026-12-08",
    "count": 5
   },
   {
-   "title": "Полная Qwen3.8-Flash-Next на 32 ГБ ОЗУ и 16 ГБ VRAM: форк Strata ускорил префилл в 7,6 раза, а декод — в 4-5,5 раза",
+   "title": "AutoOntic: строим качественную онтологию для графа знаний на основе одних лишь текстов",
    "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1117050/?utm_campaign=1117050&utm_source=habrahabr&utm_medium=rss",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/airi/articles/1114002/?utm_campaign=1114002&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 5
+  },
+  {
+   "title": "[Перевод] Как спроектировать кластер для LLM с триллионами параметров на 100 000 одновременных потоков",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 5
+  },
+  {
+   "title": "Помощник / ассистент руководителя",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140276337",
    "first": "2026-12-08",
    "last": "2026-12-08",
    "count": 5
@@ -1616,6 +2193,141 @@
   {
    "title": "У нас есть Sonnet дома, разгоняем Qwen 4 до космических скоростей на RTX 4090",
    "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Как мы подключали Claude Code и Codex к своей платформе и проверяли, нужны ли им скиллы",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/just_ai/articles/1116896/?utm_campaign=1116896&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Из чего складывается цифровой стек компании и за что она готова платить",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/companies/infostart/articles/1116842/?utm_campaign=1116842&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Разработчик обучил нейросеть узнавать шахматистов по времени хода",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Бюджет ИИ-пилота: в модельном расчете на токены уходит только 3% бюджета",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Вышла Qwen4-35B-A3B. Шустрая модель с миллионным контекстом доступна в Token Factory",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Claude за 18 минут нашёл неисправный подшипник по 2-минутной записи звука машины: как это работает и где ошибётся",
+   "source": "Habr ML",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/syntx_ai/articles/1116998/?utm_campaign=1116998&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable",
+   "source": "Habr ML Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Думает ли Qwen на китайском?",
+   "source": "Habr ML Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Конвейер разведки на n8n с белым списком целей: 142 секунды, десять граблей и локальная 7B-модель",
+   "source": "Habr Python",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1117088/?utm_campaign=1117088&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Детектор турецкого придрался к нашему словарю: какой крымскотатарский «правильный»",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1117594/?utm_campaign=1117594&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Kyutai представила модель на 31 млн параметров уровня 618-миллионной",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/companies/selectel/articles/1117516/?utm_campaign=1117516&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Структура нейрослопа: почему даже у хорошего нейротекста есть нежный аромат LLM",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/ru_mts/articles/1111638/?utm_campaign=1111638&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Голосовой ассистент в операционной: как мы автоматизировали чек‑лист хирургической безопасности",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 4
+  },
+  {
+   "title": "Когда память агента не влезает в окно: RLM в Hermes на практике",
+   "source": "Habr ML Новости",
    "reason": "повтор",
    "link": "",
    "first": "2026-12-08",
@@ -1641,34 +2353,43 @@
    "count": 3
   },
   {
-   "title": "Как мы подключали Claude Code и Codex к своей платформе и проверяли, нужны ли им скиллы",
+   "title": "Представлен открытый проект VHS Revive Studio Restoration для реставрации оцифрованных VHS-кассет",
+   "source": "Habr Python",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1116496/?utm_campaign=1116496&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 3
+  },
+  {
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "source": "GitHub Eng",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 3
+  },
+  {
+   "title": "ИИ-агент и Vaultwarden: почему я отказался от bw serve и как отучил MCP-сервер Bitwarden зависать",
    "source": "Habr AI",
    "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/just_ai/articles/1116896/?utm_campaign=1116896&utm_source=habrahabr&utm_medium=rss",
+   "link": "https://habr.com/ru/articles/1117554/?utm_campaign=1117554&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-08",
    "last": "2026-12-08",
    "count": 3
   },
   {
-   "title": "Из чего складывается цифровой стек компании и за что она готова платить",
+   "title": "Figma больше не нужна, ИИ делает все. А теперь к реальности",
    "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/companies/infostart/articles/1116842/?utm_campaign=1116842&utm_source=habrahabr&utm_medium=rss",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1117496/?utm_campaign=1117496&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-08",
    "last": "2026-12-08",
    "count": 3
   },
   {
-   "title": "[Перевод] Gang scheduling и размещение с учётом топологии в Kubernetes: как проверить Kueue и Coscheduling для обучения ИИ",
-   "source": "Habr ML",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/companies/vktech/articles/1116882/?utm_campaign=1116882&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 3
-  },
-  {
-   "title": "Разработчик обучил нейросеть узнавать шахматистов по времени хода",
+   "title": "Промпты с точки зрения математики",
    "source": "Habr ML",
    "reason": "повтор",
    "link": "",
@@ -1677,7 +2398,7 @@
    "count": 3
   },
   {
-   "title": "Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?",
+   "title": "[Перевод] State of AI 2026 от OpenRouter: анализ 3,13 квадриллиона токенов",
    "source": "Habr ML",
    "reason": "повтор",
    "link": "",
@@ -1686,7 +2407,7 @@
    "count": 3
   },
   {
-   "title": "Бюджет ИИ-пилота: в модельном расчете на токены уходит только 3% бюджета",
+   "title": "Ноябрьский дайджест — деплой из реестра, расходы по проектам и ИИ-компоненты",
    "source": "Habr ML",
    "reason": "повтор",
    "link": "",
@@ -1695,8 +2416,26 @@
    "count": 3
   },
   {
-   "title": "Вышла Qwen4-35B-A3B. Шустрая модель с миллионным контекстом доступна в Token Factory",
+   "title": "Как два стажёра закрыли 100% техдолга и причём тут ИИ в автоскрининге",
    "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 3
+  },
+  {
+   "title": "ИИ начал ускорять сам себя? У GPT-6.2 Astra уровень High по самоулучшению, а лаборатории ищут тормоз",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 3
+  },
+  {
+   "title": "AgentWard: однофайловый сканер безопасности AI-агентов, SKILL.md и MCP на Rust (~3 МБ, GUI + CLI + MCP)",
+   "source": "Habr AI Новости",
    "reason": "повтор",
    "link": "",
    "first": "2026-12-08",
@@ -1758,15 +2497,6 @@
    "count": 2
   },
   {
-   "title": "Finding a zero-day RCE in Zoom's custom video codec",
-   "source": "Hacker News",
-   "reason": "нет признака ИИ",
-   "link": "https://mrbruh.com/zoom/",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 2
-  },
-  {
    "title": "Про соотношение цены ПО/железа",
    "source": "Habr AI",
    "reason": "стоп-слово (бытовая техника)",
@@ -1780,33 +2510,6 @@
    "source": "Habr AI",
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/articles/1117010/?utm_campaign=1117010&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 2
-  },
-  {
-   "title": "[Перевод] Объяснение WebMCP на примере приложения списка задач",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1116864/?utm_campaign=1116864&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 2
-  },
-  {
-   "title": "Ваш B2B© AI SaaS никому не нужен. Попробуем это доказать",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1116838/?utm_campaign=1116838&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 2
-  },
-  {
-   "title": "Claude за 18 минут нашёл неисправный подшипник по 2-минутной записи звука машины: как это работает и где ошибётся",
-   "source": "Habr ML",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/syntx_ai/articles/1116998/?utm_campaign=1116998&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-12-08",
    "last": "2026-12-08",
    "count": 2
@@ -1875,42 +2578,6 @@
    "count": 2
   },
   {
-   "title": "Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable",
-   "source": "Habr ML Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 2
-  },
-  {
-   "title": "Думает ли Qwen на китайском?",
-   "source": "Habr ML Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 2
-  },
-  {
-   "title": "Конвейер разведки на n8n с белым списком целей: 142 секунды, десять граблей и локальная 7B-модель",
-   "source": "Habr Python",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1117088/?utm_campaign=1117088&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 2
-  },
-  {
-   "title": "Представлен открытый проект VHS Revive Studio Restoration для реставрации оцифрованных VHS-кассет",
-   "source": "Habr Python",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1116496/?utm_campaign=1116496&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 2
-  },
-  {
    "title": "Software / Systems Engineer (Tech-Agnosti)",
    "source": "hh.ru",
    "reason": "нет признака ИИ или ML",
@@ -1920,181 +2587,118 @@
    "count": 2
   },
   {
-   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-   "source": "GitHub Eng",
+   "title": "QA Automation Engineer (Python)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/139359178",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "Automation QA Engineer (Python)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140249765",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "Ведущий менеджер OZON (Одежда)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140247367",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "Вечерний шутер с Google AI Поиском и Supermium породил AlchimickАрхиватор на встроенном языке 1С через святкодинг",
+   "source": "Habr AI Новости",
    "reason": "повтор",
    "link": "",
    "first": "2026-12-08",
    "last": "2026-12-08",
-   "count": 1
+   "count": 2
+  },
+  {
+   "title": "Свой флоу для Claude Code: спека, TDD, ревью с проверкой находок. И почему он дороже, чем хотелось",
+   "source": "Habr AI Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "Галлюцинации недели: Qwen4-35B-A3B, Amazon Ergo и постквантовый аврал",
+   "source": "Habr ML Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "У нас есть Sonnet дома, разгоняем Qwen4-35B‑A3B до космических скоростей на RTX 4090 24 ГБ — 585 t/s",
+   "source": "Habr ML Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "Врач-рентгенолог",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1036604789759/9bbc28c8-b255-11f1-8f25-050fe90a236a",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "Специалист",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1244900001818/7a0c2c6b-f211-11f1-b680-3bbaf03d2541",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "Старший специалист по разметке данных",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/4a661424-f208-11f1-8f10-3deaa9df711a",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "Бизнес-ассистент",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1027700404797/97773ec4-eff0-11f1-8895-cbc81cc0aa96",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
+  },
+  {
+   "title": "Начальник сектора",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/5bb06084-f205-11f1-83a6-c318a88f84df",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 2
   },
   {
    "title": "Двести иллюстраций к роману: от Gemini до своего конвейера на Codex",
    "source": "Habr AI Новости",
    "reason": "повтор",
    "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Мы доверили шахматную партию ChatGPT и DeepSeek. Один из них уверенно привёл нас к поражению",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Альпёге заявил о решении abc-гипотезы. Что лежит в 41 файле Lean",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "LLM-лудоманы сгорят, LLM-фобы проиграют. А кто останется?",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Почему современные харнессы бесполезны для флагманов",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Первый взгляд на диктатора. Это я про Телеграм",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Как работает протокол A2A в контексте ИИ-агентов",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Как устроен протокол MCP",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Все ненавидят ИИ",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "ИИ для решения задач бизнеса: что реально умеют системы управления проектами",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Лимиты Claude Code сгорают не на код. 186 прогонов: минус 37% расхода при том же качестве",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Глава OpenAI посоветовал попросить ChatGPT найти способ сэкономить деньги на подписки — ИИ порекомендовал Claude",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "А на каких задачах теперь будут учиться джуны?",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Аноним прислал математикам 4,5 млн строк Lean-кода с заявкой на решение открытой проблемы геометрии",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Ошибки интервальных ограничений в PostgreSQL: делаем защиту от двойного бронирования",
-   "source": "Habr Python",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1117030/?utm_campaign=1117030&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Kafka, Spark и Cassandra, не считая петербургского транспорта: решение аналитических задач",
-   "source": "Habr Python",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1116786/?utm_campaign=1116786&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Что умеет redb.Core: одна страница со всеми возможностями",
-   "source": "Habr Open Source",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1116990/?utm_campaign=1116990&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Вышел Mastodon 5.0 с новым веб‑интерфейсом и единой страницей модерации",
-   "source": "Habr Open Source",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1116724/?utm_campaign=1116724&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "QA Automation Engineer (Python)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/139359178",
    "first": "2026-12-08",
    "last": "2026-12-08",
    "count": 1
@@ -2127,481 +2731,148 @@
    "count": 1
   },
   {
-   "title": "Automation QA Engineer (Python)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140249765",
-   "first": "2026-12-08",
-   "last": "2026-12-08",
-   "count": 1
-  },
-  {
-   "title": "Ведущий менеджер OZON (Одежда)",
+   "title": "Рекрутер / HR-специалист в AI Edtech",
    "source": "hh.ru",
    "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140247367",
+   "link": "https://hh.ru/vacancy/140254176",
    "first": "2026-12-08",
    "last": "2026-12-08",
    "count": 1
   },
   {
-   "title": "Менеджер по работе с клиентами",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1027700132195/e1ae0be8-a2bb-11f1-b956-512fe6f6cdc2",
-   "first": "2026-09-18",
-   "last": "2026-12-07",
-   "count": 4756
-  },
-  {
-   "title": "Машинист железнодорожно-строительной машины (с обучением)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1027700404797/18a21a04-900c-11f1-a7ea-794e68891a9a",
-   "first": "2026-09-18",
-   "last": "2026-12-07",
-   "count": 3304
-  },
-  {
-   "title": "Оператор БПЛА (беспилотного летательного аппарата)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1261500002730/89959017-cd89-11f1-8a66-cf4c2450ca83",
-   "first": "2026-10-23",
-   "last": "2026-12-07",
-   "count": 2984
-  },
-  {
-   "title": "Оператор систем автоматизированного контроля объектов",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1261500002730/f26e3375-8b7c-11f1-98e3-139627178c3a",
-   "first": "2026-10-30",
-   "last": "2026-12-07",
-   "count": 1730
-  },
-  {
-   "title": "мастер производственного обучения",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1024402038902/ee3a4918-8a50-11f1-bb45-4b2af1e5c9cb",
-   "first": "2026-09-18",
-   "last": "2026-12-07",
-   "count": 1077
-  },
-  {
-   "title": "Инженер-программист",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1025700514300/ecd65218-b0f9-11f1-b99e-4972ddb33ebb",
-   "first": "2026-09-18",
-   "last": "2026-12-07",
-   "count": 943
-  },
-  {
-   "title": "Инженер - системный программист",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1256600026451/2e60448f-34b2-11f1-a643-f344d815f06b",
-   "first": "2026-09-18",
-   "last": "2026-12-07",
-   "count": 827
-  },
-  {
-   "title": "Швея",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1155543016419/e22ea19b-06ff-11f1-854c-672d91331a28",
-   "first": "2026-09-18",
-   "last": "2026-12-07",
-   "count": 810
-  },
-  {
-   "title": "Машинист экскаватора",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/2ef9e550-94b3-11ee-9009-cb26dff57dd7/994a8448-5415-11f1-a9ee-9db463ad26ad",
-   "first": "2026-09-18",
-   "last": "2026-12-07",
-   "count": 710
-  },
-  {
-   "title": "Слесарь",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1113256016500/4a9653a0-115a-11f0-a7cf-e7d0d2cf29b1",
-   "first": "2026-09-18",
-   "last": "2026-12-07",
-   "count": 677
-  },
-  {
-   "title": "Старший менеджер по работе с клиентами",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/bf7b31b8-8763-11f1-9699-4f4591bc4f3e",
-   "first": "2026-10-23",
-   "last": "2026-12-07",
-   "count": 668
-  },
-  {
-   "title": "Машинист крана (крановщик)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/a5b849d0-48da-11ea-9c9f-ef76bd2a03c1/05d32d38-5379-11f1-bb82-7f8bb357025f",
-   "first": "2026-09-18",
-   "last": "2026-12-07",
-   "count": 570
-  },
-  {
-   "title": "Машинист бульдозера",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/f7f9d460-780b-11ea-91f9-736ab11edb0c/2d609768-57fe-11f0-9e37-cb26dff57dd7",
-   "first": "2026-10-08",
-   "last": "2026-12-07",
-   "count": 416
-  },
-  {
-   "title": "Научный сотрудник Центра искусственного интеллекта",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1115000005922/63567a77-b4b8-11f1-9e3c-99a7bec525ed",
-   "first": "2026-10-10",
-   "last": "2026-12-07",
-   "count": 351
-  },
-  {
-   "title": "Машинист лесозаготовительной машины",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1026200861170/d309c0e0-79fb-11f1-96a1-71ec6ab38b2c",
-   "first": "2026-10-08",
-   "last": "2026-12-07",
-   "count": 285
-  },
-  {
-   "title": "Аналитик больших данных",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1207700399356/2a3c8049-08bb-11f0-a533-cb26dff57dd7",
-   "first": "2026-10-08",
-   "last": "2026-12-07",
-   "count": 285
-  },
-  {
-   "title": "Аналитик в области информатики и вычислительной техники",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1037739826926/097c6a38-b802-11f1-adb0-c78f30a32c76",
-   "first": "2026-10-08",
-   "last": "2026-12-07",
-   "count": 285
-  },
-  {
-   "title": "Инженер отдела компьютерных и информационных технологий",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1229000019599/6de7cedb-bc06-11f1-9f94-65e58aa412cf",
-   "first": "2026-10-08",
-   "last": "2026-12-07",
-   "count": 285
-  },
-  {
-   "title": "Машинист железнодорожно-строительных машин",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1023404355666/b78fcb68-a053-11f1-be6c-191a6b2a1e33",
-   "first": "2026-10-08",
-   "last": "2026-12-07",
-   "count": 285
-  },
-  {
-   "title": "Инженер по защите информации",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/307770000157437/dd8a2ec8-bfe6-11f1-a6ab-f7c7dbb1567d",
-   "first": "2026-10-09",
-   "last": "2026-12-07",
-   "count": 280
-  },
-  {
-   "title": "СММ-специалист",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1257200012630/541c5301-6dfa-11f1-a0ef-714ad8f097f6",
-   "first": "2026-10-09",
-   "last": "2026-12-07",
-   "count": 280
-  },
-  {
-   "title": "Заместитель главного технолога",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1146318002797/78f894a8-9189-11f1-9253-c35c7c22d563",
-   "first": "2026-10-09",
-   "last": "2026-12-07",
-   "count": 280
-  },
-  {
-   "title": "Наждачник",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1117449006432/ffb3c265-7200-11ec-b224-57fc951f3846",
-   "first": "2026-10-09",
-   "last": "2026-12-07",
-   "count": 280
-  },
-  {
-   "title": "Ведущий инженер по машинному обучению",
-   "source": "Работа России",
-   "reason": "курсы или обучение, а не вакансия",
-   "link": "https://trudvsem.ru/vacancy/card/1236300023849/0ed70a47-c724-11f1-aa68-7523fb122f6d",
-   "first": "2026-10-15",
-   "last": "2026-12-07",
-   "count": 249
-  },
-  {
-   "title": "Офис-менеджер",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/5147746474134/80218174-a650-11f1-8804-cdc976d3ec94",
-   "first": "2026-10-16",
-   "last": "2026-12-07",
-   "count": 247
-  },
-  {
-   "title": "Ведущий инженер по информационной безопасности",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1229300155182/ebb92abb-c891-11f1-a5f9-092714e38fda",
-   "first": "2026-10-18",
-   "last": "2026-12-07",
-   "count": 234
-  },
-  {
-   "title": "Заведующий сектором (функциональным в прочих областях деятельности)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1229300155182/8a223d50-c873-11f1-999a-2f7506c6dfb2",
-   "first": "2026-10-23",
-   "last": "2026-12-07",
-   "count": 202
-  },
-  {
-   "title": "Секретарь руководителя",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1229300155182/992fce3a-c872-11f1-9781-753202b4ca83",
-   "first": "2026-10-24",
-   "last": "2026-12-07",
-   "count": 197
-  },
-  {
-   "title": "педагог дополнительного образования",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1033600022345/7155f488-493c-11f1-b4d8-b7a0ba5a93f0",
-   "first": "2026-10-31",
-   "last": "2026-12-07",
-   "count": 186
-  },
-  {
-   "title": "Инженер-программист Центра технологий искусственного интеллекта",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1037403866840/5f180fb0-cede-11f1-b31d-2fdda0a89bd0",
-   "first": "2026-10-27",
-   "last": "2026-12-07",
-   "count": 174
-  },
-  {
-   "title": "Мастер",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1195958031653/29201990-be1b-11f1-9dff-97d306130813",
-   "first": "2026-10-27",
-   "last": "2026-12-07",
-   "count": 174
-  },
-  {
-   "title": "Старший научный сотрудник",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1229300155182/e983a0c0-f829-11ef-966f-d549be31d974",
-   "first": "2026-11-07",
-   "last": "2026-12-07",
-   "count": 171
-  },
-  {
-   "title": "Менеджер маркетплейсов",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1137017001153/2c30d0a8-d10e-11f1-a8c2-27821a00b960",
-   "first": "2026-11-06",
-   "last": "2026-12-07",
-   "count": 148
-  },
-  {
-   "title": "Специалист по маркетингу",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/313574016400030/7793dd08-79fa-11f1-be4b-5ffb8b1668a9",
-   "first": "2026-11-05",
-   "last": "2026-12-07",
-   "count": 125
-  },
-  {
-   "title": "Научный сотрудник (в области информатики и вычислительной техники)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1037700067327/82220188-e4bb-11f1-8032-372b42d702e0",
-   "first": "2026-11-21",
-   "last": "2026-12-07",
-   "count": 118
-  },
-  {
-   "title": "Водитель автомобиля",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1229300155182/4af1f30a-f529-11f0-ba7d-9959eb3311ba",
-   "first": "2026-11-07",
-   "last": "2026-12-07",
-   "count": 116
-  },
-  {
-   "title": "Дизайнер",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/319774600590543/1de46268-bb15-11f1-9a11-2f8460579df4",
-   "first": "2026-11-10",
-   "last": "2026-12-07",
-   "count": 114
-  },
-  {
-   "title": "Младший научный сотрудник",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1229300155182/a137fde0-c3ba-11f0-82a6-f10ff9b67cde",
-   "first": "2026-11-09",
-   "last": "2026-12-07",
-   "count": 105
-  },
-  {
-   "title": "Аналитик",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1183668000823/b2109450-da17-11f1-ae60-dd0b0dae9acc",
-   "first": "2026-11-10",
-   "last": "2026-12-07",
-   "count": 103
-  },
-  {
-   "title": "Научный сотрудник",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1229300155182/d62dff58-57f8-11f0-8b75-e7d0d2cf29b1",
-   "first": "2026-11-10",
-   "last": "2026-12-07",
-   "count": 102
-  },
-  {
-   "title": "старший менеджер по работе с клиентами (Оренбургская обл)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/2f17ca28-ac52-11f1-9f0e-a574101ccb6b",
-   "first": "2026-11-11",
-   "last": "2026-12-07",
-   "count": 99
-  },
-  {
-   "title": "Старший менеджер по работе с клиентами (Ульяновская область)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/ba8d0ed8-ac25-11f1-86d3-9d322d9153e2",
-   "first": "2026-11-11",
-   "last": "2026-12-07",
-   "count": 99
-  },
-  {
-   "title": "Старший менеджер по работе с клиентами (Саратовская область)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/1e3584a0-ac24-11f1-9f0e-a574101ccb6b",
-   "first": "2026-11-11",
-   "last": "2026-12-07",
-   "count": 99
-  },
-  {
-   "title": "Клиентский менеджер удаленных продаж (г.Тольятти) ПАО Сбербанк",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/08c106d8-dd0c-11f1-85a3-474eaeed7395",
-   "first": "2026-11-12",
-   "last": "2026-12-07",
-   "count": 95
-  },
-  {
-   "title": "учитель информатики",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1021800641125/8cce7a08-dd9a-11f1-8798-75bc1c1c1094",
-   "first": "2026-11-14",
-   "last": "2026-12-07",
-   "count": 86
-  },
-  {
-   "title": "Старший менеджер по работе с клиентами (Пензенская область)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/871d11c8-ac26-11f1-8587-2b3d872122a6",
-   "first": "2026-11-14",
-   "last": "2026-12-07",
-   "count": 86
-  },
-  {
-   "title": "Специалист по AI, GPT, ML",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/326090000025251/e389fe29-a5f8-11f1-b4b9-312b1e80675a",
-   "first": "2026-11-15",
-   "last": "2026-12-07",
-   "count": 82
-  },
-  {
-   "title": "Менеджер выездного сервиса (Пензенская область)",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/4e9f6018-ac43-11f1-8587-2b3d872122a6",
-   "first": "2026-11-15",
-   "last": "2026-12-07",
-   "count": 82
-  },
-  {
-   "title": "Клиентский менеджер контактного центра (г.Волгоград) ПАО Сбербанк",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/dbb1f100-6773-11e5-a7c5-833b590698f7/dc8d0bf8-b041-11f1-9b06-338bb3104f83",
-   "first": "2026-11-16",
-   "last": "2026-12-07",
-   "count": 78
-  },
-  {
-   "title": "Главный специалист",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1035008250947/2240574c-9e11-11f0-a18c-bdc82d0d5dcd",
-   "first": "2026-11-19",
-   "last": "2026-12-07",
-   "count": 72
-  },
-  {
-   "title": "Автор курса по искусственному интеллекту (ИИ)",
+   "title": "Специалист по контекстной рекламе (B2B, МТС AdTech)",
    "source": "hh.ru",
-   "reason": "курсы или обучение, а не вакансия",
-   "link": "https://hh.ru/vacancy/139587222",
-   "first": "2026-11-17",
-   "last": "2026-12-07",
-   "count": 67
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/139615037",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "QA Engineer (manual / automation)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140267823",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Старший инженер по сетевой безопасности",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140266651",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Эксперт по недвижимости",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/139701459",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Менеджер по развитию бизнеса",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/139874449",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140266013",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Senior QA Fullstack Engineer (C#)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140260964",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Senior Automation QA Engineer (Python)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140253120",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Senior TypeScript + Rust Engineer",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140175990",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Data Quality Engineer",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/137167998",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Методист со знанием сербского языка",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140276534",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Методист со знанием иврита",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140276532",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Методист со знанием арабского языка",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140276523",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Главный специалист-эксперт Управления организационного развития и пользовательского опыта",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1027700404797/c7b5f370-f2ec-11f1-b0d1-8fdc80035b08",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
+  },
+  {
+   "title": "Преподаватель (Информатики)",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/3a5d2200-a6bb-11ec-b30d-4febb26dc4ec/dfaa9bc0-76be-11f1-a323-9d73f5e76293",
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "count": 1
   },
   {
    "title": "AI-контент-креатор / Специалист по созданию контента с нейросетями",
@@ -2611,78 +2882,6 @@
    "first": "2026-11-19",
    "last": "2026-12-07",
    "count": 59
-  },
-  {
-   "title": "Специалист по искусственному интеллекту",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1212400028290/21f95c2a-e3d7-11f1-8032-372b42d702e0",
-   "first": "2026-11-24",
-   "last": "2026-12-07",
-   "count": 46
-  },
-  {
-   "title": "Доцент кафедры информационных систем и вычислительной техники",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1027800507591/baec5398-396b-11f1-9a2a-17c964ea3db7",
-   "first": "2026-11-26",
-   "last": "2026-12-07",
-   "count": 37
-  },
-  {
-   "title": "Дизайнер инфографики для Wildberries",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/139892414",
-   "first": "2026-11-27",
-   "last": "2026-12-07",
-   "count": 30
-  },
-  {
-   "title": "Водитель автомобиля грузового/специального",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/b189b290-f4b6-11ed-ba4d-6dd05d3608f2/9b856b28-c7bb-11f1-a5f9-092714e38fda",
-   "first": "2026-12-04",
-   "last": "2026-12-07",
-   "count": 30
-  },
-  {
-   "title": "Специалист по защите информации",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1187700010618/4e288598-ac47-11f1-9f0e-a574101ccb6b",
-   "first": "2026-11-28",
-   "last": "2026-12-07",
-   "count": 29
-  },
-  {
-   "title": "Ведущий специалист по разметке данных",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/9352b5e0-ef41-11f1-bcef-cb296eea07e8",
-   "first": "2026-12-05",
-   "last": "2026-12-07",
-   "count": 22
-  },
-  {
-   "title": "Специалист отдела налогового консультирования",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1097746859715/e089e120-dda9-11f1-89c5-bd417410d521",
-   "first": "2026-12-01",
-   "last": "2026-12-07",
-   "count": 19
-  },
-  {
-   "title": "Дежурный по железнодорожной станции",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1111903001495/6a776bd8-4397-11f1-aa71-659f9ad1813b",
-   "first": "2026-12-03",
-   "last": "2026-12-07",
-   "count": 16
   },
   {
    "title": "Технический специалист в онлайн-школу",
@@ -2701,24 +2900,6 @@
    "first": "2026-12-03",
    "last": "2026-12-07",
    "count": 15
-  },
-  {
-   "title": "Руководитель проектов по искусственному интеллекту",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1187746589359/ee799e08-ee53-11f1-b245-9de5e05a91dd",
-   "first": "2026-12-04",
-   "last": "2026-12-07",
-   "count": 14
-  },
-  {
-   "title": "Маркетолог центра технологий искусственного интеллекта - продажи",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1037403866840/b669f988-eef6-11f1-9cdc-43923099fc79",
-   "first": "2026-12-04",
-   "last": "2026-12-07",
-   "count": 14
   },
   {
    "title": "AI Creator (Video & Static Content), International Projects",
@@ -2748,15 +2929,6 @@
    "count": 10
   },
   {
-   "title": "Операционный директор на маркетплейс Wildberries Ozon (с опытом более 2-х лет)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/139895259",
-   "first": "2026-12-03",
-   "last": "2026-12-07",
-   "count": 10
-  },
-  {
    "title": "Mobile Developer",
    "source": "hh.ru",
    "reason": "нет признака ИИ или ML",
@@ -2782,15 +2954,6 @@
    "first": "2026-11-28",
    "last": "2026-12-07",
    "count": 9
-  },
-  {
-   "title": "Data Quality Engineer/инженер по качеству данных",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/139386985",
-   "first": "2026-12-05",
-   "last": "2026-12-07",
-   "count": 8
   },
   {
    "title": "Начальник автоколонны / руководитель грузового автопарка",
@@ -3126,15 +3289,6 @@
    "count": 4
   },
   {
-   "title": "Логист на платформу VSTAR (со своим транспортом или базой перевозчиков)",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/139373127",
-   "first": "2026-12-06",
-   "last": "2026-12-07",
-   "count": 4
-  },
-  {
    "title": "Помочь выполнить контрольную работу по проектированию 4 заданий по СППЗ для получения сертификата.",
    "source": "FL.ru",
    "reason": "нет признака ИИ или сайта",
@@ -3176,24 +3330,6 @@
    "reason": "нет признака ИИ или сайта",
    "link": "https://www.fl.ru/projects/5531620/trebuetsya-razrabotka-dizayna-interera-chastnogo-doma-pod-klyuch-.html",
    "first": "2026-12-06",
-   "last": "2026-12-07",
-   "count": 4
-  },
-  {
-   "title": "Начальник отдела по разметке данных",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/7026b790-ef25-11f1-8895-cbc81cc0aa96",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 4
-  },
-  {
-   "title": "Системный аналитик",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1022900531642/6a898520-ee39-11f1-8420-27fff18e700c",
-   "first": "2026-12-07",
    "last": "2026-12-07",
    "count": 4
   },
@@ -3490,141 +3626,6 @@
    "source": "FL.ru",
    "reason": "нет признака ИИ или сайта",
    "link": "https://www.fl.ru/projects/5531656/neskolko-rilsov.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Написать отзыв (Бюджет: 250 ₽)",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531665/napisat-otzyiv.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Создать дизайн календаря и новогодней открытки",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531680/sozdat-dizayn-kalendarya-i-novogodney-otkryitki.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Видеомонтаж роликов (Бюджет: 20 000 ₽)",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531675/videomontaj-rolikov.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Снять замечание экспертизы к вентиляции (ИОС4)",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531671/snyat-zamechanie-ekspertizyi-k-ventilyatsii-ios4.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Требуется доработать макеты памяток 10 шт.",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531689/trebuetsya-dorabotat-maketyi-pamyatok-10-sht.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "баннеров и видео ИИ",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531673/bannerov-i-video-ii.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Нарисовать схему прохождения трасс электрики в квартире после ремонта. Упрощённая \"исполнительная\". (Бюджет: 2 000 — 3 000 ₽/час)",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531678/narisovat-shemu-prohojdeniya-trass-elektriki-v-kvartire-posle-remonta-uproschnnaya-ispolnitelnaya.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Разработка схемы и 4-слойной платы носимого терминала на ESP32-S3 и LoRa",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531643/razrabotka-shemyi-i-4-sloynoy-platyi-nosimogo-terminala-na-esp32-s3-i-lora.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "B2B-обзвон по готовой базе — назначение встреч с руководителями (для всех)",
-   "source": "FL.ru",
-   "reason": "реклама или SEO, а не разработка",
-   "link": "https://www.fl.ru/projects/5531672/b2b-obzvon-po-gotovoy-baze--naznachenie-vstrech-s-rukovoditelyami.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Оформление группы ВК (Бюджет: 1 800 ₽)",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531670/oformlenie-gruppyi-vk.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Требуется: специалист по телефонным переговорам (Бюджет: 600 ₽, для всех)",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531569/trebuetsya-spetsialist-po-telefonnyim-peregovoram.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Привлечение 100 клиентов для CRM-системы. B2B-продажи IT-продукта. Вознаграждение 10–15% (для всех)",
-   "source": "FL.ru",
-   "reason": "реклама или SEO, а не разработка",
-   "link": "https://www.fl.ru/projects/5531566/privlechenie-100-klientov-dlya-crm-sistemyi-b2b-prodaji-it-produkta-voznagrajdenie-1015.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Дизайн-проект квартиры, 110кв.м",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531662/dizayn-proekt-kvartiryi-110kvm.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Нужно написать продающий и SEO тексты для доски объявлений - Авито (Бюджет: 650 ₽)",
-   "source": "FL.ru",
-   "reason": "реклама или SEO, а не разработка",
-   "link": "https://www.fl.ru/projects/5531648/nujno-napisat-prodayuschiy-i-seo-tekstyi-dlya-doski-obyyavleniy---avito.html",
-   "first": "2026-12-07",
-   "last": "2026-12-07",
-   "count": 1
-  },
-  {
-   "title": "Работа в компас 3д",
-   "source": "FL.ru",
-   "reason": "нет признака ИИ или сайта",
-   "link": "https://www.fl.ru/projects/5531684/rabota-v-kompas-3d.html",
    "first": "2026-12-07",
    "last": "2026-12-07",
    "count": 1
