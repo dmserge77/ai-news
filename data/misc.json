@@ -1,5 +1,55 @@
 [
   {
+    "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
+    "link": "https://news.ycombinator.com/item?id=50840177",
+    "desc": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombi...",
+    "date": "2026-12-10",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "desc": "",
+    "date": "2026-12-10",
+    "source": "Hugging Face",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Как я собрал AI-ассистента для команды на одном VDS: Go, PostgreSQL, Telegram, MCP и пачка боевых граблей",
+    "link": "https://habr.com/ru/articles/1118570/?utm_campaign=1118570&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Если вы когда-нибудь работали в небольшой команде, где менеджеры приносят задачи прямо в Telegram, вы знаете этот сценарий. В чат прилетает что-то вроде: «Слушай, а можно сделать, чтобы после оплаты сразу приходило уведомление, и ещё поправь там в админке, чтобы кнопка не пропадала. Сколько это з...",
+    "date": "2026-12-10",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Родные атаки на трёх языках: как устроен и как проверялся детектор промпт-инъекций",
+    "link": "https://habr.com/ru/articles/1118430/?utm_campaign=1118430&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Меня зовут Евгений Арсентьев. У меня есть агенты, которые читают почту и внешний текст, и перед ними стоит фильтр промпт-инъекций, мой классификатор ArsGuard. Ниже разбор того, как устроена атака, на чём обучалась модель, как я её мерил, где она ошибается и как встроена в конвейер. Читать далее",
+    "date": "2026-12-10",
+    "source": "Habr ML",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Долговая ловушка искусственного интеллекта: почему к 2028 году индустрия искусственного интеллекта может устроить системный кризис",
+    "link": "https://vc.ru/ai/3311151-dolgovaya-lovushka-ii-riski-i-krizisy-v-industrii-iskusstvennogo-intellekta?from=rss",
+    "desc": "Аналитики считают, что доходы дата-центров должны расти на 45% в год 7 лет подряд, чтобы просто отбить вложения. Разбираем главные риски перегретого рынка.",
+    "date": "2026-12-10",
+    "source": "vc.ru",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "A bill to provide for federal oversight of frontier AI [pdf]",
     "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
     "desc": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 332 # Comments: 223",
@@ -10,14 +60,74 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "Theta – A foundation model trained on neural network weights directly",
-    "link": "https://weightspacelabs.ai/theta/",
-    "desc": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 552 # Comments: 178",
-    "date": "2026-12-09",
-    "source": "Hacker News",
+    "title": "Альфа-Банк выпустил новое приложение для iPhone",
+    "link": "https://hi-tech.mail.ru/news/163064-alfa-bank-vypustil-novoe-prilozhenie-dlya-iphone/",
+    "desc": "Банк призвал клиентов срочно обновиться — «пока не удалили». Альфа-Банк днем в четверг, 10 декабря, сообщил в своем Telegram-канале о выходе новой версии приложения для iPhone. Клиентам предложили обновиться как можно скорее — «пока не удалили». Приложение замаскировано под некую игру с детективн...",
+    "date": "2026-12-10",
+    "source": "Hi-Tech Mail",
     "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Уязвимости раскрыли паспортные данные миллионов путешественников",
+    "link": "https://hi-tech.mail.ru/news/163051-uyazvimosti-raskryli-pasportnye-dannye-millionov-puteshestvennikov/",
+    "desc": "Среди затронутых данных оказались сведения о Сэме Альтмане. Уязвимости в паспортных и иммиграционных системах шести стран открывали доступ к данным миллионов путешественников, включая госслужащих, членов королевских семей и руководителей крупных компаний. В некоторых системах можно было также одо...",
+    "date": "2026-12-10",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Спутник выявил выбросы турбин дата-центра SpaceXSI в США",
+    "link": "https://hi-tech.mail.ru/news/163028-sputnik-vyyavil-vybrosy-turbin-data-tsentra-spacexsi-u-memfisa/",
+    "desc": "Шлейф диоксида азота рос восемь месяцев и распространился над жилыми кварталами в сторону школ. Даже по нижней оценке выбросов площадка вошла бы в число 14 крупнейших источников оксидов азота среди электростанций США. Спутник NASA TEMPO обнаружил шлейф диоксида азота от газовых турбин, которые пи...",
+    "date": "2026-12-10",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Ученые предсказали: 2027 год станет самым жарким в истории наблюдений",
+    "link": "https://hi-tech.mail.ru/news/163015-uchenye-predskazali-samyj-zharkij-god-v-istorii-nablyudenij/",
+    "desc": "Метеорологическая служба Великобритании прогнозирует, что 2027 год станет самым жарким за всю историю наблюдений. Средняя температура на Земле превысит доиндустриальный уровень на 1,7 градуса. Метеорологическая служба Великобритании (Met Office) прогнозирует, что 2027 год станет самым жарким за в...",
+    "date": "2026-12-10",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Что происходит с интернетом в России 10 декабря 2026 года",
+    "link": "https://hi-tech.mail.ru/news/145610-sboi-interneta-v-rossii/",
+    "desc": "Узнайте подробности о жалобах пользователей. Пользователи из России продолжают сталкиваться с различными сбоями в работе интернета. Статистику об этом собирает профильный сервис Downdetector. В каких регионах сегодня наблюдаются проблемы со связью Согласно жалобам пользователей, сбои фиксируют в ...",
+    "date": "2026-12-10",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Что происходит с интернетом в Санкт-Петербурге сегодня, 10 декабря",
+    "link": "https://hi-tech.mail.ru/news/145517-chto-segodnya-s-internetom-v-spb/",
+    "desc": "10 декабря в Санкт-Петербурге и Ленинградской области наблюдаются проблемы с мобильным интернетом. Разобрались в причинах и выяснили, в каких районах города сеть работает хуже всего. Какие сервисы сейчас не работают в Санкт-Петербурге и Ленинградской области По данным системы мониторинга detector...",
+    "date": "2026-12-10",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Что происходит с интернетом в Москве сегодня, 10 декабря",
+    "link": "https://hi-tech.mail.ru/news/144029-sboi-interneta-v-moskve/",
+    "desc": "10 декабря в Москве и области наблюдаются проблемы с мобильным интернетом. Разбираемся, в чем причина и в каких районах города связь работает хуже всего. Какие сервисы сейчас не работают в Москве и Московской области По данным системы мониторинга detector404, жалобы в регионе поступают на работу ...",
+    "date": "2026-12-10",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
   },
   {
     "title": "Creative coding from algoraves to quantum computing",
@@ -45,6 +155,16 @@
     "desc": "",
     "date": "2026-12-09",
     "source": "Vercel",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "link": "https://weightspacelabs.ai/theta/",
+    "desc": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 552 # Comments: 178",
+    "date": "2026-12-09",
+    "source": "Hacker News",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -120,6 +240,36 @@
     "misc_type": "unfiltered"
   },
   {
+    "title": "[Перевод] 500 к контекста на видеокарте с 16 ГБ: локальный агент от JetBrains",
+    "link": "https://habr.com/ru/articles/1117628/?utm_campaign=1117628&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Недавно Thinking Machines выпустили новую модель Inkling-2-Mini . Это Mixture-of-Experts на 26,4 млрд параметров, из которых на токен активируется 3,4 млрд. При таком размере она показывает качество где-то между Qwen3.6-27B и Qwen3.8-27B. Мы нашли способ запускать её с контекстом в 500K токенов н...",
+    "date": "2026-12-09",
+    "source": "Habr ML",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Kodak возобновила производство микропленки — технология прошлого века защитит архивы от кибератак и цифровых угроз",
+    "link": "https://3dnews.ru/1152422",
+    "desc": "Американская компания Eastman Kodak решила возобновить производство микропленки для долговременного хранения документов. Технология, широко применявшаяся в прошлом столетии, вновь привлекла внимание на фоне опасений по поводу кибератак, потери цифровых данных и распространения искусственного инте...",
+    "date": "2026-12-09",
+    "source": "3DNews",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Голосование за главный облом 2026 года: выбирают читатели Hi-Tech Mail",
+    "link": "https://hi-tech.mail.ru/news/159499-best-gadget-2026-oblom-goda/",
+    "desc": "На сайте Hi-Tech Mail стартовало голосование в рамках ежегодной премии «Лучший гаджет 2026». Читатели выбирают лучшие устройства, сервисы и технологии года, а в номинации «Облом года» — главное разочарование. Редакция Hi-Tech Mail собрала четырех номинантов на звание «Облом года»: неудачный дебют...",
+    "date": "2026-12-09",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
     "title": "Muse Ember 1.1 now available on AI Gateway for free",
     "link": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
     "desc": "",
@@ -127,16 +277,6 @@
     "source": "Vercel",
     "cat": "misc",
     "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Вскрываем один SKILL.md: из чего состоит инструкция для агента",
-    "link": "https://vc.ru/ai/3306000-instruktsiya-dlya-agenta-skill-md?from=rss",
-    "desc": "Хороший промпт работает один раз. Файл скилла работает каждый раз, потому что у него есть анатомия, а не только текст.",
-    "date": "2026-12-08",
-    "source": "vc.ru",
-    "cat": "misc",
-    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -157,6 +297,16 @@
     "source": "UX Collective",
     "cat": "misc",
     "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Вскрываем один SKILL.md: из чего состоит инструкция для агента",
+    "link": "https://vc.ru/ai/3306000-instruktsiya-dlya-agenta-skill-md?from=rss",
+    "desc": "Хороший промпт работает один раз. Файл скилла работает каждый раз, потому что у него есть анатомия, а не только текст.",
+    "date": "2026-12-08",
+    "source": "vc.ru",
+    "cat": "misc",
+    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -295,6 +445,16 @@
     "desc": "В повседневной обстановке роботы будут угрожать человеку одним своим присутствием как условные слоны в посудной лавке. Тем более важно наделить их сенсорикой за пределами работы камер и лидаров, что в первую очередь касается их рук. Железные или даже пластиковые объятия роботов должны иметь огран...",
     "date": "2026-12-08",
     "source": "3DNews",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Как два стажёра закрыли 100% техдолга и причём тут ИИ в автоскрининге",
+    "link": "https://habr.com/ru/companies/cian/articles/1117474/?utm_campaign=1117474&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Привет, Хабр! Меня зовут Алексей Курманов, я тимлид кроссфункциональной команды трека привлечения в «Циан.Сделка», а ещё довольно давно занимаюсь адаптацией и развитием коллег. В этой статье я расскажу о нашей стажёрской программе и об использовании ИИ в плане найма. Иногда совершают ошибку — счи...",
+    "date": "2026-12-08",
+    "source": "Habr ML",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -2555,6 +2715,16 @@
     "desc": "Если вы пытались настроить шаринг GPU в Kubernetes через сырой DRA, то уже знаете эту боль: десятки строк YAML, хитрые CEL-селекторы и страх уронить прод при миграции. Мы в Deckhouse Platform спрятали всю эту механику за простым каталогом: админ один раз описывает пул, а разработчик просто запраш...",
     "date": "2026-11-25",
     "source": "Habr DevOps",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Что доводит агента до мата",
+    "link": "https://habr.com/ru/companies/ru_mts/articles/1112216/?utm_campaign=1112216&utm_source=habrahabr&utm_medium=rss",
+    "desc": "ПРЕВЕД, МЕДВЕД! Так в 2006 году здоровался весь Рунет, а на udaff.com аффтарам желали выпить йаду. Двадцать лет спустя у падонков нашлись продолжатели, и сидят они в дата-центрах. Один из них несколько часов моделировал, как трескается кремниевая пластина, и раз за разом терял расчеты. Процессы д...",
+    "date": "2026-11-25",
+    "source": "Habr NLP",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -7028,16 +7198,6 @@
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
-  },
-  {
-    "title": "Голосование за мем 2026 года: выбирают читатели Hi-Tech Mail",
-    "link": "https://hi-tech.mail.ru/news/159497-best-gadget-2026-mem-goda/",
-    "desc": "На сайте Hi-Tech Mail стартовало голосование в рамках ежегодной премии «Лучший гаджет 2026». Читатели выбирают лучшие устройства, сервисы и технологии года, а также мем года. Редакция Hi-Tech Mail отобрала девять номинантов на звание «Мем года»: от коротких фраз и случайных реплик до целых миров,...",
-    "date": "2026-11-02",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
   },
   {
     "title": "Цифровые многоножки заполонили интернет: чем боты угрожают вашим паролям и данным",
