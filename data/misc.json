@@ -1,20 +1,10 @@
 [
   {
-    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-    "link": "https://www.workatastartup.com/jobs/131519",
-    "desc": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "desc": "",
     "date": "2026-12-17",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Goodbye Electron: Native desktop and web on Rune",
-    "link": "https://opencode.ai/changelog/v2.6.0",
-    "desc": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 736 # Comments: 412",
-    "date": "2026-12-17",
-    "source": "Hacker News",
+    "source": "Hugging Face",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -90,6 +80,26 @@
     "misc_type": "raznoe"
   },
   {
+    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "link": "https://www.workatastartup.com/jobs/131519",
+    "desc": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
+    "date": "2026-12-17",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "link": "https://opencode.ai/changelog/v2.6.0",
+    "desc": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 736 # Comments: 412",
+    "date": "2026-12-17",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Ловушка процентной оценки: почему детектор ИИ не может судить о научной работе",
     "link": "https://habr.com/ru/companies/domate/articles/1121156/?utm_campaign=1121156&utm_source=habrahabr&utm_medium=rss",
     "desc": "Почему одна цифра может решить, допустят ли студента к защите и примут ли его работу. Кто-то уже догадался, что речь про процент ИИ в отчете детектора. Вопрос оживает каждую сессию и поднимает халиварные споры в студенческих чатах. Понятно, что это самый легкий путь - выбрать какой-то порог, выше...",
@@ -135,6 +145,56 @@
     "desc": "Компания AMD выпустила драйвер AMD Software: Adrenalin Edition 26.12.1 WHQL для видеокарт Radeon. Обновление от 16 декабря 2026 года добавляет поддержку трех игр, расширяет возможности работы с ИИ и исправляет ошибки, которые могли приводить к вылетам приложений, снижению производительности и уте...",
     "date": "2026-12-17",
     "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+    "link": "https://openii.gs/",
+    "desc": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a doz...",
+    "date": "2026-12-17",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "link": "https://news.ycombinator.com/item?id=50936177",
+    "desc": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn...",
+    "date": "2026-12-17",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Код написан, тесты зелёные. А теперь сломайте приложение",
+    "link": "https://habr.com/ru/companies/hexlet/articles/1121310/?utm_campaign=1121310&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Привет, Хабр! В Хекслете заканчивается очередной поток курса «ИИ для разработчиков 2.0» . По вопросам в чате было видно, что многие ребята уже вовсю работают с агентами в своих командах. На занятиях мы разбирали, как выстроить работу с ними в команде: где хранить требования, как передавать контек...",
+    "date": "2026-12-17",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+    "link": "https://news.ycombinator.com/item?id=50933107",
+    "desc": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already ava...",
+    "date": "2026-12-17",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Привлечь целевую аудиторию на мероприятие (для всех)",
+    "link": "https://www.fl.ru/projects/5532735/privlech-tselevuyu-auditoriyu-na-meropriyatie.html",
+    "desc": "Мы учебный центр, организуем мастер‑классы для парикмахеров и колористов по России и за рубежом. 27.01.2027 проводим мастер‑класс в Нижнем Новгороде. Ищем исполнителя для точечного информирования целевой аудитории. Что нужно сделать: Формирование релевантной выборки контактов целевой аудитории в ...",
+    "date": "2026-12-17",
+    "source": "FL.ru",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -455,16 +515,6 @@
     "desc": "Раньше, чтобы оставаться в курсе ИТ-новинок, хватало нескольких профильных каналов и рассылок — теперь за неделю могут выйти десятки новых моделей, сервисов и инструментов, а также обзоров на них. Попытка следить за всем быстро превращается в отдельную работу, при этом доступность готовых решений...",
     "date": "2026-12-16",
     "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Боты захватывают интернет — в 2026 году они впервые обогнали людей по числу запросов",
-    "link": "https://3dnews.ru/1152744",
-    "desc": "Согласно ежегодному обзору Cloudflare, в 2026 году боты впервые создали в интернете больше запросов, чем люди: на каждые три действия программного агента только два были человеческие. За весь год интернет-трафик ботов почти удвоился (+97 %), тогда как активность людей выросла лишь на 27 %. Боя ещ...",
-    "date": "2026-12-16",
-    "source": "3DNews",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
