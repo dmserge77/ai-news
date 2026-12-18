@@ -1,12 +1,48 @@
 [
   {
-    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "link": "https://github.com/web-casa/divemakeup",
-    "desc": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 176 # Comments: 89",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "desc": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 31 # Comments: 2",
     "date": "2026-12-18",
     "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
+  },
+  {
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "link": "https://github.com/web-casa/divemakeup",
+    "desc": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 210 # Comments: 96",
+    "date": "2026-12-18",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года",
+    "link": "https://habr.com/ru/articles/1122162/?utm_campaign=1122162&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Исследователи General Reasoning выпустили Relic‑Y2K-20B‑Chat — языковую модель на 20 млрд параметров с границей знаний до 31 декабря 1999 года. Модель отвечает так, будто XXI век ещё не наступил, а информацию ищет в интернете до 2000 года. Веса модели открыты. Читать далее",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Как сохранить контекст при работе с ИИ",
+    "link": "https://habr.com/ru/companies/naumen/articles/1122128/?utm_campaign=1122128&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Вы уже несколько часов работаете с нейросетью над одной задачей. Обсуждаете варианты, уточняете требования, вносите правки. И вдруг ИИ снова предлагает то, от чего вы отказались еще в начале разговора. Приходится напоминать о договоренностях, а начинать новый чат не хочется — ведь тогда нужно объ...",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Как дать ИИ-агенту алерты и логи из Grafana",
+    "link": "https://habr.com/ru/companies/koda/articles/1122122/?utm_campaign=1122122&utm_source=habrahabr&utm_medium=rss",
+    "desc": "В Kodacode добавили плагины, и теперь агента можно настраивать полностью под себя. Сегодня соберём плагин, который отдаёт агенту алерты, метрики и логи из Grafana, а токен держит при себе. Писать его будет сам агент, я только ставлю задачу и проверяю. Читать далее",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
   },
   {
     "title": "День первый с Gemini Decision 2: память ИИ-агентов для 5 IDE быстрее в 1.77x, 0/40 - 40/40 и отказ от реранкера",
@@ -162,20 +198,11 @@
     "lang": "ru"
   },
   {
-    "title": "Токены, аренда GPU или свое железо? Считаем расходы на ИИ в четырех бизнес-сценариях",
-    "link": "https://habr.com/ru/companies/runity/articles/1121802/?utm_campaign=1121802&utm_source=habrahabr&utm_medium=rss",
-    "desc": "Привет, Хабр! На связи Александр Фикс, директор по продуктам Рег.облака. Обработать 15 000 бухгалтерских документов с помощью ИИ можно за 1395 рублей в месяц. Сэкономить на работе чат-бота в интернет-магазине — 5,5 млн рублей в год. А покупка GPU-сервера за 35 млн рублей при определенных условиях...",
+    "title": "ChatGPT и Claude не забывают данные, даже когда соглашаются: что показал бенчмарк MemCtrl",
+    "link": "https://habr.com/ru/companies/syntx_ai/articles/1121662/?utm_campaign=1121662&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Если попросить чат‑бота забыть ваш адрес или телефон, он вежливо согласится и скажет, что обновил память. Но верить этому рано: в новом чате те же данные легко всплывают снова. Вот самый наглядный пример из исследования MemCtrl. ChatGPT подтвердил, что забыл личные данные, а потом в новом чате вп...",
     "date": "2026-12-18",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Как выбрать GPU для бизнеса: сравниваем NVIDIA L4, RTX 4090 и RTX PRO 6000",
-    "link": "https://habr.com/ru/companies/selectel/articles/1119876/?utm_campaign=1119876&utm_source=habrahabr&utm_medium=rss",
-    "desc": "Привет, Хабр! Стоимость аренды выделенных серверов с GPU напрямую зависит от их мощности. Возможности флагманской NVIDIA ® B300 впечатляют, но она может стать серьезной статьей расходов — и не всегда оправданных. В статье сравним три популярные и более доступные видеокарты — NVIDIA ® L4, RTX™ 409...",
-    "date": "2026-12-18",
-    "source": "Habr AI",
+    "source": "Habr ML",
     "cat": "ai",
     "lang": "ru"
   },
@@ -183,15 +210,6 @@
     "title": "Anthropic выделила $100 млн на проверку десятков тысяч биологических открытий ИИ",
     "link": "https://habr.com/ru/articles/1121768/?utm_campaign=1121768&utm_source=habrahabr&utm_medium=rss",
     "desc": "Компания Anthropic сообщила , что ИИ‑агенты Claude всего за два месяца совершили десятки тысяч потенциальных открытий в области биологии. Теперь компания передает сотни таких находок сторонним учёным, предоставляя им финансирование в размере до $100 млн для проверки результатов в лабораторных усл...",
-    "date": "2026-12-18",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "ChatGPT и Claude не забывают данные, даже когда соглашаются: что показал бенчмарк MemCtrl",
-    "link": "https://habr.com/ru/companies/syntx_ai/articles/1121662/?utm_campaign=1121662&utm_source=habrahabr&utm_medium=rss",
-    "desc": "Если попросить чат‑бота забыть ваш адрес или телефон, он вежливо согласится и скажет, что обновил память. Но верить этому рано: в новом чате те же данные легко всплывают снова. Вот самый наглядный пример из исследования MemCtrl. ChatGPT подтвердил, что забыл личные данные, а потом в новом чате вп...",
     "date": "2026-12-18",
     "source": "Habr ML",
     "cat": "ai",
@@ -212,6 +230,24 @@
     "desc": "Известно, что русский текст зачастую занимает больше токенов, чем английский (зависит от токенизатора). Моя проблема в том, что с английским у меня отношения «на вы», бегло читать на нём я не могу, а писать промпты тем более. Но очевидно, что постоянное использование переводчика существенно замед...",
     "date": "2026-12-18",
     "source": "Habr NLP",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Токены, аренда GPU или свое железо? Считаем расходы на ИИ в четырех бизнес-сценариях",
+    "link": "https://habr.com/ru/companies/runity/articles/1121802/?utm_campaign=1121802&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Привет, Хабр! На связи Александр Фикс, директор по продуктам Рег.облака. Обработать 15 000 бухгалтерских документов с помощью ИИ можно за 1395 рублей в месяц. Сэкономить на работе чат-бота в интернет-магазине — 5,5 млн рублей в год. А покупка GPU-сервера за 35 млн рублей при определенных условиях...",
+    "date": "2026-12-18",
+    "source": "Habr Облака",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Что уже сделали с GPT-6.3 Astra — 12 проектов от браузерных гонок до симулятора гитары",
+    "link": "https://tproger.ru/articles/chto-uzhe-sdelali-s-gpt-6-3-astra-12-proektov-ot-brauzernyh-gono",
+    "desc": "Что разработчики успели сделать за первые три дня после выхода GPT-6.3 Astra. 12 проектов с видео, ссылками на игры, симуляторы и исходный код. — Читать дальше « Что уже сделали с GPT-6.3 Astra — 12 проектов от браузерных гонок до симулятора гитары »",
+    "date": "2026-12-18",
+    "source": "Tproger",
     "cat": "ai",
     "lang": "ru"
   },
@@ -264,24 +300,6 @@
     "title": "Бизнес просит увеличить субсидии на разработку ИИ-чипов — стоимость их производства выше господдержки почти в 7 раз",
     "link": "https://rb.ru/news/biznes-prosit-uvelichit-subsidii-na-razrabotku-ii-chipov-stoimost-ih-proizvodstva-vyshe-gospodderzhki-pochti-v-7-raz/",
     "desc": "Российские компании предложили Минпромторгу, Минцифры и Минфину пересмотреть условия субсидирования разработки чипов для искусственного интеллекта, сообщили «Ведомости» со ссылкой на группу компаний «Астра». Сейчас максимальный размер господдержки составляет 1,5 млрд ₽ в год на один проект. При э...",
-    "date": "2026-12-18",
-    "source": "Rusbase",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "OpenAI выпустила ChatGPT для Apple Watch — пользователи смогут звонить персональным ИИ-агентам",
-    "link": "https://rb.ru/news/openai-vypustila-chatgpt-dlya-apple-watch-polzovateli-smogut-zvonit-personalnym-ii-agentam/",
-    "desc": "OpenAI начала распространять первое приложение ChatGPT для Apple Watch, сообщила компания. Владельцы умных часов смогут читать сообщения от персональных ИИ-агентов Dots, отправлять текстовые и диктовать голосовые запросы, а также совершать звонки виртуальным помощникам через интернет. Обычные диа...",
-    "date": "2026-12-18",
-    "source": "Rusbase",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Wildberries выпустила десктопную версию WB Chat — в мессенджере также появились истории, видеосообщения и ИИ-бот",
-    "link": "https://rb.ru/news/wildberries-vypustila-desktopnuyu-versiyu-wb-chat-v-messendzhere-takzhe-poyavilis-istorii-videosoobsheniya-i-ii-bot/",
-    "desc": "Wildberries & Russ (RWB) выпустила масштабное обновление мессенджера WB Chat, сообщили в пресс-службе компании. В сервисе появились встроенный помощник на основе искусственного интеллекта, видеосообщения, истории и индивидуальные звонки из чатов. Компания также выпустила десктопную версию приложе...",
     "date": "2026-12-18",
     "source": "Rusbase",
     "cat": "ai",
@@ -351,6 +369,15 @@
     "lang": "ru"
   },
   {
+    "title": "Первым гаджетом OpenAI станет «умный пончик» — утечка раскрыла новые подробности устройства Джони Айва",
+    "link": "https://3dnews.ru/1152820",
+    "desc": "OpenAI готовится выпустить своё первое устройство, и уже появилась достаточно подробная информация о сроках его выпуска, дизайне, интеграции приложений и обо многом другом. Свежая порция представленных ресурсом The Information сведений подтвердила то, что было известно ранее, выяснились и новые д...",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Представлены Mistral 5 Nano и Flash: флагманские модели из Европы",
     "link": "https://hi-tech.mail.ru/news/163953-mistral-nano-i-flash-oboshli-prezhnij-flagship/",
     "desc": "Mistral AI выпустила в предпросмотр модели Mistral 5 Nano и Flash. По оценкам Artificial Analysis, они обходят прежний флагман Mistral Large 4 по общему интеллекту, хотя содержат в 2,5-11 раз меньше параметров. Mistral AI выпустила в предпросмотр две открытые модели — Mistral 5 Flash и Mistral 5 ...",
@@ -414,11 +441,29 @@
     "lang": "ru"
   },
   {
-    "title": "Эксперт: главным драйвером ИТ-рынка России в 2026 году стала оптимизация ресурсов",
-    "link": "https://hi-tech.mail.ru/news/163909-ekspert-nazval-glavnyj-drajver-rosta-rossijskogo-it-rynka/",
-    "desc": "Импортозамещение вышло на плато, а ИИ стал частью любого продукта. Главным драйвером роста российского ИТ-рынка в 2026 году стала оптимизация ресурсов, а импортозамещение вышло на плато. Такую оценку в разговоре с «Телеспутником» высказал заместитель директора управления продуктов и технологий ко...",
+    "title": "Как выбрать GPU для бизнеса: сравниваем NVIDIA L4, RTX 4090 и RTX PRO 6000",
+    "link": "https://habr.com/ru/companies/selectel/articles/1119876/?utm_campaign=1119876&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Привет, Хабр! Стоимость аренды выделенных серверов с GPU напрямую зависит от их мощности. Возможности флагманской NVIDIA ® B300 впечатляют, но она может стать серьезной статьей расходов — и не всегда оправданных. В статье сравним три популярные и более доступные видеокарты — NVIDIA ® L4, RTX™ 409...",
     "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "OpenAI выпустила ChatGPT для Apple Watch — пользователи смогут звонить персональным ИИ-агентам",
+    "link": "https://rb.ru/news/openai-vypustila-chatgpt-dlya-apple-watch-polzovateli-smogut-zvonit-personalnym-ii-agentam/",
+    "desc": "OpenAI начала распространять первое приложение ChatGPT для Apple Watch, сообщила компания. Владельцы умных часов смогут читать сообщения от персональных ИИ-агентов Dots, отправлять текстовые и диктовать голосовые запросы, а также совершать звонки виртуальным помощникам через интернет. Обычные диа...",
+    "date": "2026-12-18",
+    "source": "Rusbase",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Wildberries выпустила десктопную версию WB Chat — в мессенджере также появились истории, видеосообщения и ИИ-бот",
+    "link": "https://rb.ru/news/wildberries-vypustila-desktopnuyu-versiyu-wb-chat-v-messendzhere-takzhe-poyavilis-istorii-videosoobsheniya-i-ii-bot/",
+    "desc": "Wildberries & Russ (RWB) выпустила масштабное обновление мессенджера WB Chat, сообщили в пресс-службе компании. В сервисе появились встроенный помощник на основе искусственного интеллекта, видеосообщения, истории и индивидуальные звонки из чатов. Компания также выпустила десктопную версию приложе...",
+    "date": "2026-12-18",
+    "source": "Rusbase",
     "cat": "ai",
     "lang": "ru"
   },
@@ -493,15 +538,6 @@
     "source": "Hi-Tech Mail",
     "cat": "ai",
     "lang": "ru"
-  },
-  {
-    "title": "Mistral 5 Nano and Flash",
-    "link": "https://mistral.ai/news/mistral-5/",
-    "desc": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1499 # Comments: 361",
-    "date": "2026-12-17",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
   },
   {
     "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
@@ -625,7 +661,7 @@
     "link": "https://habr.com/ru/articles/1121346/?utm_campaign=1121346&utm_source=habrahabr&utm_medium=rss",
     "desc": "Регулярно читаю о чьих-то ожиданиях, что «в новых LLM галлюцинаций, наконец, не будет». А теоретически-то это возможно? Если спросить LLM, почему она снова выдумала факт, она начнёт ссылаться на неполноту данных и на желание помочь пользователю. На деле же даже идеальная модель, знающая вообще вс...",
     "date": "2026-12-17",
-    "source": "Habr ML",
+    "source": "Habr NLP",
     "cat": "ai",
     "lang": "ru"
   },
@@ -634,7 +670,7 @@
     "link": "https://habr.com/ru/articles/1121328/?utm_campaign=1121328&utm_source=habrahabr&utm_medium=rss",
     "desc": "ROCm на моём Radeon 890M оказался медленнее Vulkan на длинных подсказках, кэш подсказок llama‑server тихо съедал почти 5 ГБ памяти, а сборка llama.cpp внезапно оказалась частью моего индекса. Рассказываю, на что ушли полгода локального RAG на ноутбуке с Ryzen AI 9 HX 370 и Windows 11: замеры, клю...",
     "date": "2026-12-17",
-    "source": "Habr ML",
+    "source": "Habr NLP",
     "cat": "ai",
     "lang": "ru"
   },
@@ -943,6 +979,15 @@
     "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
+  },
+  {
+    "title": "Mistral 5 Nano and Flash",
+    "link": "https://mistral.ai/news/mistral-5/",
+    "desc": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1499 # Comments: 361",
+    "date": "2026-12-17",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
   },
   {
     "title": "Клин клином: Сэм Альтман пообещал победить дефицит оперативной памяти... с помощью ИИ",
@@ -1593,18 +1638,18 @@
     "lang": "ru"
   },
   {
-    "title": "Память DRAM подорожает ещё на 30 %, прежде чем начнёт дешеветь — аналитики рассказали, когда это случится",
-    "link": "https://3dnews.ru/1152706",
-    "desc": "Бум искусственного интеллекта разогнал цены на оперативную память до рекордных высот, но эта гонка может обернуться избытком чипов уже через пару лет. По прогнозу Omdia, в 2027 году память подорожает ещё на 30 %, однако с 2028-го начнёт дешеветь: производители будут наращивать выпуск быстрее, чем...",
+    "title": "Симулятор таксиста Rideshare \"Stimulator\" с ИИ-пассажирами и глубокой симуляцией получил новый трейлер и дату выхода",
+    "link": "https://3dnews.ru/1152730",
+    "desc": "Уличённый в использовании генеративного ИИ симулятор владельца сервиса частного такси Rideshare \"Stimulator\" («Rideshare \"Стимулятор\"») от издательства Saber Interactive и разработчиков из студии Unigine не заставит себя долго ждать. Источник изображений: Saber Interactive",
     "date": "2026-12-16",
     "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
   },
   {
-    "title": "Симулятор таксиста Rideshare \"Stimulator\" с ИИ-пассажирами и глубокой симуляцией получил новый трейлер и дату выхода",
-    "link": "https://3dnews.ru/1152730",
-    "desc": "Уличённый в использовании генеративного ИИ симулятор владельца сервиса частного такси Rideshare \"Stimulator\" («Rideshare \"Стимулятор\"») от издательства Saber Interactive и разработчиков из студии Unigine не заставит себя долго ждать. Источник изображений: Saber Interactive",
+    "title": "Память DRAM подорожает ещё на 30 %, прежде чем начнёт дешеветь — аналитики рассказали, когда это случится",
+    "link": "https://3dnews.ru/1152706",
+    "desc": "Бум искусственного интеллекта разогнал цены на оперативную память до рекордных высот, но эта гонка может обернуться избытком чипов уже через пару лет. По прогнозу Omdia, в 2027 году память подорожает ещё на 30 %, однако с 2028-го начнёт дешеветь: производители будут наращивать выпуск быстрее, чем...",
     "date": "2026-12-16",
     "source": "3DNews",
     "cat": "ai",
