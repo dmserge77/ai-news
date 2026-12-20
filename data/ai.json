@@ -2,7 +2,7 @@
   {
     "title": "Block Anthropic traffic from your websites",
     "link": "https://github.com/LEXUGE/robotic",
-    "desc": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 199 # Comments: 100",
+    "desc": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 647 # Comments: 299",
     "date": "2026-12-20",
     "source": "Hacker News",
     "cat": "ai",
@@ -11,11 +11,38 @@
   {
     "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
     "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "desc": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 301 # Comments: 240",
+    "desc": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 326 # Comments: 254",
     "date": "2026-12-20",
     "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
+  },
+  {
+    "title": "I am an administrator, and I have used an LLM to edit and found it good",
+    "link": "https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion",
+    "desc": "Comments",
+    "date": "2026-12-20",
+    "source": "Lobsters",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?",
+    "link": "https://habr.com/ru/articles/1122670/?utm_campaign=1122670&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Лет десять назад, когда в Сбере при участии McKinsey начиналась Agile-трансформация, мало кто, думаю, предполагал, что спустя несколько лет трайбы, скрам-мастера и владельцы продуктов станут привычным явлением в российском корпоративном IT. И вот спустя десять лет у меня некоторое дежавю. Gartner...",
+    "date": "2026-12-20",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Как я внедрял Claude Code в двух дизайн-отделах",
+    "link": "https://habr.com/ru/articles/1122656/?utm_campaign=1122656&utm_source=habrahabr&utm_medium=rss",
+    "desc": "На вторую встречу про ИИ один из наших дизайнеров не пришёл. Написал мне, что такие встречи ему не интересны: «ИИ — это не дизайн». Честно, задело. Я к первой встрече готовился, показал всё, чем пользуюсь сам: плагины, приёмы, как работаю с ИИ. Мне казалось, прошло хорошо. К этому человеку я ещё ...",
+    "date": "2026-12-20",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
   },
   {
     "title": "Почему удаление локальной LLM освобождает 0 байт: строю граф blob-ов и NTFS hardlink в утилите на 0.99 MiB",
@@ -81,6 +108,15 @@
     "lang": "ru"
   },
   {
+    "title": "Claude Code и Claude Desktop на своих моделях: что приходится переводить между API Anthropic, OpenAI и Gemini",
+    "link": "https://habr.com/ru/articles/1122660/?utm_campaign=1122660&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Claude Code и Claude Desktop умеют работать через шлюз (gateway): в настройках можно указать свой адрес API, и клиент будет отправлять запросы туда, а не в Anthropic. Я написал такой шлюз, чтобы запускать оба клиента на DeepSeek, на Qwen через Ollama, на Gemini, на моделях OpenAI и других. Клиент...",
+    "date": "2026-12-20",
+    "source": "Habr Open Source",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "OpenAI заявила о доказательстве задачи тысячелетия на 896 страницах",
     "link": "https://tproger.ru/news/openai-zayavila-o-dokazatelstve-zadachi-tysyacheletiya-na-896-strani",
     "desc": "OpenAI выложила рукопись на 896 страниц о ранговой гипотезе Бёрча и Свиннертон-Дайера. Что заявлено, что формализовано в Lean и что осталось открытым. — Читать дальше « OpenAI заявила о доказательстве задачи тысячелетия на 896 страницах »",
@@ -90,11 +126,29 @@
     "lang": "ru"
   },
   {
+    "title": "Пользователи призвали к бойкоту Claude из-за намеренного ограничения его возможностей",
+    "link": "https://thecode.media/v-seti-nachalsya-bojkot-claude-iz-za-ego-namerennogo-uhudsheniya/",
+    "desc": "И поделом! Сообщение Пользователи призвали к бойкоту Claude из-за намеренного ограничения его возможностей появились сначала на Журнал «Код» программирование без снобизма .",
+    "date": "2026-12-20",
+    "source": "The Code",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "GPT-6.3 Astra написала движок для 3D-игр на консоли Dendy",
     "link": "https://thecode.media/gpt-63-astra-napisala-dvizhok-dlya-3d-igr-na-konsoli-dendy/",
     "desc": "До чего техника дошла Сообщение GPT-6.3 Astra написала движок для 3D-игр на консоли Dendy появились сначала на Журнал «Код» программирование без снобизма .",
     "date": "2026-12-20",
     "source": "The Code",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Разработчики ИИ могут получить гранты на пилотный запуск продуктов — от 30 до 100 млн ₽ на каждый проект",
+    "link": "https://rb.ru/news/razrabotchiki-ii-mogut-poluchit-granty-na-pilotnyj-zapusk-produktov-ot-30-do-100-mln-na-kazhdyj-proekt/",
+    "desc": "Российский фонд развития информационных технологий (РФРИТ) предварительно одобрил инициативу по выделению грантов разработчикам искусственного интеллекта на создание и пилотный запуск их продуктов, сообщают «Ведомости» со ссылкой на материалы правительственной рабочей группы «Меры поддержки ИИ». ...",
+    "date": "2026-12-20",
+    "source": "Rusbase",
     "cat": "ai",
     "lang": "ru"
   },
@@ -135,9 +189,9 @@
     "lang": "ru"
   },
   {
-    "title": "Сила есть, ума не надо? Американский ИИ способен лишить Китай лидерства в робототехнике",
-    "link": "https://3dnews.ru/1152882/sila-est-uma-ne-nado-amerikanskiy-ii-sposoben-lishit-kitay-liderstva-v-robototehnike",
-    "desc": "Китай доминирует на мировом рынке человекоподобных роботов, а США лидируют в разработке передовых моделей искусственного интеллекта. До недавнего времени это были две относительно независимые технологические гонки, но теперь граница между ними начинает стираться. Стремительный прогресс американск...",
+    "title": "ИИ, похоже, решил третью задачу тысячелетия за три месяца — за предыдущие 25 лет люди осилили лишь одну",
+    "link": "https://3dnews.ru/1152883/ii-pohoge-reshil-tretyu-zadachu-tisyacheletiya-za-tri-mesyatsa-za-predidushchie-25-let-lyudi-osilili-lish-odnu",
+    "desc": "За четверть века существования премии за решение семи математических задач тысячелетия официального признания удостоилось лишь одно решение — доказательство гипотезы Пуанкаре российским математиком Григорием Перельманом. Теперь же всего за несколько месяцев искусственный интеллект претендует на р...",
     "date": "2026-12-20",
     "source": "3DNews",
     "cat": "ai",
@@ -147,6 +201,15 @@
     "title": "Маск ставит выпуск Grok на конвейер — на подходе три нейросети с 1,7, 1,8 и 3,6 трлн параметров",
     "link": "https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov",
     "desc": "Илон Маск (Elon Musk) раскрыл планы по выпуску сразу трёх новых моделей искусственного интеллекта семейства Grok. Ближайшая из них, Grok 4.8 с 1,7 трлн параметров, выйдет уже на следующей неделе, с 21 по 27 декабря. По словам предпринимателя, она станет значительным шагом вперёд по сравнению с Gr...",
+    "date": "2026-12-20",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Сила есть, ума не надо? Американский ИИ способен лишить Китай лидерства в робототехнике",
+    "link": "https://3dnews.ru/1152882/sila-est-uma-ne-nado-amerikanskiy-ii-sposoben-lishit-kitay-liderstva-v-robototehnike",
+    "desc": "Китай доминирует на мировом рынке человекоподобных роботов, а США лидируют в разработке передовых моделей искусственного интеллекта. До недавнего времени это были две относительно независимые технологические гонки, но теперь граница между ними начинает стираться. Стремительный прогресс американск...",
     "date": "2026-12-20",
     "source": "3DNews",
     "cat": "ai",
@@ -173,7 +236,7 @@
   {
     "title": "Don't pay Claude API rates",
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "desc": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 837 # Comments: 391",
+    "desc": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 885 # Comments: 404",
     "date": "2026-12-19",
     "source": "Hacker News",
     "cat": "ai",
@@ -189,18 +252,9 @@
     "lang": "en"
   },
   {
-    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "link": "https://github.com/the-shop/mitnc",
-    "desc": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1981 # Comments: 466",
-    "date": "2026-12-19",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
     "link": "https://twitter.com/mark_k/status/2134189805395120497",
-    "desc": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2588 # Comments: 875",
+    "desc": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2686 # Comments: 886",
     "date": "2026-12-19",
     "source": "Hacker News",
     "cat": "ai",
@@ -309,15 +363,6 @@
     "title": "«Подтвердите, что вам есть 18». А теперь сделайте это для 100+ млн аккаунтов",
     "link": "https://habr.com/ru/articles/1122320/?utm_campaign=1122320&utm_source=habrahabr&utm_medium=rss",
     "desc": "Помните, я рассказывал на Хабре , как обанкротилась Character.AI — и вместе с нейросетями на торги выставили переписки миллионов людей с виртуальными психологами, любовниками и друзьями? Продажу разрешили. Цена выросла до $32 млн — вместе с историей разговоров. Вот только как отделить детские пер...",
-    "date": "2026-12-19",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Японец сгенерировал с помощью Suno 250 треков и попал в Книгу рекордов Гиннесса",
-    "link": "https://habr.com/ru/articles/1122312/?utm_campaign=1122312&utm_source=habrahabr&utm_medium=rss",
-    "desc": "Японский IT‑специалист под псевдонимом Poppo попал в Книгу рекордов Гиннесса в категории «Наибольшее количество цифровых синглов, выпущенных музыкальным исполнителем за 24 часа». Автор смог сгенерировать с помощью нейросети Suno 250 треков и выпустить их за сутки. Читать далее",
     "date": "2026-12-19",
     "source": "Habr AI",
     "cat": "ai",
@@ -491,6 +536,24 @@
     "desc": "OpenAI выпустила для Windows ИИ-агента Skydive, позволяющего управлять компьютером с помощью голосовых команд. Одновременно компания временно расширила доступ к новинке — до 2 января опробовать её без дополнительной платы смогут подписчики ChatGPT Plus и Business Standard. Источник изображения: x...",
     "date": "2026-12-19",
     "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "link": "https://github.com/the-shop/mitnc",
+    "desc": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1981 # Comments: 466",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Японец сгенерировал с помощью Suno 250 треков и попал в Книгу рекордов Гиннесса",
+    "link": "https://habr.com/ru/articles/1122312/?utm_campaign=1122312&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Японский IT‑специалист под псевдонимом Poppo попал в Книгу рекордов Гиннесса в категории «Наибольшее количество цифровых синглов, выпущенных музыкальным исполнителем за 24 часа». Автор смог сгенерировать с помощью нейросети Suno 250 треков и выпустить их за сутки. Читать далее",
+    "date": "2026-12-19",
+    "source": "Habr AI",
     "cat": "ai",
     "lang": "ru"
   },
@@ -909,11 +972,56 @@
     "lang": "ru"
   },
   {
-    "title": "Продажи компакт-дисков в США стремительно растут — зумеры устали от бездушных соцсетей и жадности стримингов",
-    "link": "https://3dnews.ru/1152846/prodagi-kompaktdiskov-v-ssha-stremitelno-rastut-zumeri-ustali-ot-bezdushnih-sotssetey-i-gadnosti-strimingov",
-    "desc": "В США в 2026 году наметился неожиданный всплеск продаж компакт-дисков: продажи CD выросли на фоне интереса поколения зуммеров к физическим музыкальным носителям и усталости от стриминговых сервисов. Аналитики отмечают, что такое положение дел играет на руку исполнителям, которые в ином случае уст...",
+    "title": "Человек собаке друг: глава Anthropic назвал ИИ золотистым ретривером и запретил над ним издеваться",
+    "link": "https://3dnews.ru/1152845/glava-anthropic-sravnil-claude-s-zolotistim-retriverom-i-prizval-taktichnee-otnositsya-k-ii",
+    "desc": "Дарио Амодеи (Dario Amodei) сравнил ИИ-модель Claude с золотистым ретривером, объяснив это её дружелюбным характером. В интервью известному видеоблогеру HUGE* Conversations Клео Абраму (Cleo Abram) он также заявил, что наука о сознании — это не до конца изученная область, поэтому к ИИ следует отн...",
     "date": "2026-12-18",
     "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "ChatGPT научился видеть и слышать одновременно — OpenAI представила голосовую модель GPT-Live-1.2",
+    "link": "https://3dnews.ru/1152841/chatgpt-nauchilsya-videt-i-slishat-odnovremenno-openai-predstavila-golosovuyu-model-gptlive12",
+    "desc": "OpenAI представила новую голосовую ИИ-модель GPT-Live-1.2 с поддержкой полнодуплексного видео. Теперь ChatGPT способен одновременно воспринимать речь пользователя, анализировать изображение с камеры смартфона и отвечать голосом, реагируя на происходящее в режиме реального времени. Источник изобра...",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Представлен ИИ-агент Perplexity for Engineering — он меняет модели прямо во время написания кода",
+    "link": "https://3dnews.ru/1152824/predstavlen-iiagent-perplexity-for-engineering-on-menyaet-modeli-pryamo-vo-vremya-napisaniya-koda",
+    "desc": "Perplexity AI представила Perplexity for Engineering — ИИ-агента для написания кода, способного переключаться между ИИ-моделями от разных разработчиков прямо в процессе выполнения задачи в рамках единой рабочей среды. ИИ-агент также может распределять между ИИ-моделями роли: например, одна модель...",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Mistral представила Nano и Flash 5 — конкурентов китайским открытым ИИ-моделям",
+    "link": "https://3dnews.ru/1152808/mistral-predstavila-nano-i-flash-5-konkurentov-kitayskim-otkritim-iimodelyam",
+    "desc": "Французский ИИ-стартап Mistral выпустил две модели с открытыми весами — Mistral Nano и Mistral Flash 5. Последняя, по словам вице-президента компании по науке Пьера Стока (Pierre Stock), сопоставима с представленной недавно китайской DeepSeek V4.1 Flash 1214. Источник изображений: mistral.ai",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Никаких секретов: GPT-6.3 Astra научилась читать по губам и восстанавливать уничтоженные документы — но не всегда точно",
+    "link": "https://3dnews.ru/1152801/nikakih-sekretov-gpt63-astra-nauchilas-chitat-po-gubam-i-vosstanavlivat-unichtogennie-dokumenti-no-ne-vsegda-tochno",
+    "desc": "У новой флагманской ИИ-модели OpenAI GPT-6.3 Astra обнаружилась поразительная способность извлекать информацию, которую люди предпочли бы хранить в тайне. Она якобы восстанавливает измельчённые документы, расшифровывает рукописный текст по движениям ручки, читает по губам и угадывает пароли. Исто...",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Представлены Mistral 5 Nano и Flash: флагманские модели из Европы",
+    "link": "https://hi-tech.mail.ru/news/163953-mistral-nano-i-flash-oboshli-prezhnij-flagship/",
+    "desc": "Mistral AI выпустила в предпросмотр модели Mistral 5 Nano и Flash. По оценкам Artificial Analysis, они обходят прежний флагман Mistral Large 4 по общему интеллекту, хотя содержат в 2,5-11 раз меньше параметров. Mistral AI выпустила в предпросмотр две открытые модели — Mistral 5 Flash и Mistral 5 ...",
+    "date": "2026-12-18",
+    "source": "Hi-Tech Mail",
     "cat": "ai",
     "lang": "ru"
   },
@@ -945,42 +1053,6 @@
     "lang": "ru"
   },
   {
-    "title": "Человек собаке друг: глава Anthropic назвал ИИ золотистым ретривером и запретил над ним издеваться",
-    "link": "https://3dnews.ru/1152845/glava-anthropic-sravnil-claude-s-zolotistim-retriverom-i-prizval-taktichnee-otnositsya-k-ii",
-    "desc": "Дарио Амодеи (Dario Amodei) сравнил ИИ-модель Claude с золотистым ретривером, объяснив это её дружелюбным характером. В интервью известному видеоблогеру HUGE* Conversations Клео Абраму (Cleo Abram) он также заявил, что наука о сознании — это не до конца изученная область, поэтому к ИИ следует отн...",
-    "date": "2026-12-18",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "ChatGPT научился видеть и слышать одновременно — OpenAI представила голосовую модель GPT-Live-1.2",
-    "link": "https://3dnews.ru/1152841/chatgpt-nauchilsya-videt-i-slishat-odnovremenno-openai-predstavila-golosovuyu-model-gptlive12",
-    "desc": "OpenAI представила новую голосовую ИИ-модель GPT-Live-1.2 с поддержкой полнодуплексного видео. Теперь ChatGPT способен одновременно воспринимать речь пользователя, анализировать изображение с камеры смартфона и отвечать голосом, реагируя на происходящее в режиме реального времени. Источник изобра...",
-    "date": "2026-12-18",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Представлены Mistral 5 Nano и Flash: флагманские модели из Европы",
-    "link": "https://hi-tech.mail.ru/news/163953-mistral-nano-i-flash-oboshli-prezhnij-flagship/",
-    "desc": "Mistral AI выпустила в предпросмотр модели Mistral 5 Nano и Flash. По оценкам Artificial Analysis, они обходят прежний флагман Mistral Large 4 по общему интеллекту, хотя содержат в 2,5-11 раз меньше параметров. Mistral AI выпустила в предпросмотр две открытые модели — Mistral 5 Flash и Mistral 5 ...",
-    "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Представлен ИИ-агент Perplexity for Engineering — он меняет модели прямо во время написания кода",
-    "link": "https://3dnews.ru/1152824/predstavlen-iiagent-perplexity-for-engineering-on-menyaet-modeli-pryamo-vo-vremya-napisaniya-koda",
-    "desc": "Perplexity AI представила Perplexity for Engineering — ИИ-агента для написания кода, способного переключаться между ИИ-моделями от разных разработчиков прямо в процессе выполнения задачи в рамках единой рабочей среды. ИИ-агент также может распределять между ИИ-моделями роли: например, одна модель...",
-    "date": "2026-12-18",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "АИ: конец математики, программирования, науки: и о сингулярности",
     "link": "https://habr.com/ru/articles/1122260/?utm_campaign=1122260&utm_source=habrahabr&utm_medium=rss",
     "desc": "Личные соображения об убивании науки, программирования и человечества со стороны AI. Кажется все озвучиваемые на каждом шагу опасения реализованы уже давно и без всякого AI. Читать далее",
@@ -1004,24 +1076,6 @@
     "desc": "Google представила Gemini Helium. Новая, быстрая и относительно дешевая модель для повседневной работы с большим количеством запросов. Лучше всего походит для разработки, автоматизации процессов и многошаговых задач. Читать далее",
     "date": "2026-12-18",
     "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Mistral представила Nano и Flash 5 — конкурентов китайским открытым ИИ-моделям",
-    "link": "https://3dnews.ru/1152808",
-    "desc": "Французский ИИ-стартап Mistral выпустил две модели с открытыми весами — Mistral Nano и Mistral Flash 5. Последняя, по словам вице-президента компании по науке Пьера Стока (Pierre Stock), сопоставима с представленной недавно китайской DeepSeek V4.1 Flash 1214. Источник изображений: mistral.ai",
-    "date": "2026-12-18",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Никаких секретов: GPT-6.3 Astra научилась читать по губам и восстанавливать уничтоженные документы — но не всегда точно",
-    "link": "https://3dnews.ru/1152801",
-    "desc": "У новой флагманской ИИ-модели OpenAI GPT-6.3 Astra обнаружилась поразительная способность извлекать информацию, которую люди предпочли бы хранить в тайне. Она якобы восстанавливает измельчённые документы, расшифровывает рукописный текст по движениям ручки, читает по губам и угадывает пароли. Исто...",
-    "date": "2026-12-18",
-    "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
   },
@@ -1575,6 +1629,24 @@
     "lang": "ru"
   },
   {
+    "title": "Шифрование опять под ударом — китайский математик нашёл новый способ атаки на алгоритмы биткоина и интернета с помощью GPT-6.3 Astra",
+    "link": "https://3dnews.ru/1152792/shifrovanie-opyat-pod-udarom-kitayskiy-matematik-nashyol-noviy-sposob-ataki-na-algoritmi-bitkoina-i-interneta-s-pomoshchyu-gpt63-astra",
+    "desc": "Китайский математик Кайи Чжан (Kaiyi Zhang) из Университета Цинхуа использовал новейшую модель OpenAI GPT-6.3 Astra для разработки нового алгоритма атаки на эллиптическую криптографию (ECC). Этот метод шифрования лежит в основе защиты биткоина, интернет-трафика и некоторых мессенджеров. Источник ...",
+    "date": "2026-12-17",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Сыграть в го против квантового компьютера с ИИ теперь можно прямо в браузере — без регистрации и СМС",
+    "link": "https://3dnews.ru/1152794/sigrat-v-go-protiv-kvantovogo-kompyutera-s-ii-teper-mogno-pryamo-v-brauzere-bez-registratsii-i-sms",
+    "desc": "Спустя десять лет после победы AlphaGo компании Google DeepMind над чемпионом мира по го Ли Седолем (Lee Sedol) компания Moth представила игровую платформу MothGo, в которой в эту игру с человеком может сыграть искусственный интеллект с привлечением квантового компьютера для анализа позиций. Игра...",
+    "date": "2026-12-17",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Фарцовщики XXI века: китайцы наладили подпольную торговлю доступом к ИИ Claude",
     "link": "https://3dnews.ru/1152762/fartsovshchiki-xxi-veka-kitaytsi-naladili-podpolnuyu-torgovlyu-dostupom-k-ii-claude",
     "desc": "Запрет на использование в Китае искусственного интеллекта Claude компании Anthropic порождает пути его обхода. Посредники создают целые сети доступа, используя подставных лиц для регистрации аккаунтов по всей Юго-Восточной Азии, где этот сервис легален. Это несёт риски, но открывает доступ китайс...",
@@ -1623,24 +1695,6 @@
     "title": "Видеокарта теперь сама себе компьютер — представлена ОС для запуска ИИ-агентов прямо на GPU Nvidia",
     "link": "https://3dnews.ru/1152751",
     "desc": "Исследовательская лаборатория Generated Computers представила GCPU — операционную систему с открытым исходным кодом для ИИ-агентов, способную работать непосредственно внутри графического процессора Nvidia. Все данные, файлы и инструменты агента остаются в видеопамяти ускорителя, а сам GPU берёт н...",
-    "date": "2026-12-17",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Шифрование опять под ударом — китайский математик нашёл новый способ атаки на алгоритмы биткоина и интернета с помощью GPT-6.3 Astra",
-    "link": "https://3dnews.ru/1152792",
-    "desc": "Китайский математик Кайи Чжан (Kaiyi Zhang) из Университета Цинхуа использовал новейшую модель OpenAI GPT-6.3 Astra для разработки нового алгоритма атаки на эллиптическую криптографию (ECC). Этот метод шифрования лежит в основе защиты биткоина, интернет-трафика и некоторых мессенджеров. Источник ...",
-    "date": "2026-12-17",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Сыграть в го против квантового компьютера с ИИ теперь можно прямо в браузере — без регистрации и СМС",
-    "link": "https://3dnews.ru/1152794",
-    "desc": "Спустя десять лет после победы AlphaGo компании Google DeepMind над чемпионом мира по го Ли Седолем (Lee Sedol) компания Moth представила игровую платформу MothGo, в которой в эту игру с человеком может сыграть искусственный интеллект с привлечением квантового компьютера для анализа позиций. Игра...",
     "date": "2026-12-17",
     "source": "3DNews",
     "cat": "ai",
