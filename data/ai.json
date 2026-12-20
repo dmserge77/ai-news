@@ -9,6 +9,51 @@
     "lang": "ru"
   },
   {
+    "title": "Don't pay Claude API rates",
+    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "desc": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 357 # Comments: 183",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "link": "https://news.ycombinator.com/item?id=50968353",
+    "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientifi...",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "link": "https://github.com/the-shop/mitnc",
+    "desc": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1670 # Comments: 407",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Linux in the Land of LLMs [video]",
+    "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
+    "desc": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 59 # Comments: 6",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "link": "https://twitter.com/mark_k/status/2134189805395120497",
+    "desc": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1998 # Comments: 705",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
     "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
     "link": "https://habr.com/ru/articles/1122508/?utm_campaign=1122508&utm_source=habrahabr&utm_medium=rss",
     "desc": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь декодирования, 256-канальная цепочка U1 → D256: на ...",
@@ -322,42 +367,6 @@
     "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
-  },
-  {
-    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-    "link": "https://news.ycombinator.com/item?id=50968353",
-    "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientifi...",
-    "date": "2026-12-19",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "link": "https://github.com/the-shop/mitnc",
-    "desc": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1389 # Comments: 365",
-    "date": "2026-12-19",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Linux in the Land of LLMs [video]",
-    "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
-    "desc": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 28 # Comments: 3",
-    "date": "2026-12-19",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "link": "https://twitter.com/mark_k/status/2134189805395120497",
-    "desc": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1596 # Comments: 616",
-    "date": "2026-12-19",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
   },
   {
     "title": "Expanding our safeguards on AI research",
@@ -819,6 +828,24 @@
     "lang": "ru"
   },
   {
+    "title": "Представлены Mistral 5 Nano и Flash: флагманские модели из Европы",
+    "link": "https://hi-tech.mail.ru/news/163953-mistral-nano-i-flash-oboshli-prezhnij-flagship/",
+    "desc": "Mistral AI выпустила в предпросмотр модели Mistral 5 Nano и Flash. По оценкам Artificial Analysis, они обходят прежний флагман Mistral Large 4 по общему интеллекту, хотя содержат в 2,5-11 раз меньше параметров. Mistral AI выпустила в предпросмотр две открытые модели — Mistral 5 Flash и Mistral 5 ...",
+    "date": "2026-12-18",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "FT назвала Дарио и Даниэлу Амодеи из Anthropic людьми года 2026",
+    "link": "https://hi-tech.mail.ru/news/163949-ft-nazvala-dario-i-danielu-amodei-iz-anthropic-lyudmi-goda/",
+    "desc": "Дарио Амодеи руководит Anthropic как гендиректор, Даниэла Амодеи занимает пост президента и председателя совета. FT отметила их вклад в развитие ИИ и споры вокруг безопасности технологии. Газета Financial Times назвала соучредителей Anthropic Дарио и Даниэлу Амодеи людьми года. Брат и сестра руко...",
+    "date": "2026-12-18",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Эксперт объяснила, почему россияне доверяют ИИ выбор товаров",
     "link": "https://hi-tech.mail.ru/news/163943-kak-rossiyane-vybirajut-tovary-s-pomoshchyu-ii/",
     "desc": "Нейросети помогают сравнивать модели, искать цену ниже и разбираться в характеристиках, но окончательное решение покупатели принимают с оглядкой на отзывы и знакомых. Примерно каждый третий российский интернет-покупатель уже использует ИИ при выборе товаров, а среди молодежи — почти половина, соо...",
@@ -839,7 +866,7 @@
   {
     "title": "Как нейросети изменили бизнес, образование и шопинг в 2026 году",
     "link": "https://hi-tech.mail.ru/articles/163823-kak-nejroseti-izmenili-biznes-obrazovanie-i-shoping/",
-    "desc": "Вместе с экспертом Ozon подводим итоги e-commerce 2026 года. и разбираем, как ИИ изменил бизнес, образование и онлайн-шопинг — и как пользоваться нейросетями безопасно. В 2026 году искусственный интеллект окончательно вышел за пределы профессиональной среды и стал частью повседневной жизни россия...",
+    "desc": "Вместе с экспертом Ozon подводим итоги e-commerce 2026 года и разбираем, как ИИ изменил бизнес, образование и онлайн-шопинг — и как пользоваться нейросетями безопасно. В 2026 году искусственный интеллект окончательно вышел за пределы профессиональной среды и стал частью повседневной жизни россиян...",
     "date": "2026-12-18",
     "source": "Hi-Tech Mail",
     "cat": "ai",
@@ -849,24 +876,6 @@
     "title": "LG представила приложение для вывода подсказок ИИ рядом с игрой",
     "link": "https://hi-tech.mail.ru/news/163918-lg-predstavila-prilozhenie-dlya-vyvoda-podskazok-ii-ryadom-s/",
     "desc": "По запросу пользователя AIbyME проанализирует происходящее на экране и учтет это при подготовке ответа. Игрок сможет узнать, как победить противника, не делая скриншот. LG представила приложение AIbyME для Windows 11, которое позволит выводить ответы ChatGPT или Gemini на отдельный участок экрана...",
-    "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Пользователи Duolingo массово бросают учебу",
-    "link": "https://hi-tech.mail.ru/news/163915-polzovateli-duolingo-brosayut-uchebu-posle-soten-dnei-zanyatii/",
-    "desc": "Ученики жалуются на обилие рекламы и ошибки в подсказках ИИ. В бесплатной версии приложения теперь расходуется «энергия», даже если пользователь отвечает правильно. Некоторые пользователи Duolingo бросили занятия или готовы уйти из приложения, хотя до этого учились сотни и даже тысячи дней подряд...",
-    "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Эксперт: главным драйвером ИТ-рынка России в 2026 году стала оптимизация ресурсов",
-    "link": "https://hi-tech.mail.ru/news/163909-ekspert-nazval-glavnyj-drajver-rosta-rossijskogo-it-rynka/",
-    "desc": "Импортозамещение вышло на плато, а ИИ стал частью любого продукта. Главным драйвером роста российского ИТ-рынка в 2026 году стала оптимизация ресурсов, а импортозамещение вышло на плато. Такую оценку в разговоре с «Телеспутником» высказал заместитель директора управления продуктов и технологий ко...",
     "date": "2026-12-18",
     "source": "Hi-Tech Mail",
     "cat": "ai",
@@ -950,24 +959,6 @@
     "desc": "Huawei намерена поставить более 2 млн ИИ-чипов в 2027 году, что примерно вдвое превышает объём текущего года, и рассчитывает воспользоваться ограничениями США, мешающими Nvidia полноценно работать на китайском рынке. Однако достижению цели может помешать нехватка памяти HBM и недостаточные произв...",
     "date": "2026-12-18",
     "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Представлены Mistral 5 Nano и Flash: флагманские модели из Европы",
-    "link": "https://hi-tech.mail.ru/news/163953-mistral-nano-i-flash-oboshli-prezhnij-flagship/",
-    "desc": "Mistral AI выпустила в предпросмотр модели Mistral 5 Nano и Flash. По оценкам Artificial Analysis, они обходят прежний флагман Mistral Large 4 по общему интеллекту, хотя содержат в 2,5-11 раз меньше параметров. Mistral AI выпустила в предпросмотр две открытые модели — Mistral 5 Flash и Mistral 5 ...",
-    "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "FT назвала Дарио и Даниэлу Амодеи из Anthropic людьми года 2026",
-    "link": "https://hi-tech.mail.ru/news/163949-ft-nazvala-dario-i-danielu-amodei-iz-anthropic-lyudmi-goda/",
-    "desc": "Дарио Амодеи руководит Anthropic как гендиректор, Даниэла Амодеи занимает пост президента и председателя совета. FT отметила их вклад в развитие ИИ и споры вокруг безопасности технологии. Газета Financial Times назвала соучредителей Anthropic Дарио и Даниэлу Амодеи людьми года. Брат и сестра руко...",
-    "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
     "cat": "ai",
     "lang": "ru"
   },
