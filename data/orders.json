@@ -1,8 +1,108 @@
 [
   {
-    "title": "создание сайта с нуля wordpress woocommerce",
+    "title": "Доработка фронтенда таблицы фильтрации + интеграция учета показов с API VK ОРД (для всех)",
+    "link": "https://www.fl.ru/projects/5533049/dorabotka-frontenda-tablitsyi-filtratsii--integratsiya-ucheta-pokazov-s-api-vk-ord.html",
+    "desc": "Требуется доработать действующую страницу таблицы бенчмарка и привязать к ней учет показов для передачи статистики в VK ОРД. Что нужно сделать (без оценки текущей верстки и запросов страницы бюджет назвать не сможем, поэтому смотрите сразу живую страницу): Доработка UI таблицы и фильтров: поправи...",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "sites",
+    "lang": "ru"
+  },
+  {
+    "title": "Разработка логотипа и фирменного стиля для кофейни",
+    "link": "https://www.fl.ru/projects/5533073/razrabotka-logotipa-i-firmennogo-stilya-dlya-kofeyni.html",
+    "desc": "Разработать 3 варианта логотипа (монохромный + цветная версия) в векторе (AI/EPS/SVG). Создать базовый фирменный стиль: подбор 2 основных и 2 акцентных цветов, 1 шрифтовая пара...",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "automate",
+    "lang": "ru"
+  },
+  {
+    "title": "Аудит сайта бренда одежды (Бюджет: 100 000 ₽)",
+    "link": "https://www.fl.ru/projects/5533066/audit-sayta-brenda-odejdyi.html",
+    "desc": "Доброго дня! Нужен маркетинг аудит сайта, сравнение с конкурентами. Заказов в принципе много, но хотелось бы нарастить их количество. От вас нужен пример аудита, цена и сроки.",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "sites",
+    "lang": "ru"
+  },
+  {
+    "title": "Заказ на изготовление web сайта (Бюджет: 50 000 ₽)",
+    "link": "https://www.fl.ru/projects/5533060/zakaz-na-izgotovlenie-web-sayta.html",
+    "desc": "Ищу исполнительного и ответственного исполнителя на изготовление web сайта для стартапа.",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "sites",
+    "lang": "ru"
+  },
+  {
+    "title": "Реализовать распознавание товаров (автозапчасти)",
+    "link": "https://www.fl.ru/projects/5533057/realizovat-raspoznavanie-tovarov-avtozapchasti.html",
+    "desc": "Нужно сделать движок сопоставления товаров. Он получает строки товарных позиций и отвечает, что это за товары и как они относятся друг к другу. Движок нужен для разных групп...",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Требуется уникальный копирайтер - Написания текста: Инвестиции в строительный бизнес (Бюджет: 600 ₽, для всех)",
+    "link": "https://www.fl.ru/projects/5532974/trebuetsya-unikalnyiy-kopirayter---napisaniya-teksta-investitsii-v-stroitelnyiy-biznes.html",
+    "desc": "Для будущего сайта нам нужен продающий текст, посвященный инвестициям в строительство. Мы занимаемся возведением заборов, копкой колодцев, строительством домов и подобными объектами. Уже есть собственные наработки и тексты от прежних копирайтеров — несколько версий, которые требуется изучить и об...",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "sites",
+    "lang": "ru"
+  },
+  {
+    "title": "Разработка веб-сайта+ интеграция ИИ",
+    "link": "https://www.fl.ru/projects/5533052/razrabotka-veb-sayta-integratsiya-ii.html",
+    "desc": "Ищем опытного разработчика для создания корпоративной веб-платформы(Можно работать по ТЗ и писать код через ИИ) **Задача:** По ТЗ разработать единую систему управления...",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "sites",
+    "lang": "ru"
+  },
+  {
+    "title": "Разработка Telegram-бота на Python (aiogram 3) с Whisper/GPT и наложением музыки (FFmpeg) (Бюджет: 25 000 ₽)",
+    "link": "https://www.fl.ru/projects/5533027/razrabotka-telegram-bota-na-python-aiogram-3-s-whisper-gpt-i-nalojeniem-muzyiki-ffmpeg.html",
+    "desc": "Ищу опытного Python-разработчика для создания MVP Telegram-бота (асинхронный обмен голосовыми сообщениями между двумя пользователями с ИИ-модерацией, наложением фоновой музыки...",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "audio",
+    "lang": "ru"
+  },
+  {
+    "title": "Создать телеграм бота",
+    "link": "https://www.fl.ru/projects/5533036/sozdat-telegram-bota.html",
+    "desc": "Нужен разработчик (Python) для создания Telegram-бота по подбору авто из Китая. Задача: 1. Парсинг объявлений об авто с китайского сайта [указать точную ссылку, например,...",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "sites",
+    "lang": "ru"
+  },
+  {
+    "title": "Необходимо отрисовать 12 страниц для сайта",
+    "link": "https://www.fl.ru/projects/5533047/neobhodimo-otrisovat-12-stranits-dlya-sayta.html",
+    "desc": "Необходимо нарисовать 12 страниц Основная задача не нагрузить сайт лишним графическим ресурсом. Основная задача сделать дизайн лёгким Современный CSS вместо графики....",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "orders",
+    "order_type": "sites",
+    "lang": "ru"
+  },
+  {
+    "title": "создание сайта с нуля wordpress woocommerce (для всех)",
     "link": "https://www.fl.ru/projects/5533028/sozdanie-sayta-s-nulya-wordpress-woocommerce.html",
-    "desc": "тз в файле",
+    "desc": "создание сайта с нуля wordpress woocommerce",
     "date": "2026-12-20",
     "source": "FL.ru",
     "cat": "orders",
@@ -70,16 +170,6 @@
     "lang": "ru"
   },
   {
-    "title": "Требуется уникальный копирайтер - Написания текста: Инвестиции в строительный бизнес (Бюджет: 600 ₽)",
-    "link": "https://www.fl.ru/projects/5532974/trebuetsya-unikalnyiy-kopirayter---napisaniya-teksta-investitsii-v-stroitelnyiy-biznes.html",
-    "desc": "Для будущего сайта нам нужен продающий текст, посвященный инвестициям в строительство. Мы занимаемся возведением заборов, копкой колодцев, строительством домов и подобными...",
-    "date": "2026-12-20",
-    "source": "FL.ru",
-    "cat": "orders",
-    "order_type": "sites",
-    "lang": "ru"
-  },
-  {
     "title": "Ищу людей которые будут искать клиентов для создание сайтов и ТГ ботов даю 50% от выручки (для всех)",
     "link": "https://www.fl.ru/projects/5532968/ischu-lyudey-kotoryie-budut-iskat-klientov-dlya-sozdanie-saytov-i-tg-botov-dayu-50-ot-vyiruchki.html",
     "desc": "Вы должны будете искать клиентов Будете сообщать об клиенте я делаю заказ и делим сумму",
@@ -107,16 +197,6 @@
     "source": "FL.ru",
     "cat": "orders",
     "order_type": "audio",
-    "lang": "ru"
-  },
-  {
-    "title": "Разработка веб-платформы розыска лизинговой техники (БПЛ) (для всех)",
-    "link": "https://www.fl.ru/projects/5532931/razrabotka-veb-platformyi-rozyiska-lizingovoy-tehniki-bpl.html",
-    "desc": "Требуется разработать специализированную веб-платформу БПЛ для розыска и возврата лизингового имущества. Необходима полноценная реализация по подробному постраничному техническому заданию с возможностью поэтапной приёмки. Участники: лизинговые компании (заказчики), поисковые агенты и администрато...",
-    "date": "2026-12-19",
-    "source": "FL.ru",
-    "cat": "orders",
-    "order_type": "sites",
     "lang": "ru"
   },
   {
