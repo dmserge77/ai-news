@@ -1,12 +1,39 @@
 [
   {
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "desc": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 48 # Comments: 5",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "desc": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 90 # Comments: 41",
     "date": "2026-12-22",
     "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
+  },
+  {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "desc": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 149 # Comments: 34",
+    "date": "2026-12-22",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Думал, свой релей решит все. Оказалось, все наоборот",
+    "link": "https://habr.com/ru/articles/1123350/?utm_campaign=1123350&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Это продолжение истории про chai. В прошлый раз я рассказывал, как после волн банов и перебора моделей появился проект, который патчит Antigravity и водит трафик к AI-сервисам через relay. Тогда я думал, что самое сложное позади. Наивный. Патч оказался легкой частью Патч Antigravity можно назвать...",
+    "date": "2026-12-22",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Налог на кириллицу: бенчмарк 8 токенизаторов (BPE, SentencePiece, WordPiece) на русском тексте, коде и JSON",
+    "link": "https://habr.com/ru/articles/1123218/?utm_campaign=1123218&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Правило «один токен — четыре символа» работает для английского, но на русской документации, JSON и логах токенизаторы ведут себя радикально по-разному. Прогнал 8 кодировщиков (от cl100k и o200k до Qwen2.5, DeepSeek-V3, XLM-RoBERTa и RuBERT) на шести реальных корпусах, посчитал fertility, налог RU...",
+    "date": "2026-12-22",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
   },
   {
     "title": "Сколько видеопамяти нужно локальной LLM: считаем до скачивания",
@@ -36,6 +63,15 @@
     "lang": "ru"
   },
   {
+    "title": "Как создать ИИ-фото, сделать нейрофотосессию или оживить снимок: нейросети для фото и видео в одном Telegram-боте",
+    "link": "https://vc.ru/ai/3343623-sozdanie-ii-foto-i-video-v-telegram-bote?from=rss",
+    "desc": "Сейчас, чтобы создать красивую фотографию с помощью нейросети, не обязательно разбираться в десятках сервисов, регистрироваться на разных сайтах и искать отдельный инструмент под каждую задачу. Я собрала несколько популярных ИИ-моделей в одном месте — Telegram-боте NeuroTGrobot.",
+    "date": "2026-12-22",
+    "source": "vc.ru",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "DeepSeek поставит пользователей на счётчик — стартап введёт плату за общение с ИИ, но не по подписке",
     "link": "https://3dnews.ru/1152930/deepseek-postavit-polzovateley-na-schyotchik-startap-vvedyot-platu-za-obshchenie-s-ii-no-ne-po-podpiske",
     "desc": "Китайский стартап в сфере искусственного интеллекта DeepSeek планирует впервые ввести плату для пользователей своего веб-чат-бота и мобильного приложения. Этот шаг связывают с подготовкой компании к первичному размещению акций (IPO) в Шанхае в следующем году, пишет South China Morning Post. Источ...",
@@ -48,15 +84,6 @@
     "title": "Не ждёт, но готовится: Сэм Альтман, похоже, строит ядерный бункер на своём ранчо",
     "link": "https://3dnews.ru/1152931/ne-gdyot-no-gotovitsya-sem-altman-pohoge-stroit-yaderniy-bunker-na-svoyom-rancho",
     "desc": "Глава OpenAI Сэм Альтман (Sam Altman) потратил не менее $30 млн на приобретение, модернизацию и укрепление собственного загородного поместья Green Valley Ranch. Значительная часть последних строительных проектов на территории ранчо связана с альтернативной энергетикой и подготовкой к чрезвычайным...",
-    "date": "2026-12-22",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Миллиарды на ветер — в США частично обрушился строящийся ИИ ЦОД для Microsoft и Anthropic",
-    "link": "https://servernews.ru/1152933",
-    "desc": "Незадолго до объявления о приостановке работ на флагманском объекте британского провайдера Nscale — кампусе Monarch Compute в Западной Вирджинии (США) — произошло частичное обрушение конструкций. На кадрах с дрона, оказавшихся в распоряжении Financial Times, видны поваленные стальные балки, упавш...",
     "date": "2026-12-22",
     "source": "3DNews",
     "cat": "ai",
@@ -90,9 +117,18 @@
     "lang": "ru"
   },
   {
+    "title": "Миллиарды на ветер — в США частично обрушился строящийся ИИ ЦОД для Microsoft и Anthropic",
+    "link": "https://servernews.ru/1152933",
+    "desc": "Незадолго до объявления о приостановке работ на флагманском объекте британского провайдера Nscale — кампусе Monarch Compute в Западной Вирджинии (США) — произошло частичное обрушение конструкций. На кадрах с дрона, оказавшихся в распоряжении Financial Times, видны поваленные стальные балки, упавш...",
+    "date": "2026-12-22",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Opus 5.6 can't write a tokenizer",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-    "desc": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 693 # Comments: 231",
+    "desc": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1053 # Comments: 336",
     "date": "2026-12-21",
     "source": "Hacker News",
     "cat": "ai",
@@ -101,7 +137,7 @@
   {
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "link": "https://commontraces.org/",
-    "desc": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 425 # Comments: 46",
+    "desc": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 509 # Comments: 64",
     "date": "2026-12-21",
     "source": "Hacker News",
     "cat": "ai",
@@ -110,7 +146,7 @@
   {
     "title": "Opus 5.6 and Sonnet 5.6",
     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "desc": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 971 # Comments: 1143",
+    "desc": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1035 # Comments: 1194",
     "date": "2026-12-21",
     "source": "Hacker News",
     "cat": "ai",
@@ -327,24 +363,6 @@
     "title": "Один флаг `is_public` на $31,337: разбор утечки заголовков чатов Gemini и чеклист изоляции SSE/WebSocket-стримов",
     "link": "https://habr.com/ru/articles/1123064/?utm_campaign=1123064&utm_source=habrahabr&utm_medium=rss",
     "desc": "Исследователь Paul Koeck подписался на ленту уведомлений Gemini без аккаунта Google и получил заголовки чужих чатов в реальном времени. Виноват был владелец событий, выставленный в is_public . Разбираем механику по его отчёту и собираем чеклист изоляции долгих стримов для AI-приложений и MCP-серв...",
-    "date": "2026-12-21",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Как малые модели помогают снизить расходы на агентов",
-    "link": "https://habr.com/ru/companies/ru_mts/articles/1121824/?utm_campaign=1121824&utm_source=habrahabr&utm_medium=rss",
-    "desc": "Весной 2026 года сотрудники Amazon соревновались, кто потратит больше токенов. Для этого в компании завели внутренний рейтинг KiroRank. Чтобы подняться в таблице, некоторые поручали агентам заведомо бесполезную работу. В мае рейтинг закрыли, а старший вице-президент компании Дэйв Тредвелл попроси...",
-    "date": "2026-12-21",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Не ускорять старую организацию, а построить новую: опыт AI‑native трансформации бизнес‑юнита",
-    "link": "https://habr.com/ru/companies/oleg-bunin/articles/1121234/?utm_campaign=1121234&utm_source=habrahabr&utm_medium=rss",
-    "desc": "Привет, Хабр! Я Андрей Усенко, руковожу разработкой в направлении финансирования корпоративного бизнеса Райффайзен Банка. Статья написана по моему докладу на AI Native Conf 2026 . С 2025 года у каждого нашего инженера был AI-агент, с января 2026 года у всех были самые сильные модели. Time to mark...",
     "date": "2026-12-21",
     "source": "Habr AI",
     "cat": "ai",
@@ -774,6 +792,33 @@
     "lang": "ru"
   },
   {
+    "title": "«Секретная» ИИ-модель GPT-Ada помогает разгадывать тайны Вселенной, над которыми физики бились десятилетиями",
+    "link": "https://3dnews.ru/1152926/sekretnaya-iimodel-gptada-pomogaet-razgadivat-tayni-vselennoy-nad-kotorimi-fiziki-bilis-desyatiletiyami",
+    "desc": "В рамках раннего доступа передовых ИИ-моделей по программе OpenAI Voyager физикам дали возможность испытать модель GPT-Ada в задачах теоретической физики. По результатам испытаний опубликованы две научные статьи: одна касается вопросов квантовой гравитации и ускоренного расширения Вселенной, а др...",
+    "date": "2026-12-21",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Деньги на ИИ больше не дают без разбора — кредиторы всё жёстче оценивают риски OpenAI",
+    "link": "https://3dnews.ru/1152905/dengi-na-ii-bolshe-ne-dayut-bez-razbora-kreditori-vsyo-gyostche-otsenivayut-riski-openai",
+    "desc": "По данным источников, кредиторы OpenAI стали предъявлять компании всё более жёсткие требования при обсуждении дальнейшего финансирования. Проблемы начались не вчера: OpenAI уже около года остаётся в «красной зоне» — области повышенного риска как с точки зрения выполнения финансовых обязательств, ...",
+    "date": "2026-12-21",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Новая статья: ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям",
+    "link": "https://3dnews.ru/1152265/free-online-ai-courses",
+    "desc": "Искусственный интеллект перестал быть экзотикой: он помогает творить, исследовать, получать новые знания и решать повседневные задачи. Научиться пользоваться им может любой без финансовых трат, главное — выбрать подходящую образовательную площадку и не бояться сделать первый шаг",
+    "date": "2026-12-21",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Epic Games запретила обучать ИИ на своих играх, хотя сама вовсю использует нейросети",
     "link": "https://3dnews.ru/1152920/epic-games-zapretila-obuchat-ii-na-svoih-igrah-hotya-sama-vovsyu-ispolzuet-neyroseti",
     "desc": "Epic Games начала рассылать пользователям уведомления об изменении условий использования своих продуктов. Обновленная редакция соглашения вступит в силу 21 января 2027 года. Одним из наиболее обсуждаемых положений стал запрет на использование программного кода и игрового контента компании для обу...",
@@ -792,11 +837,29 @@
     "lang": "ru"
   },
   {
-    "title": "«Секретная» ИИ-модель GPT-Ada помогает разгадывать тайны Вселенной, над которыми физики бились десятилетиями",
-    "link": "https://3dnews.ru/1152926/sekretnaya-iimodel-gptada-pomogaet-razgadivat-tayni-vselennoy-nad-kotorimi-fiziki-bilis-desyatiletiyami",
-    "desc": "В рамках раннего доступа передовых ИИ-моделей по программе OpenAI Voyager физикам дали возможность испытать модель GPT-Ada в задачах теоретической физики. По результатам испытаний опубликованы две научные статьи: одна касается вопросов квантовой гравитации и ускоренного расширения Вселенной, а др...",
+    "title": "Не неприступная крепость: как взламывают iOS-приложения",
+    "link": "https://hi-tech.mail.ru/articles/163824-kak-vzlamyvayut-ios-prilozheniya/",
+    "desc": "Принято считать, что iPhone защищен лучше Android-смартфонов. Долгое время так и было: до появления нейросетей закрытый код iOS мешал хакерам искать уязвимости. Разбираемся, откуда взялся миф о неприступном iPhone, что изменилось в 2026 году и как пользователям защитить свои данные. Весной 2026 г...",
     "date": "2026-12-21",
-    "source": "3DNews",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "OpenAI открыла доступ к невыпущенной GPT-Ada: это мощнейшая ИИ-модель",
+    "link": "https://hi-tech.mail.ru/news/164154-openai-otkryla-dostup-k-nevypushennoj-gpt-ada-eto-moshnejshaya-ii-model/",
+    "desc": "Узнайте больше о возможностях. OpenAI открыла небольшой группе компаний и исследовательских организаций доступ к GPT-Ada — модели, которую не выпустили для широкой публики и подписчиков ChatGPT. Как объявляет компания, партнеров отбирают под конкретные задачи. При этом, как сообщает Axios, некото...",
+    "date": "2026-12-21",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Epic Games запретит обучать генеративный ИИ на материалах из своих игр",
+    "link": "https://hi-tech.mail.ru/news/164155-epic-games-zapretit-obuchat-generativnyi-ii-na-materialah-iz/",
+    "desc": "С 21 января 2027 года игрокам нельзя будет включать код и материалы из игр в запросы к генеративному ИИ, если сервис использует эти запросы для обучения модели. С 21 января 2027 года Epic Games запретит пользователям обучать генеративный ИИ на коде и материалах, извлеченных из ее игр. Компания оп...",
+    "date": "2026-12-21",
+    "source": "Hi-Tech Mail",
     "cat": "ai",
     "lang": "ru"
   },
@@ -851,6 +914,15 @@
     "desc": "Ши Юйци приспособился к игре робота Yulong No. 1 и выиграл матч. При этом за всю встречу робот набрал больше очков, чем чемпион мира, — 55 против 48. Робот Yulong No. 1 выиграл у чемпиона мира по бадминтону 2025 года Ши Юйци (Shi Yuqi) первую партию со счетом 21:4, но уступил в матче. Показательн...",
     "date": "2026-12-21",
     "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Не ускорять старую организацию, а построить новую: опыт AI‑native трансформации бизнес‑юнита",
+    "link": "https://habr.com/ru/companies/oleg-bunin/articles/1121234/?utm_campaign=1121234&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Привет, Хабр! Я Андрей Усенко, руковожу разработкой в направлении финансирования корпоративного бизнеса Райффайзен Банка. Статья написана по моему докладу на AI Native Conf 2026 . С 2025 года у каждого нашего инженера был AI-агент, с января 2026 года у всех были самые сильные модели. Time to mark...",
+    "date": "2026-12-21",
+    "source": "Habr AI",
     "cat": "ai",
     "lang": "ru"
   },
@@ -916,51 +988,6 @@
     "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
-  },
-  {
-    "title": "Деньги на ИИ больше не дают без разбора — кредиторы всё жёстче оценивают риски OpenAI",
-    "link": "https://3dnews.ru/1152905/dengi-na-ii-bolshe-ne-dayut-bez-razbora-kreditori-vsyo-gyostche-otsenivayut-riski-openai",
-    "desc": "По данным источников, кредиторы OpenAI стали предъявлять компании всё более жёсткие требования при обсуждении дальнейшего финансирования. Проблемы начались не вчера: OpenAI уже около года остаётся в «красной зоне» — области повышенного риска как с точки зрения выполнения финансовых обязательств, ...",
-    "date": "2026-12-21",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Новая статья: ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям",
-    "link": "https://3dnews.ru/1152265/free-online-ai-courses",
-    "desc": "Искусственный интеллект перестал быть экзотикой: он помогает творить, исследовать, получать новые знания и решать повседневные задачи. Научиться пользоваться им может любой без финансовых трат, главное — выбрать подходящую образовательную площадку и не бояться сделать первый шаг",
-    "date": "2026-12-21",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Не неприступная крепость: как взламывают iOS-приложения",
-    "link": "https://hi-tech.mail.ru/articles/163824-kak-vzlamyvayut-ios-prilozheniya/",
-    "desc": "Принято считать, что iPhone защищен лучше Android-смартфонов. Долгое время так и было: до появления нейросетей закрытый код iOS мешал хакерам искать уязвимости. Разбираемся, откуда взялся миф о неприступном iPhone, что изменилось в 2026 году и как пользователям защитить свои данные. Весной 2026 г...",
-    "date": "2026-12-21",
-    "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "OpenAI открыла доступ к невыпущенной GPT-Ada: это мощнейшая ИИ-модель",
-    "link": "https://hi-tech.mail.ru/news/164154-openai-otkryla-dostup-k-nevypushennoj-gpt-ada-eto-moshnejshaya-ii-model/",
-    "desc": "Узнайте больше о возможностях. OpenAI открыла небольшой группе компаний и исследовательских организаций доступ к GPT-Ada — модели, которую не выпустили для широкой публики и подписчиков ChatGPT. Как объявляет компания, партнеров отбирают под конкретные задачи. При этом, как сообщает Axios, некото...",
-    "date": "2026-12-21",
-    "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Epic Games запретит обучать генеративный ИИ на материалах из своих игр",
-    "link": "https://hi-tech.mail.ru/news/164155-epic-games-zapretit-obuchat-generativnyi-ii-na-materialah-iz/",
-    "desc": "С 21 января 2027 года игрокам нельзя будет включать код и материалы из игр в запросы к генеративному ИИ, если сервис использует эти запросы для обучения модели. С 21 января 2027 года Epic Games запретит пользователям обучать генеративный ИИ на коде и материалах, извлеченных из ее игр. Компания оп...",
-    "date": "2026-12-21",
-    "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
   },
   {
     "title": "Ваш ИИ-агент — мошенник",
@@ -1278,6 +1305,15 @@
     "lang": "ru"
   },
   {
+    "title": "От чипов Nvidia до литографов ASML — скандал с Хуангом заставляет США радикально ужесточить экспортный контроль",
+    "link": "https://3dnews.ru/1152887/ot-chipov-nvidia-do-litografov-asml-skandal-s-huangom-zastavlyaet-ssha-radikalno-ugestochit-eksportniy-kontrol",
+    "desc": "Американские законодатели неожиданно приблизились к принятию самого масштабного за последние годы пакета ограничений на экспорт передовых полупроводниковых технологий. Ранним утром в воскресенье, 20 декабря, Сенат США единогласно одобрил законопроект, который может кардинально изменить правила ме...",
+    "date": "2026-12-20",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Маск ставит выпуск Grok на конвейер — на подходе три нейросети с 1,7, 1,8 и 3,6 трлн параметров",
     "link": "https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov",
     "desc": "Илон Маск (Elon Musk) раскрыл планы по выпуску сразу трёх новых моделей искусственного интеллекта семейства Grok. Ближайшая из них, Grok 4.8 с 1,7 трлн параметров, выйдет уже на следующей неделе, с 21 по 27 декабря. По словам предпринимателя, она станет значительным шагом вперёд по сравнению с Gr...",
@@ -1292,15 +1328,6 @@
     "desc": "На вторую встречу про ИИ один из наших дизайнеров не пришёл. Написал мне, что такие встречи ему не интересны: «ИИ — это не дизайн». Честно, задело. Я к первой встрече готовился, показал всё, чем пользуюсь сам: плагины, приёмы, как работаю с ИИ. Мне казалось, прошло хорошо. К этому человеку я ещё ...",
     "date": "2026-12-20",
     "source": "Habr Дизайн",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "От чипов Nvidia до литографов ASML — скандал с Хуангом заставляет США радикально ужесточить экспортный контроль",
-    "link": "https://3dnews.ru/1152887/ot-chipov-nvidia-do-litografov-asml-skandal-s-huangom-zastavlyaet-ssha-radikalno-ugestochit-eksportniy-kontrol",
-    "desc": "Американские законодатели неожиданно приблизились к принятию самого масштабного за последние годы пакета ограничений на экспорт передовых полупроводниковых технологий. Ранним утром в воскресенье, 20 декабря, Сенат США единогласно одобрил законопроект, который может кардинально изменить правила ме...",
-    "date": "2026-12-20",
-    "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
   },
