@@ -9,22 +9,13 @@
     "lang": "ru"
   },
   {
-    "title": "If using Opus 5.6, check your projects and skills with a different provider",
-    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "desc": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 531 # Comments: 270",
-    "date": "2026-12-26",
-    "source": "Hacker News",
+    "title": "Qwen4-35B запустили на RTX 3090 без ОС и CUDA: заявлено 300 токенов/с",
+    "link": "https://tproger.ru/news/qwen4-35b-zapustili-na-rtx-3090-bez-os-i-cuda-zayavleno-300-toke",
+    "desc": "Автор движка llm.asm заявил о пике в 300 токенов/с на RTX 3090 против 115 у llama.cpp. Что видно в демо, что известно о причинах прироста и какая видеокарта нужна. — Читать дальше « Qwen4-35B запустили на RTX 3090 без ОС и CUDA: заявлено 300 токенов/с »",
+    "date": "2026-12-27",
+    "source": "Tproger",
     "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "desc": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 182 # Comments: 197",
-    "date": "2026-12-26",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
+    "lang": "ru"
   },
   {
     "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
@@ -286,6 +277,24 @@
     "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
+  },
+  {
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "desc": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 531 # Comments: 270",
+    "date": "2026-12-26",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "desc": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 182 # Comments: 197",
+    "date": "2026-12-26",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
   },
   {
     "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
@@ -972,15 +981,6 @@
     "lang": "ru"
   },
   {
-    "title": "Inferrax запустил Mistral 5 Nano на Mac в 23 ГиБ памяти вместо 43",
-    "link": "https://tproger.ru/news/inferrax-zapustil-mistral-5-nano-na-mac-v-23-gib-pamyati-vmesto-4",
-    "desc": "Движок на Rust и Metal держит в памяти только нужных экспертов MoE-модели. Замеры автора, запуск на Mac mini с 32 ГБ и известные проблемы первой версии. — Читать дальше « Inferrax запустил Mistral 5 Nano на Mac в 23 ГиБ памяти вместо 43 »",
-    "date": "2026-12-24",
-    "source": "Tproger",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Почти 100% кода в Anthropic уже пишет ИИ — создатель Claude Code",
     "link": "https://thecode.media/pochti-100-koda-v-anthropic-uzhe-pishet-ii-sozdatel-claude-code/",
     "desc": "Звучит не очень воодушевляюще Сообщение Почти 100% кода в Anthropic уже пишет ИИ — создатель Claude Code появились сначала на Журнал «Код» программирование без снобизма .",
@@ -1148,6 +1148,15 @@
     "desc": "Пользователь X под ником Walrus попросил нейросеть Claude Opus 5.6 решить знакомую проблему бургеров — выпадающую начинку. ИИ провел более тысячи симуляций и нашел оптимальную форму котлеты и булочки. Пользователь X под ником Walrus попросил нейросеть Claude Opus 5.6 решить знакомую любителям бур...",
     "date": "2026-12-24",
     "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Inferrax запустил Mistral 5 Nano на Mac в 23 ГиБ памяти вместо 43",
+    "link": "https://tproger.ru/news/inferrax-zapustil-mistral-5-nano-na-mac-v-23-gib-pamyati-vmesto-4",
+    "desc": "Движок на Rust и Metal держит в памяти только нужных экспертов MoE-модели. Замеры автора, запуск на Mac mini с 32 ГБ и известные проблемы первой версии. — Читать дальше « Inferrax запустил Mistral 5 Nano на Mac в 23 ГиБ памяти вместо 43 »",
+    "date": "2026-12-24",
+    "source": "Tproger",
     "cat": "ai",
     "lang": "ru"
   },
